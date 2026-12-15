@@ -1,0 +1,297 @@
+{
+  "tci_stats": {
+    "expanded_45_fintech2021": {
+      "0.05": {
+        "mean": 81.25,
+        "std": 4.56,
+        "min": 68.93,
+        "max": 89.9,
+        "max_eig_max": 0.824
+      },
+      "0.5": {
+        "mean": 80.99,
+        "std": 4.97,
+        "min": 68.0,
+        "max": 90.17,
+        "max_eig_max": 0.764
+      },
+      "0.95": {
+        "mean": 81.77,
+        "std": 4.0,
+        "min": 72.59,
+        "max": 90.45,
+        "max_eig_max": 0.842
+      }
+    },
+    "sens_H5": {
+      "0.05": {
+        "mean": 78.53,
+        "std": 5.17,
+        "min": 64.35,
+        "max": 86.81,
+        "max_eig_max": 0.749
+      }
+    },
+    "sens_W180": {
+      "0.05": {
+        "mean": 78.57,
+        "std": 5.45,
+        "min": 64.11,
+        "max": 87.52,
+        "max_eig_max": 0.758
+      }
+    },
+    "sens_W260": {
+      "0.05": {
+        "mean": 78.47,
+        "std": 4.9,
+        "min": 63.83,
+        "max": 86.39,
+        "max_eig_max": 0.693
+      }
+    },
+    "tail_weighted": {
+      "0.05": {
+        "mean": 80.83,
+        "std": 5.25,
+        "min": 67.2,
+        "max": 87.88,
+        "max_eig_max": 0.783
+      },
+      "0.5": {
+        "mean": 77.47,
+        "std": 6.35,
+        "min": 61.34,
+        "max": 87.03,
+        "max_eig_max": 0.598
+      },
+      "0.95": {
+        "mean": 76.54,
+        "std": 5.24,
+        "min": 63.48,
+        "max": 86.17,
+        "max_eig_max": 0.846
+      }
+    },
+    "usd_returns": {
+      "0.05": {
+        "mean": 84.86,
+        "std": 4.7,
+        "min": 73.86,
+        "max": 93.5,
+        "max_eig_max": 0.705
+      },
+      "0.5": {
+        "mean": 84.72,
+        "std": 4.92,
+        "min": 71.64,
+        "max": 93.95,
+        "max_eig_max": 0.596
+      },
+      "0.95": {
+        "mean": 84.78,
+        "std": 4.7,
+        "min": 73.6,
+        "max": 93.92,
+        "max_eig_max": 0.847
+      }
+    },
+    "volatility_abs": {
+      "0.05": {
+        "mean": 62.31,
+        "std": 10.98,
+        "min": 41.1,
+        "max": 77.25,
+        "max_eig_max": 0.131
+      },
+      "0.5": {
+        "mean": 63.1,
+        "std": 10.15,
+        "min": 42.97,
+        "max": 77.52,
+        "max_eig_max": 0.8
+      },
+      "0.95": {
+        "mean": 74.23,
+        "std": 10.86,
+        "min": 55.28,
+        "max": 96.74,
+        "max_eig_max": 1.398
+      }
+    }
+  },
+  "spearman_vs_baseline_q05": {
+    "tail_weighted": {
+      "n_pairs": 1188,
+      "spearman_r": 0.9641,
+      "p_value": 0.0
+    },
+    "usd_returns": {
+      "n_pairs": 1188,
+      "spearman_r": 0.9452,
+      "p_value": 0.0
+    },
+    "volatility_abs": {
+      "n_pairs": 1188,
+      "spearman_r": 0.8354,
+      "p_value": 1.6777528727507e-310
+    },
+    "sens_W180": {
+      "n_pairs": 1188,
+      "spearman_r": 0.9783,
+      "p_value": 0.0
+    },
+    "sens_W260": {
+      "n_pairs": 1152,
+      "spearman_r": 0.9835,
+      "p_value": 0.0
+    },
+    "sens_H5": {
+      "n_pairs": 1188,
+      "spearman_r": 0.9995,
+      "p_value": 0.0
+    }
+  },
+  "expanded_45_group_regime_q05": [
+    {
+      "Regime": "1_PreTightening",
+      "Group": "Bank",
+      "TO": 104.85,
+      "FROM": 85.83,
+      "NET": 19.02
+    },
+    {
+      "Regime": "1_PreTightening",
+      "Group": "Corporate",
+      "TO": 89.26,
+      "FROM": 82.23,
+      "NET": 7.02
+    },
+    {
+      "Regime": "1_PreTightening",
+      "Group": "FinTech_Brokerage",
+      "TO": 61.11,
+      "FROM": 72.06,
+      "NET": -10.95
+    },
+    {
+      "Regime": "1_PreTightening",
+      "Group": "FinTech_Pure2021",
+      "TO": 53.74,
+      "FROM": 69.87,
+      "NET": -16.13
+    },
+    {
+      "Regime": "2_Tightening",
+      "Group": "Bank",
+      "TO": 100.95,
+      "FROM": 86.52,
+      "NET": 14.43
+    },
+    {
+      "Regime": "2_Tightening",
+      "Group": "Corporate",
+      "TO": 95.77,
+      "FROM": 84.26,
+      "NET": 11.51
+    },
+    {
+      "Regime": "2_Tightening",
+      "Group": "FinTech_Brokerage",
+      "TO": 61.91,
+      "FROM": 77.56,
+      "NET": -15.65
+    },
+    {
+      "Regime": "2_Tightening",
+      "Group": "FinTech_Pure2021",
+      "TO": 64.99,
+      "FROM": 77.74,
+      "NET": -12.75
+    },
+    {
+      "Regime": "3_PostTightening",
+      "Group": "Bank",
+      "TO": 114.21,
+      "FROM": 88.39,
+      "NET": 25.82
+    },
+    {
+      "Regime": "3_PostTightening",
+      "Group": "Corporate",
+      "TO": 89.1,
+      "FROM": 84.04,
+      "NET": 5.06
+    },
+    {
+      "Regime": "3_PostTightening",
+      "Group": "FinTech_Brokerage",
+      "TO": 59.8,
+      "FROM": 77.26,
+      "NET": -17.46
+    },
+    {
+      "Regime": "3_PostTightening",
+      "Group": "FinTech_Pure2021",
+      "TO": 69.92,
+      "FROM": 80.89,
+      "NET": -10.97
+    }
+  ],
+  "pure_fintech_2021_firm_net_q05": [
+    {
+      "Instrument": "ARDYZ.IS",
+      "1_PreTightening": -17.52,
+      "2_Tightening": 1.5,
+      "3_PostTightening": -6.44
+    },
+    {
+      "Instrument": "ATATP.IS",
+      "1_PreTightening": -7.6,
+      "2_Tightening": -12.95,
+      "3_PostTightening": -24.45
+    },
+    {
+      "Instrument": "KFEIN.IS",
+      "1_PreTightening": -14.32,
+      "2_Tightening": -1.91,
+      "3_PostTightening": -0.41
+    },
+    {
+      "Instrument": "MIATK.IS",
+      "1_PreTightening": -21.8,
+      "2_Tightening": -18.09,
+      "3_PostTightening": -11.6
+    },
+    {
+      "Instrument": "MTRKS.IS",
+      "1_PreTightening": -29.74,
+      "2_Tightening": -22.7,
+      "3_PostTightening": -2.04
+    },
+    {
+      "Instrument": "OYYAT.IS",
+      "1_PreTightening": -20.05,
+      "2_Tightening": -17.05,
+      "3_PostTightening": -17.66
+    },
+    {
+      "Instrument": "SMART.IS",
+      "1_PreTightening": -10.92,
+      "2_Tightening": -15.94,
+      "3_PostTightening": -13.96
+    },
+    {
+      "Instrument": "UNLU.IS",
+      "1_PreTightening": -2.01,
+      "2_Tightening": -13.3,
+      "3_PostTightening": -21.92
+    },
+    {
+      "Instrument": "VBTYZ.IS",
+      "1_PreTightening": -21.23,
+      "2_Tightening": -14.28,
+      "3_PostTightening": -0.24
+    }
+  ]
+}

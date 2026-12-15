@@ -1,0 +1,6323 @@
+{
+  "evds_survey_lp": {
+    "spliced_2018_2026": [
+      {
+        "dep": "TO",
+        "Group": "Bank",
+        "h": 0,
+        "n_q": 30,
+        "b": -0.13,
+        "se": 0.362,
+        "p": 0.7203
+      },
+      {
+        "dep": "TO",
+        "Group": "Bank",
+        "h": 1,
+        "n_q": 29,
+        "b": -0.845,
+        "se": 0.568,
+        "p": 0.1372
+      },
+      {
+        "dep": "TO",
+        "Group": "Bank",
+        "h": 2,
+        "n_q": 28,
+        "b": -1.502,
+        "se": 0.384,
+        "p": 0.0001
+      },
+      {
+        "dep": "TO",
+        "Group": "Bank",
+        "h": 3,
+        "n_q": 27,
+        "b": -1.1,
+        "se": 0.471,
+        "p": 0.0196
+      },
+      {
+        "dep": "TO",
+        "Group": "Bank",
+        "h": 4,
+        "n_q": 26,
+        "b": -0.051,
+        "se": 0.596,
+        "p": 0.9317
+      },
+      {
+        "dep": "TO",
+        "Group": "Corporate",
+        "h": 0,
+        "n_q": 30,
+        "b": 0.019,
+        "se": 0.281,
+        "p": 0.9452
+      },
+      {
+        "dep": "TO",
+        "Group": "Corporate",
+        "h": 1,
+        "n_q": 29,
+        "b": -0.201,
+        "se": 0.472,
+        "p": 0.6701
+      },
+      {
+        "dep": "TO",
+        "Group": "Corporate",
+        "h": 2,
+        "n_q": 28,
+        "b": -1.031,
+        "se": 0.707,
+        "p": 0.1445
+      },
+      {
+        "dep": "TO",
+        "Group": "Corporate",
+        "h": 3,
+        "n_q": 27,
+        "b": -1.358,
+        "se": 0.563,
+        "p": 0.0158
+      },
+      {
+        "dep": "TO",
+        "Group": "Corporate",
+        "h": 4,
+        "n_q": 26,
+        "b": -0.764,
+        "se": 0.372,
+        "p": 0.0402
+      },
+      {
+        "dep": "NET",
+        "Group": "Bank",
+        "h": 0,
+        "n_q": 30,
+        "b": -0.086,
+        "se": 0.292,
+        "p": 0.7678
+      },
+      {
+        "dep": "NET",
+        "Group": "Bank",
+        "h": 1,
+        "n_q": 29,
+        "b": -0.456,
+        "se": 0.455,
+        "p": 0.3156
+      },
+      {
+        "dep": "NET",
+        "Group": "Bank",
+        "h": 2,
+        "n_q": 28,
+        "b": -0.69,
+        "se": 0.477,
+        "p": 0.1481
+      },
+      {
+        "dep": "NET",
+        "Group": "Bank",
+        "h": 3,
+        "n_q": 27,
+        "b": -0.33,
+        "se": 0.636,
+        "p": 0.6036
+      },
+      {
+        "dep": "NET",
+        "Group": "Bank",
+        "h": 4,
+        "n_q": 26,
+        "b": 0.273,
+        "se": 0.641,
+        "p": 0.6703
+      },
+      {
+        "dep": "NET",
+        "Group": "Corporate",
+        "h": 0,
+        "n_q": 30,
+        "b": 0.082,
+        "se": 0.219,
+        "p": 0.7091
+      },
+      {
+        "dep": "NET",
+        "Group": "Corporate",
+        "h": 1,
+        "n_q": 29,
+        "b": 0.247,
+        "se": 0.266,
+        "p": 0.353
+      },
+      {
+        "dep": "NET",
+        "Group": "Corporate",
+        "h": 2,
+        "n_q": 28,
+        "b": 0.186,
+        "se": 0.46,
+        "p": 0.6865
+      },
+      {
+        "dep": "NET",
+        "Group": "Corporate",
+        "h": 3,
+        "n_q": 27,
+        "b": -0.027,
+        "se": 0.45,
+        "p": 0.9521
+      },
+      {
+        "dep": "NET",
+        "Group": "Corporate",
+        "h": 4,
+        "n_q": 26,
+        "b": -0.002,
+        "se": 0.363,
+        "p": 0.9946
+      }
+    ],
+    "pre_june2025_curr_month_only": [
+      {
+        "dep": "TO",
+        "Group": "Bank",
+        "h": 0,
+        "n_q": 24,
+        "b": -0.459,
+        "se": 0.202,
+        "p": 0.0229
+      },
+      {
+        "dep": "TO",
+        "Group": "Bank",
+        "h": 1,
+        "n_q": 23,
+        "b": -1.407,
+        "se": 0.321,
+        "p": 0.0
+      },
+      {
+        "dep": "TO",
+        "Group": "Bank",
+        "h": 2,
+        "n_q": 22,
+        "b": -1.612,
+        "se": 0.335,
+        "p": 0.0
+      },
+      {
+        "dep": "TO",
+        "Group": "Bank",
+        "h": 3,
+        "n_q": 21,
+        "b": -0.582,
+        "se": 0.356,
+        "p": 0.1015
+      },
+      {
+        "dep": "TO",
+        "Group": "Bank",
+        "h": 4,
+        "n_q": 20,
+        "b": 0.772,
+        "se": 0.454,
+        "p": 0.0893
+      },
+      {
+        "dep": "TO",
+        "Group": "Corporate",
+        "h": 0,
+        "n_q": 24,
+        "b": 0.034,
+        "se": 0.356,
+        "p": 0.9234
+      },
+      {
+        "dep": "TO",
+        "Group": "Corporate",
+        "h": 1,
+        "n_q": 23,
+        "b": -0.363,
+        "se": 0.538,
+        "p": 0.5001
+      },
+      {
+        "dep": "TO",
+        "Group": "Corporate",
+        "h": 2,
+        "n_q": 22,
+        "b": -1.607,
+        "se": 0.593,
+        "p": 0.0068
+      },
+      {
+        "dep": "TO",
+        "Group": "Corporate",
+        "h": 3,
+        "n_q": 21,
+        "b": -1.918,
+        "se": 0.411,
+        "p": 0.0
+      },
+      {
+        "dep": "TO",
+        "Group": "Corporate",
+        "h": 4,
+        "n_q": 20,
+        "b": -1.435,
+        "se": 0.326,
+        "p": 0.0
+      },
+      {
+        "dep": "NET",
+        "Group": "Bank",
+        "h": 0,
+        "n_q": 24,
+        "b": -0.344,
+        "se": 0.221,
+        "p": 0.1199
+      },
+      {
+        "dep": "NET",
+        "Group": "Bank",
+        "h": 1,
+        "n_q": 23,
+        "b": -0.873,
+        "se": 0.351,
+        "p": 0.0129
+      },
+      {
+        "dep": "NET",
+        "Group": "Bank",
+        "h": 2,
+        "n_q": 22,
+        "b": -0.457,
+        "se": 0.462,
+        "p": 0.3229
+      },
+      {
+        "dep": "NET",
+        "Group": "Bank",
+        "h": 3,
+        "n_q": 21,
+        "b": 0.568,
+        "se": 0.333,
+        "p": 0.0883
+      },
+      {
+        "dep": "NET",
+        "Group": "Bank",
+        "h": 4,
+        "n_q": 20,
+        "b": 1.388,
+        "se": 0.337,
+        "p": 0.0
+      },
+      {
+        "dep": "NET",
+        "Group": "Corporate",
+        "h": 0,
+        "n_q": 24,
+        "b": 0.213,
+        "se": 0.187,
+        "p": 0.2559
+      },
+      {
+        "dep": "NET",
+        "Group": "Corporate",
+        "h": 1,
+        "n_q": 23,
+        "b": 0.205,
+        "se": 0.299,
+        "p": 0.4926
+      },
+      {
+        "dep": "NET",
+        "Group": "Corporate",
+        "h": 2,
+        "n_q": 22,
+        "b": -0.173,
+        "se": 0.443,
+        "p": 0.6967
+      },
+      {
+        "dep": "NET",
+        "Group": "Corporate",
+        "h": 3,
+        "n_q": 21,
+        "b": -0.542,
+        "se": 0.38,
+        "p": 0.1541
+      },
+      {
+        "dep": "NET",
+        "Group": "Corporate",
+        "h": 4,
+        "n_q": 20,
+        "b": -0.678,
+        "se": 0.337,
+        "p": 0.0441
+      }
+    ],
+    "notable_monthly_surprises": [
+      {
+        "YearMonth": "2023-06",
+        "EVDS_Exp_Repo_CurrMonth": 17.56,
+        "EVDS_Exp_Repo_FirstMtg": NaN,
+        "Actual_Repo_EOM": 15.0,
+        "Survey_Surprise_pp": -2.56
+      },
+      {
+        "YearMonth": "2023-07",
+        "EVDS_Exp_Repo_CurrMonth": 19.17,
+        "EVDS_Exp_Repo_FirstMtg": NaN,
+        "Actual_Repo_EOM": 17.5,
+        "Survey_Surprise_pp": -1.67
+      },
+      {
+        "YearMonth": "2023-08",
+        "EVDS_Exp_Repo_CurrMonth": 19.19,
+        "EVDS_Exp_Repo_FirstMtg": NaN,
+        "Actual_Repo_EOM": 25.0,
+        "Survey_Surprise_pp": 5.81
+      },
+      {
+        "YearMonth": "2024-03",
+        "EVDS_Exp_Repo_CurrMonth": 45.0,
+        "EVDS_Exp_Repo_FirstMtg": NaN,
+        "Actual_Repo_EOM": 50.0,
+        "Survey_Surprise_pp": 5.0
+      },
+      {
+        "YearMonth": "2025-04",
+        "EVDS_Exp_Repo_CurrMonth": 42.5,
+        "EVDS_Exp_Repo_FirstMtg": NaN,
+        "Actual_Repo_EOM": 46.0,
+        "Survey_Surprise_pp": 3.5
+      },
+      {
+        "YearMonth": "2025-08",
+        "EVDS_Exp_Repo_CurrMonth": NaN,
+        "EVDS_Exp_Repo_FirstMtg": 40.0,
+        "Actual_Repo_EOM": 43.0,
+        "Survey_Surprise_pp": 3.0
+      },
+      {
+        "YearMonth": "2025-11",
+        "EVDS_Exp_Repo_CurrMonth": NaN,
+        "EVDS_Exp_Repo_FirstMtg": 38.28,
+        "Actual_Repo_EOM": 39.5,
+        "Survey_Surprise_pp": 1.22
+      }
+    ]
+  },
+  "placebo_and_pretrend": {
+    "baseline_twfe": {
+      "NET": {
+        "corp_b": 24.4149,
+        "corp_se": 6.9003,
+        "corp_p": 0.0013,
+        "fintech_b": 10.685,
+        "fintech_se": 5.9591,
+        "fintech_p": 0.0831,
+        "r2": 0.6656,
+        "n_obs": 1115
+      },
+      "TO": {
+        "corp_b": 29.7898,
+        "corp_se": 8.5911,
+        "corp_p": 0.0016,
+        "fintech_b": 16.6119,
+        "fintech_se": 7.9158,
+        "fintech_p": 0.0444,
+        "r2": 0.6788,
+        "n_obs": 1115
+      }
+    },
+    "pre_tightening_placebos": {
+      "2021Q2_2023Q1": {
+        "NET": {
+          "corp_b": 20.1504,
+          "corp_se": 5.3843,
+          "corp_p": 0.0018,
+          "fintech_b": 13.9958,
+          "fintech_se": 5.6286,
+          "fintech_p": 0.0243,
+          "r2": 0.7319,
+          "n_obs": 612
+        },
+        "TO": {
+          "corp_b": 28.0913,
+          "corp_se": 7.0802,
+          "corp_p": 0.0011,
+          "fintech_b": 24.4931,
+          "fintech_se": 7.8127,
+          "fintech_p": 0.0064,
+          "r2": 0.7427,
+          "n_obs": 612
+        }
+      },
+      "2021Q1_2022Q4": {
+        "NET": {
+          "corp_b": 18.965,
+          "corp_se": 5.755,
+          "corp_p": 0.0049,
+          "fintech_b": 13.8987,
+          "fintech_se": 6.1067,
+          "fintech_p": 0.0379,
+          "r2": 0.7342,
+          "n_obs": 576
+        },
+        "TO": {
+          "corp_b": 26.1712,
+          "corp_se": 7.7869,
+          "corp_p": 0.0043,
+          "fintech_b": 23.9475,
+          "fintech_se": 8.8763,
+          "fintech_p": 0.0165,
+          "r2": 0.7433,
+          "n_obs": 576
+        }
+      },
+      "2020Q4_2022Q3": {
+        "NET": {
+          "corp_b": 18.2986,
+          "corp_se": 5.9569,
+          "corp_p": 0.0083,
+          "fintech_b": 14.0852,
+          "fintech_se": 6.6287,
+          "fintech_p": 0.0519,
+          "r2": 0.7448,
+          "n_obs": 540
+        },
+        "TO": {
+          "corp_b": 25.8614,
+          "corp_se": 8.0019,
+          "corp_p": 0.006,
+          "fintech_b": 26.4967,
+          "fintech_se": 9.3211,
+          "fintech_p": 0.013,
+          "r2": 0.7532,
+          "n_obs": 540
+        }
+      }
+    },
+    "restricted_2022Q1_2023Q1_baseline": {
+      "NET": {
+        "corp_b": 10.6601,
+        "corp_se": 5.8361,
+        "corp_p": 0.0844,
+        "fintech_b": -0.9479,
+        "fintech_se": 5.3481,
+        "fintech_p": 0.8613,
+        "r2": 0.7283,
+        "n_obs": 683
+      },
+      "TO": {
+        "corp_b": 10.7602,
+        "corp_se": 6.6869,
+        "corp_p": 0.125,
+        "fintech_b": -0.527,
+        "fintech_se": 6.5748,
+        "fintech_p": 0.937,
+        "r2": 0.7483,
+        "n_obs": 683
+      }
+    },
+    "linear_pretrend_extrapolation": {
+      "NET": {
+        "pre_trend_slope_per_q": 2.37,
+        "tightening_minus_extrapolated_pretrend": -5.16
+      },
+      "TO": {
+        "pre_trend_slope_per_q": 3.3,
+        "tightening_minus_extrapolated_pretrend": -11.42
+      }
+    },
+    "corp_minus_bank_net_by_quarter": {
+      "2019Q1": -50.1,
+      "2019Q2": -48.6,
+      "2019Q3": -37.6,
+      "2019Q4": -43.3,
+      "2020Q1": -42.2,
+      "2020Q2": -34.7,
+      "2020Q3": -31.1,
+      "2020Q4": -29.0,
+      "2021Q1": -31.4,
+      "2021Q2": -28.1,
+      "2021Q3": -20.6,
+      "2021Q4": -22.3,
+      "2022Q1": -19.2,
+      "2022Q2": -19.9,
+      "2022Q3": -11.8,
+      "2022Q4": -11.7,
+      "2023Q1": -14.6,
+      "2023Q2": -8.2,
+      "2023Q3": -1.6,
+      "2023Q4": 2.4,
+      "2024Q1": 1.3,
+      "2024Q2": 0.2,
+      "2024Q3": -4.9,
+      "2024Q4": -11.7,
+      "2025Q1": -15.6,
+      "2025Q2": -24.3,
+      "2025Q3": -29.5,
+      "2025Q4": -21.7,
+      "2026Q1": -17.8,
+      "2026Q2": -19.1,
+      "2026Q3": -16.9
+    },
+    "max_abs_sum_quarter_demeaned_TO": 9.805489753489383e-13
+  },
+  "table2_aligned_and_firms": {
+    "pre_including_2018Q4": {
+      "Bank": {
+        "TO": 114.32,
+        "FROM": 86.57,
+        "NET": 27.75
+      },
+      "Corporate": {
+        "TO": 75.39,
+        "FROM": 77.95,
+        "NET": -2.56
+      },
+      "FinTech_Brokerage": {
+        "TO": 49.96,
+        "FROM": 67.57,
+        "NET": -17.61
+      }
+    },
+    "pre_2019Q1_2023Q1_q05": {
+      "Bank": {
+        "TO": 113.63,
+        "FROM": 86.57,
+        "NET": 27.06
+      },
+      "Corporate": {
+        "TO": 76.3,
+        "FROM": 78.42,
+        "NET": -2.12
+      },
+      "FinTech_Brokerage": {
+        "TO": 49.99,
+        "FROM": 67.64,
+        "NET": -17.65
+      }
+    },
+    "pre_2019Q1_2023Q1_q50": {
+      "Bank": {
+        "NET": 26.76
+      },
+      "Corporate": {
+        "NET": -1.91
+      },
+      "FinTech_Brokerage": {
+        "NET": -17.69
+      }
+    },
+    "corp_pos_share_inc2018Q4": 43.0,
+    "corp_pos_share_2019Q1": 43.9,
+    "firm_regime_net": {
+      "HALKB.IS": {
+        "1_Pre": 24.29,
+        "2_Tight": 11.1,
+        "3_Post": -1.44
+      },
+      "ISMEN.IS": {
+        "1_Pre": -12.72,
+        "2_Tight": -2.47,
+        "3_Post": 12.02
+      },
+      "PGSUS.IS": {
+        "1_Pre": -2.58,
+        "2_Tight": 21.53,
+        "3_Post": 25.64
+      },
+      "SISE.IS": {
+        "1_Pre": 11.61,
+        "2_Tight": 34.61,
+        "3_Post": 23.84
+      },
+      "THYAO.IS": {
+        "1_Pre": 22.17,
+        "2_Tight": 31.13,
+        "3_Post": 28.6
+      },
+      "TSKB.IS": {
+        "1_Pre": 16.43,
+        "2_Tight": 19.6,
+        "3_Post": 39.51
+      },
+      "TTKOM.IS": {
+        "1_Pre": 17.23,
+        "2_Tight": 12.13,
+        "3_Post": 17.8
+      }
+    },
+    "ismen_quarterly_net": {
+      "2018Q4": -29.1,
+      "2019Q1": -31.0,
+      "2019Q2": -35.0,
+      "2019Q3": -10.4,
+      "2019Q4": -16.1,
+      "2020Q1": -22.3,
+      "2020Q2": -13.7,
+      "2020Q3": -12.0,
+      "2020Q4": -14.4,
+      "2021Q1": -17.8,
+      "2021Q2": -9.5,
+      "2021Q3": -15.0,
+      "2021Q4": -4.3,
+      "2022Q1": -7.4,
+      "2022Q2": -3.9,
+      "2022Q3": -3.6,
+      "2022Q4": 2.3,
+      "2023Q1": 14.3,
+      "2023Q2": 4.8,
+      "2023Q3": -5.9,
+      "2023Q4": -7.4,
+      "2024Q1": -0.8,
+      "2024Q2": 3.6,
+      "2024Q3": 4.5,
+      "2024Q4": -2.7,
+      "2025Q1": -15.8,
+      "2025Q2": -7.5,
+      "2025Q3": 1.7,
+      "2025Q4": 11.5,
+      "2026Q1": 16.0,
+      "2026Q2": 20.5,
+      "2026Q3": 20.5,
+      "2026Q4": 21.3
+    },
+    "weeks_tci_q05_above_85": {
+      "count": 13,
+      "dates": [
+        "2023-02-15",
+        "2023-09-01",
+        "2023-09-08",
+        "2023-09-22",
+        "2023-09-29",
+        "2023-10-06",
+        "2023-10-13",
+        "2023-10-20",
+        "2023-10-27",
+        "2023-11-03",
+        "2023-11-10",
+        "2023-11-17",
+        "2023-11-24"
+      ]
+    },
+    "tci_05_gt_50_share": {
+      "full_sample": 0.65,
+      "years_2022_2024": 0.15,
+      "means_2022_2024": {
+        "q05": 81.04,
+        "q50": 81.62
+      }
+    },
+    "lower_price_limit_worst5pct_share_pct": {
+      "Bank": 15.4,
+      "Corporate": 7.1,
+      "FinTech_Brokerage": 17.3
+    },
+    "max_abs_daily_log_ret_post_apr2020": 10.54
+  },
+  "h2_paired_and_volume": {
+    "cohort_paired_tests": {
+      "y25_vs_pre": {
+        "diff": 11.16,
+        "paired_t_p": 0.0907,
+        "wilcoxon_p": 0.0977,
+        "n_firms": 9
+      },
+      "y26_vs_y25": {
+        "diff": -11.08,
+        "paired_t_p": 0.0714,
+        "wilcoxon_p": 0.0977,
+        "n_firms": 9
+      }
+    },
+    "brokerages5_paired_tests": {
+      "TO": {
+        "by_firm": {
+          "GEDIK.IS": {
+            "1pre": 44.98,
+            "2tight": 56.85,
+            "3post": 41.25
+          },
+          "GLBMD.IS": {
+            "1pre": 34.87,
+            "2tight": 36.35,
+            "3post": 20.38
+          },
+          "INFO.IS": {
+            "1pre": 36.96,
+            "2tight": 70.76,
+            "3post": 46.62
+          },
+          "INVEO.IS": {
+            "1pre": 52.49,
+            "2tight": 52.14,
+            "3post": 62.86
+          },
+          "ISMEN.IS": {
+            "1pre": 56.91,
+            "2tight": 79.22,
+            "3post": 97.92
+          }
+        },
+        "paired_tight_vs_pre_p": 0.0983
+      },
+      "NET": {
+        "by_firm": {
+          "GEDIK.IS": {
+            "1pre": -17.85,
+            "2tight": -20.57,
+            "3post": -27.04
+          },
+          "GLBMD.IS": {
+            "1pre": -24.1,
+            "2tight": -28.32,
+            "3post": -38.64
+          },
+          "INFO.IS": {
+            "1pre": -23.22,
+            "2tight": -9.01,
+            "3post": -26.24
+          },
+          "INVEO.IS": {
+            "1pre": -13.69,
+            "2tight": -25.01,
+            "3post": -16.07
+          },
+          "ISMEN.IS": {
+            "1pre": -12.72,
+            "2tight": -2.47,
+            "3post": 12.02
+          }
+        },
+        "paired_tight_vs_pre_p": 0.807
+      }
+    },
+    "cohort_mean_daily_trading_val_TRY_m": {
+      "2021": 47.8,
+      "2022": 38.2,
+      "2023": 107.5,
+      "2024": 234.1,
+      "2025": 135.0,
+      "2026": 207.6
+    },
+    "cohort_firms_lower_2025_than_2024": 8,
+    "cohort_firms_higher_2026_than_2025": 7,
+    "core36_total_daily_trading_val_TRY_bn": {
+      "2018": 3.7,
+      "2019": 4.2,
+      "2020": 8.5,
+      "2021": 9.9,
+      "2022": 29.7,
+      "2023": 46.5,
+      "2024": 50.4,
+      "2025": 66.6,
+      "2026": 94.6
+    },
+    "volume_regressions": {
+      "cohort_log_real_tv_NET_firmFE": {
+        "b": -4.02,
+        "p": 0.0,
+        "n": 162
+      },
+      "cohort_log_real_tv_NET_twowayFE": {
+        "b": -5.12,
+        "p": 0.1385,
+        "n": 162
+      },
+      "cohort_log_real_tv_TO_firmFE": {
+        "b": -7.4,
+        "p": 0.0,
+        "n": 162
+      },
+      "cohort_log_real_tv_TO_twowayFE": {
+        "b": -7.0,
+        "p": 0.1112,
+        "n": 162
+      },
+      "brok5_log_turnover_NET_firmFE": {
+        "b": -0.07,
+        "p": 0.9361,
+        "n": 165
+      },
+      "brok5_log_turnover_NET_twowayFE": {
+        "b": 1.92,
+        "p": 0.2224,
+        "n": 165
+      },
+      "brok5_log_turnover_TO_firmFE": {
+        "b": 2.01,
+        "p": 0.2662,
+        "n": 165
+      },
+      "brok5_log_turnover_TO_twowayFE": {
+        "b": 3.28,
+        "p": 0.1787,
+        "n": 165
+      }
+    }
+  },
+  "ml_heldout_and_naive": {
+    "pooled": {
+      "seen_xgb_r2": 0.597,
+      "seen_ridge_r2": 0.496,
+      "firm_last4q_mean_r2": 0.684,
+      "firm_expanding_mean_r2": 0.481,
+      "heldout_xgb_mean_r2": 0.44,
+      "heldout_xgb_range": [
+        0.414,
+        0.456
+      ],
+      "heldout_ridge_mean_r2": 0.41,
+      "heldout_ridge_range": [
+        0.38,
+        0.437
+      ]
+    },
+    "within_sector": {
+      "seen_xgb_r2": 0.38,
+      "seen_ridge_r2": 0.22,
+      "firm_last4q_mean_r2": 0.44,
+      "firm_expanding_mean_r2": 0.168,
+      "heldout_xgb_mean_r2": 0.068,
+      "heldout_xgb_range": [
+        0.033,
+        0.082
+      ],
+      "heldout_ridge_mean_r2": 0.101,
+      "heldout_ridge_range": [
+        0.056,
+        0.119
+      ]
+    },
+    "firm_dummy_r2": {
+      "NET": 0.633,
+      "log_assets_lag1": 0.85
+    }
+  },
+  "portfolio_seeds_and_hedged_es": {
+    "seed42_market_hedged": {
+      "High_Hub": {
+        "market_beta": 1.07,
+        "es5_pct": -4.88,
+        "es_to_daily_sd": -2.29,
+        "market_hedged_es5_pct": -1.62
+      },
+      "Low_Hub": {
+        "market_beta": 0.84,
+        "es5_pct": -4.33,
+        "es_to_daily_sd": -2.398,
+        "market_hedged_es5_pct": -1.93
+      }
+    },
+    "summary_15_seeds": {
+      "log_spread_min": 10.09,
+      "log_spread_max": 16.18,
+      "log_tstat_min": 1.05,
+      "log_tstat_max": 1.69,
+      "simple_spread_min": 7.75,
+      "simple_spread_max": 13.89
+    },
+    "seeds": [
+      {
+        "seed": 42,
+        "r2": 0.597,
+        "log_spread_pct": 10.09,
+        "log_tstat": 1.05,
+        "simple_spread_pct": 7.75,
+        "es_high": -4.88,
+        "es_low": -4.33
+      },
+      {
+        "seed": 1,
+        "r2": 0.609,
+        "log_spread_pct": 13.88,
+        "log_tstat": 1.47,
+        "simple_spread_pct": 11.48,
+        "es_high": -4.85,
+        "es_low": -4.33
+      },
+      {
+        "seed": 2,
+        "r2": 0.603,
+        "log_spread_pct": 16.18,
+        "log_tstat": 1.69,
+        "simple_spread_pct": 13.89,
+        "es_high": -4.84,
+        "es_low": -4.36
+      },
+      {
+        "seed": 3,
+        "r2": 0.596,
+        "log_spread_pct": 11.38,
+        "log_tstat": 1.2,
+        "simple_spread_pct": 9.09,
+        "es_high": -4.86,
+        "es_low": -4.32
+      },
+      {
+        "seed": 4,
+        "r2": 0.607,
+        "log_spread_pct": 12.72,
+        "log_tstat": 1.35,
+        "simple_spread_pct": 10.34,
+        "es_high": -4.84,
+        "es_low": -4.33
+      },
+      {
+        "seed": 5,
+        "r2": 0.598,
+        "log_spread_pct": 11.62,
+        "log_tstat": 1.24,
+        "simple_spread_pct": 9.25,
+        "es_high": -4.82,
+        "es_low": -4.35
+      },
+      {
+        "seed": 6,
+        "r2": 0.594,
+        "log_spread_pct": 11.87,
+        "log_tstat": 1.25,
+        "simple_spread_pct": 9.48,
+        "es_high": -4.83,
+        "es_low": -4.35
+      },
+      {
+        "seed": 7,
+        "r2": 0.606,
+        "log_spread_pct": 12.54,
+        "log_tstat": 1.34,
+        "simple_spread_pct": 10.12,
+        "es_high": -4.82,
+        "es_low": -4.36
+      },
+      {
+        "seed": 8,
+        "r2": 0.608,
+        "log_spread_pct": 13.29,
+        "log_tstat": 1.39,
+        "simple_spread_pct": 10.89,
+        "es_high": -4.86,
+        "es_low": -4.34
+      },
+      {
+        "seed": 9,
+        "r2": 0.612,
+        "log_spread_pct": 11.89,
+        "log_tstat": 1.24,
+        "simple_spread_pct": 9.56,
+        "es_high": -4.85,
+        "es_low": -4.33
+      },
+      {
+        "seed": 10,
+        "r2": 0.601,
+        "log_spread_pct": 11.73,
+        "log_tstat": 1.23,
+        "simple_spread_pct": 9.36,
+        "es_high": -4.83,
+        "es_low": -4.38
+      },
+      {
+        "seed": 11,
+        "r2": 0.606,
+        "log_spread_pct": 14.88,
+        "log_tstat": 1.55,
+        "simple_spread_pct": 12.49,
+        "es_high": -4.87,
+        "es_low": -4.32
+      },
+      {
+        "seed": 12,
+        "r2": 0.601,
+        "log_spread_pct": 14.96,
+        "log_tstat": 1.57,
+        "simple_spread_pct": 12.67,
+        "es_high": -4.85,
+        "es_low": -4.33
+      },
+      {
+        "seed": 13,
+        "r2": 0.607,
+        "log_spread_pct": 12.25,
+        "log_tstat": 1.29,
+        "simple_spread_pct": 9.87,
+        "es_high": -4.87,
+        "es_low": -4.31
+      },
+      {
+        "seed": 14,
+        "r2": 0.6,
+        "log_spread_pct": 12.6,
+        "log_tstat": 1.31,
+        "simple_spread_pct": 10.29,
+        "es_high": -4.85,
+        "es_low": -4.34
+      }
+    ]
+  },
+  "qvar_covariance_and_event_days": {
+    "covariance_conventions": {
+      "centred_residuals": {
+        "mean_tci": 78.45,
+        "corr_with_baseline_net": 0.9996,
+        "twfe_NET": {
+          "corp_b": 24.3986,
+          "corp_se": 6.9121,
+          "corp_p": 0.0014,
+          "fintech_b": 10.8447,
+          "fintech_se": 5.9423,
+          "fintech_p": 0.078,
+          "r2": 0.6659,
+          "n_obs": 1116
+        },
+        "twfe_TO": {
+          "corp_b": 29.7278,
+          "corp_se": 8.6007,
+          "corp_p": 0.0017,
+          "fintech_b": 16.735,
+          "fintech_se": 7.9163,
+          "fintech_p": 0.0429,
+          "r2": 0.6788,
+          "n_obs": 1116
+        }
+      },
+      "uncentred_second_moment": {
+        "mean_tci": 95.53,
+        "corr_with_baseline_net": 0.8328,
+        "twfe_NET": {
+          "corp_b": 5.3284,
+          "corp_se": 1.439,
+          "corp_p": 0.0009,
+          "fintech_b": 6.0404,
+          "fintech_se": 2.0873,
+          "fintech_p": 0.007,
+          "r2": 0.6125,
+          "n_obs": 1116
+        },
+        "twfe_TO": {
+          "corp_b": 5.4759,
+          "corp_se": 1.5007,
+          "corp_p": 0.001,
+          "fintech_b": 6.3623,
+          "fintech_se": 2.1964,
+          "fintech_p": 0.007,
+          "r2": 0.6122,
+          "n_obs": 1116
+        }
+      },
+      "sample_corr_phi0": {
+        "mean_tci": 77.32,
+        "corr_with_baseline_net": 0.9659,
+        "twfe_NET": {
+          "corp_b": 22.877,
+          "corp_se": 7.3001,
+          "corp_p": 0.0038,
+          "fintech_b": 12.8488,
+          "fintech_se": 6.0458,
+          "fintech_p": 0.0419,
+          "r2": 0.6582,
+          "n_obs": 1116
+        },
+        "twfe_TO": {
+          "corp_b": 30.1389,
+          "corp_se": 9.3839,
+          "corp_p": 0.0031,
+          "fintech_b": 22.2327,
+          "fintech_se": 8.7161,
+          "fintech_p": 0.0161,
+          "r2": 0.6717,
+          "n_obs": 1116
+        }
+      }
+    },
+    "event_day_exclusion": {
+      "n_days_excluded": 25,
+      "corp_minus_bank_NET_all_days": {
+        "2023Q1": -14.2,
+        "2023Q2": -7.6,
+        "2023Q3": -1.7,
+        "2023Q4": 2.5
+      },
+      "corp_minus_bank_NET_excluding_event_days": {
+        "2023Q1": -17.9,
+        "2023Q2": -15.8,
+        "2023Q3": -8.6,
+        "2023Q4": -4.0
+      }
+    }
+  },
+  "aefes_reclassification": {
+    "split": "11_cyclical_or_international_vs_4_pure_domestic",
+    "NET": {
+      "b": 11.1573,
+      "se": 7.818,
+      "p": 0.1755
+    },
+    "TO": {
+      "b": 11.0958,
+      "se": 10.5673,
+      "p": 0.3115
+    }
+  },
+  "portfolio_15seed_ensemble": {
+    "n_days": 1187,
+    "single_thread_omp1_seed_summary": {
+      "seeds": [
+        {
+          "seed": 42,
+          "log_spread_pct": 11.81,
+          "simple_spread_pct": 9.46,
+          "log_spread_t": 1.23
+        },
+        {
+          "seed": 1,
+          "log_spread_pct": 12.2,
+          "simple_spread_pct": 9.9,
+          "log_spread_t": 1.27
+        },
+        {
+          "seed": 2,
+          "log_spread_pct": 15.53,
+          "simple_spread_pct": 13.17,
+          "log_spread_t": 1.62
+        },
+        {
+          "seed": 3,
+          "log_spread_pct": 14.62,
+          "simple_spread_pct": 12.28,
+          "log_spread_t": 1.53
+        },
+        {
+          "seed": 4,
+          "log_spread_pct": 13.35,
+          "simple_spread_pct": 11.15,
+          "log_spread_t": 1.39
+        },
+        {
+          "seed": 5,
+          "log_spread_pct": 15.53,
+          "simple_spread_pct": 13.27,
+          "log_spread_t": 1.65
+        },
+        {
+          "seed": 6,
+          "log_spread_pct": 14.12,
+          "simple_spread_pct": 11.66,
+          "log_spread_t": 1.47
+        },
+        {
+          "seed": 7,
+          "log_spread_pct": 13.9,
+          "simple_spread_pct": 11.5,
+          "log_spread_t": 1.46
+        },
+        {
+          "seed": 8,
+          "log_spread_pct": 14.05,
+          "simple_spread_pct": 11.65,
+          "log_spread_t": 1.46
+        },
+        {
+          "seed": 9,
+          "log_spread_pct": 13.6,
+          "simple_spread_pct": 11.25,
+          "log_spread_t": 1.41
+        },
+        {
+          "seed": 10,
+          "log_spread_pct": 11.38,
+          "simple_spread_pct": 9.08,
+          "log_spread_t": 1.2
+        },
+        {
+          "seed": 11,
+          "log_spread_pct": 13.59,
+          "simple_spread_pct": 11.18,
+          "log_spread_t": 1.41
+        },
+        {
+          "seed": 12,
+          "log_spread_pct": 13.46,
+          "simple_spread_pct": 11.07,
+          "log_spread_t": 1.4
+        },
+        {
+          "seed": 13,
+          "log_spread_pct": 15.16,
+          "simple_spread_pct": 12.84,
+          "log_spread_t": 1.6
+        },
+        {
+          "seed": 14,
+          "log_spread_pct": 12.91,
+          "simple_spread_pct": 10.47,
+          "log_spread_t": 1.36
+        }
+      ],
+      "log_spread_min": 11.38,
+      "log_spread_max": 15.53,
+      "simple_spread_min": 9.08,
+      "simple_spread_max": 13.27
+    },
+    "pooled_usd": {
+      "low_hub": {
+        "ann_log_ret_pct": 5.95,
+        "ann_simple_ret_pct": 18.92,
+        "ann_vol_pct": 28.69,
+        "sharpe": 0.207,
+        "max_drawdown_pct": -33.4,
+        "daily_es5_pct": -4.33,
+        "es_to_vol": -0.151,
+        "capm_alpha_pct": -4.0,
+        "capm_t": -0.55,
+        "two_factor_alpha_pct": 4.19,
+        "two_factor_t": 1.05,
+        "beta_mkt_2f": 0.955,
+        "beta_smb_2f": 0.654,
+        "xu100_beta": 0.84,
+        "market_hedged_es5_pct": -1.93
+      },
+      "equal_weight": {
+        "ann_log_ret_pct": 12.82,
+        "ann_simple_ret_pct": 24.61,
+        "ann_vol_pct": 29.54,
+        "sharpe": 0.434,
+        "max_drawdown_pct": -28.14,
+        "daily_es5_pct": -4.39,
+        "es_to_vol": -0.149,
+        "capm_alpha_pct": 1.53,
+        "capm_t": 0.33,
+        "two_factor_alpha_pct": 4.83,
+        "two_factor_t": 1.2,
+        "beta_mkt_2f": 0.999,
+        "beta_smb_2f": 0.264,
+        "xu100_beta": 0.95,
+        "market_hedged_es5_pct": -1.19
+      },
+      "high_hub": {
+        "ann_log_ret_pct": 19.63,
+        "ann_simple_ret_pct": 30.25,
+        "ann_vol_pct": 33.67,
+        "sharpe": 0.583,
+        "max_drawdown_pct": -31.3,
+        "daily_es5_pct": -4.84,
+        "es_to_vol": -0.144,
+        "capm_alpha_pct": 7.01,
+        "capm_t": 1.04,
+        "two_factor_alpha_pct": 5.42,
+        "two_factor_t": 0.83,
+        "beta_mkt_2f": 1.042,
+        "beta_smb_2f": -0.127,
+        "xu100_beta": 1.06,
+        "market_hedged_es5_pct": -1.61
+      },
+      "high_minus_low": {
+        "log_spread_pct": 13.68,
+        "log_spread_t_iid": 1.45,
+        "log_spread_t_hac": 1.24,
+        "simple_spread_pct": 11.33,
+        "simple_spread_t_iid": 1.19,
+        "es5_diff_pct": -0.5,
+        "es5_boot_p_twosided": 0.003,
+        "hedged_es5_diff_pct": 0.32,
+        "hedged_es5_ci95": [
+          -0.07,
+          0.6
+        ],
+        "hedged_es5_boot_p_twosided": 0.089,
+        "capm_alpha_pct": 11.01,
+        "capm_t": 1.06,
+        "capm_alpha_ci95": [
+          -9.4,
+          31.4
+        ],
+        "two_factor_alpha_pct": 1.23,
+        "two_factor_t": 0.17,
+        "two_factor_alpha_ci95": [
+          -13.1,
+          15.6
+        ],
+        "beta_mkt_2f": 0.087,
+        "beta_smb_2f": -0.781
+      },
+      "sector_shares_pct_seed42": {
+        "high_hub": {
+          "Bank": 47.8,
+          "Corporate": 50.4,
+          "FinTech_Brokerage": 1.8
+        },
+        "low_hub": {
+          "FinTech_Brokerage": 64.6,
+          "Corporate": 33.0,
+          "Bank": 2.3
+        }
+      }
+    },
+    "pooled_try": {
+      "low_hub": {
+        "ann_log_ret_pct": 33.61,
+        "ann_simple_ret_pct": 46.28,
+        "ann_vol_pct": 27.51,
+        "sharpe": 1.222,
+        "max_drawdown_pct": -30.13,
+        "daily_es5_pct": -4.05,
+        "es_to_vol": -0.147,
+        "capm_alpha_pct": 0.96,
+        "capm_t": 0.13,
+        "two_factor_alpha_pct": 5.64,
+        "two_factor_t": 1.41,
+        "beta_mkt_2f": 0.949,
+        "beta_smb_2f": 0.651,
+        "xu100_beta": 0.83,
+        "market_hedged_es5_pct": -1.92
+      },
+      "equal_weight": {
+        "ann_log_ret_pct": 40.47,
+        "ann_simple_ret_pct": 51.93,
+        "ann_vol_pct": 28.21,
+        "sharpe": 1.434,
+        "max_drawdown_pct": -24.41,
+        "daily_es5_pct": -4.1,
+        "es_to_vol": -0.145,
+        "capm_alpha_pct": 3.26,
+        "capm_t": 0.7,
+        "two_factor_alpha_pct": 5.13,
+        "two_factor_t": 1.27,
+        "beta_mkt_2f": 0.991,
+        "beta_smb_2f": 0.26,
+        "xu100_beta": 0.94,
+        "market_hedged_es5_pct": -1.18
+      },
+      "high_hub": {
+        "ann_log_ret_pct": 47.29,
+        "ann_simple_ret_pct": 57.52,
+        "ann_vol_pct": 32.35,
+        "sharpe": 1.462,
+        "max_drawdown_pct": -30.27,
+        "daily_es5_pct": -4.55,
+        "es_to_vol": -0.141,
+        "capm_alpha_pct": 5.51,
+        "capm_t": 0.82,
+        "two_factor_alpha_pct": 4.57,
+        "two_factor_t": 0.69,
+        "beta_mkt_2f": 1.033,
+        "beta_smb_2f": -0.131,
+        "xu100_beta": 1.06,
+        "market_hedged_es5_pct": -1.62
+      },
+      "high_minus_low": {
+        "log_spread_pct": 13.68,
+        "log_spread_t_iid": 1.45,
+        "log_spread_t_hac": 1.24,
+        "simple_spread_pct": 11.24,
+        "simple_spread_t_iid": 1.18,
+        "es5_diff_pct": -0.5,
+        "es5_boot_p_twosided": 0.014,
+        "hedged_es5_diff_pct": 0.3,
+        "hedged_es5_ci95": [
+          -0.08,
+          0.59
+        ],
+        "hedged_es5_boot_p_twosided": 0.1,
+        "capm_alpha_pct": 4.54,
+        "capm_t": 0.43,
+        "capm_alpha_ci95": [
+          -16.2,
+          25.3
+        ],
+        "two_factor_alpha_pct": -1.07,
+        "two_factor_t": -0.15,
+        "two_factor_alpha_ci95": [
+          -15.4,
+          13.2
+        ],
+        "beta_mkt_2f": 0.084,
+        "beta_smb_2f": -0.783
+      }
+    },
+    "within_sector_usd": {
+      "low_hub": {
+        "ann_log_ret_pct": 15.26,
+        "ann_simple_ret_pct": 27.78,
+        "ann_vol_pct": 29.08,
+        "sharpe": 0.525,
+        "max_drawdown_pct": -29.4,
+        "daily_es5_pct": -4.3,
+        "es_to_vol": -0.148,
+        "capm_alpha_pct": 4.47,
+        "capm_t": 0.78,
+        "two_factor_alpha_pct": 8.39,
+        "two_factor_t": 1.71,
+        "beta_mkt_2f": 0.966,
+        "beta_smb_2f": 0.313,
+        "xu100_beta": 0.91,
+        "market_hedged_es5_pct": -1.51
+      },
+      "high_hub": {
+        "ann_log_ret_pct": 10.07,
+        "ann_simple_ret_pct": 21.06,
+        "ann_vol_pct": 31.35,
+        "sharpe": 0.321,
+        "max_drawdown_pct": -31.16,
+        "daily_es5_pct": -4.67,
+        "es_to_vol": -0.149,
+        "capm_alpha_pct": -1.77,
+        "capm_t": -0.34,
+        "two_factor_alpha_pct": 0.83,
+        "two_factor_t": 0.17,
+        "beta_mkt_2f": 1.035,
+        "beta_smb_2f": 0.208,
+        "xu100_beta": 1.0,
+        "market_hedged_es5_pct": -1.34
+      },
+      "high_minus_low": {
+        "log_spread_pct": -5.2,
+        "log_spread_t_iid": -0.92,
+        "log_spread_t_hac": -0.86,
+        "simple_spread_pct": -6.72,
+        "simple_spread_t_iid": -1.18,
+        "es5_diff_pct": -0.37,
+        "es5_boot_p_twosided": 0.002,
+        "hedged_es5_diff_pct": 0.17,
+        "hedged_es5_ci95": [
+          -0.02,
+          0.36
+        ],
+        "hedged_es5_boot_p_twosided": 0.082,
+        "capm_alpha_pct": -6.24,
+        "capm_t": -1.05,
+        "capm_alpha_ci95": [
+          -17.9,
+          5.4
+        ],
+        "two_factor_alpha_pct": -7.56,
+        "two_factor_t": -1.31,
+        "two_factor_alpha_ci95": [
+          -18.9,
+          3.8
+        ],
+        "beta_mkt_2f": 0.07,
+        "beta_smb_2f": -0.105
+      }
+    }
+  },
+  "round2_event_days_and_covar": {
+    "max_eig_202_windows_10day_step": 0.749,
+    "n_windows_10day_step": 202,
+    "baseline_qvar": {
+      "NET_trend_dev": {
+        "mean_dev_2023Q3_2024Q2": 2.55,
+        "mean_dev_2023Q2_2025Q1": -5.16,
+        "largest_4q_pre_dev": 1.19,
+        "pre_residual_sd": 3.04,
+        "gap_2022Q1_2023Q1_mean": -15.4
+      },
+      "TO_trend_dev": {
+        "mean_dev_2023Q3_2024Q2": -1.13,
+        "mean_dev_2023Q2_2025Q1": -11.42,
+        "largest_4q_pre_dev": 2.59,
+        "pre_residual_sd": 4.4,
+        "gap_2022Q1_2023Q1_mean": -18.3
+      },
+      "NET_2023Q3_2024Q2_vs_2022Q1_2023Q1": {
+        "b": 16.0088,
+        "se": 6.4156,
+        "p": 0.0317,
+        "r2": 0.758,
+        "n_obs": 324
+      }
+    },
+    "no_event_days_qvar": {
+      "NET_trend_dev": {
+        "mean_dev_2023Q3_2024Q2": 0.21,
+        "mean_dev_2023Q2_2025Q1": -6.68,
+        "largest_4q_pre_dev": 1.29,
+        "pre_residual_sd": 3.44,
+        "gap_2022Q1_2023Q1_mean": -16.1
+      },
+      "TO_trend_dev": {
+        "mean_dev_2023Q3_2024Q2": -3.88,
+        "mean_dev_2023Q2_2025Q1": -13.14,
+        "largest_4q_pre_dev": 2.62,
+        "pre_residual_sd": 4.85,
+        "gap_2022Q1_2023Q1_mean": -19.0
+      },
+      "NET_full": {
+        "b": 22.0642,
+        "se": 6.6016,
+        "p": 0.0022,
+        "r2": 0.6718,
+        "n_obs": 1115
+      },
+      "NET_vs_2022Q1_2023Q1": {
+        "b": 8.7927,
+        "se": 5.5815,
+        "p": 0.1326,
+        "r2": 0.7322,
+        "n_obs": 683
+      },
+      "NET_sector_trends": {
+        "b": -3.6821,
+        "se": 6.3567,
+        "p": 0.5667,
+        "r2": 0.6895,
+        "n_obs": 1115
+      },
+      "NET_2023Q3_2024Q2_vs_2022Q1_2023Q1": {
+        "b": 13.3813,
+        "se": 5.919,
+        "p": 0.0473,
+        "r2": 0.7645,
+        "n_obs": 324
+      },
+      "TO_full": {
+        "b": 27.2092,
+        "se": 8.2685,
+        "p": 0.0026,
+        "r2": 0.6831,
+        "n_obs": 1115
+      },
+      "TO_vs_2022Q1_2023Q1": {
+        "b": 8.6733,
+        "se": 6.4338,
+        "p": 0.1944,
+        "r2": 0.7503,
+        "n_obs": 683
+      },
+      "TO_sector_trends": {
+        "b": -7.8438,
+        "se": 7.4581,
+        "p": 0.3013,
+        "r2": 0.7021,
+        "n_obs": 1115
+      }
+    },
+    "delta_covar_counterfactuals": {
+      "all_days_trend_dev": {
+        "mean_dev_2023Q3_2024Q2": 0.25,
+        "mean_dev_2023Q2_2025Q1": -0.028,
+        "largest_4q_pre_dev": 0.104,
+        "pre_residual_sd": 0.129,
+        "gap_2022Q1_2023Q1_mean": -0.1
+      },
+      "all_days_full": {
+        "b": 0.352,
+        "se": 0.1343,
+        "p": 0.0136,
+        "r2": 0.743,
+        "n_obs": 1115
+      },
+      "all_days_sector_trends": {
+        "b": 0.0587,
+        "se": 0.1735,
+        "p": 0.7374,
+        "r2": 0.7483,
+        "n_obs": 1115
+      },
+      "all_days_vs_2022Q1_2023Q1": {
+        "b": 0.1414,
+        "se": 0.1539,
+        "p": 0.3706,
+        "r2": 0.7871,
+        "n_obs": 683
+      },
+      "all_days_2023Q3_2024Q2_vs_2022Q1_2023Q1": {
+        "b": 0.3894,
+        "se": 0.1501,
+        "p": 0.0268,
+        "r2": 0.7845,
+        "n_obs": 324
+      },
+      "placebos": {
+        "2021Q2_2023Q1": {
+          "b": 0.3,
+          "se": 0.1183,
+          "p": 0.022,
+          "r2": 0.7538,
+          "n_obs": 612
+        },
+        "2021Q1_2022Q4": {
+          "b": 0.3073,
+          "se": 0.1063,
+          "p": 0.0112,
+          "r2": 0.7619,
+          "n_obs": 576
+        },
+        "2020Q4_2022Q3": {
+          "b": 0.2806,
+          "se": 0.1101,
+          "p": 0.0232,
+          "r2": 0.7684,
+          "n_obs": 540
+        }
+      },
+      "no_event_days_trend_dev": {
+        "mean_dev_2023Q3_2024Q2": 0.223,
+        "mean_dev_2023Q2_2025Q1": -0.041,
+        "largest_4q_pre_dev": 0.098,
+        "pre_residual_sd": 0.125,
+        "gap_2022Q1_2023Q1_mean": -0.0
+      },
+      "no_event_days_full": {
+        "b": 0.3513,
+        "se": 0.1363,
+        "p": 0.0151,
+        "r2": 0.7172,
+        "n_obs": 1115
+      },
+      "no_event_days_2023Q3_2024Q2_vs_2022Q1_2023Q1": {
+        "b": 0.3667,
+        "se": 0.1421,
+        "p": 0.0274,
+        "r2": 0.7756,
+        "n_obs": 324
+      }
+    }
+  },
+  "round2_bilateral_a4_and_cis": {
+    "bilateral_broker_variance_shares": {
+      "pre_tightening": {
+        "Banks": {
+          "Banks": 42.12,
+          "Brokers": 5.17,
+          "Corporates": 29.77,
+          "Leasing": 3.53,
+          "Tech": 5.99
+        },
+        "Brokers": {
+          "Banks": 19.98,
+          "Brokers": 11.14,
+          "Corporates": 22.55,
+          "Leasing": 3.26,
+          "Tech": 7.12
+        },
+        "Corporates": {
+          "Banks": 25.66,
+          "Brokers": 5.14,
+          "Corporates": 37.7,
+          "Leasing": 2.99,
+          "Tech": 6.97
+        },
+        "Leasing": {
+          "Banks": 25.21,
+          "Brokers": 7.13,
+          "Corporates": 27.02,
+          "Leasing": 1.82,
+          "Tech": 8.45
+        },
+        "Tech": {
+          "Banks": 21.63,
+          "Brokers": 6.91,
+          "Corporates": 29.01,
+          "Leasing": 3.75,
+          "Tech": 9.14
+        }
+      },
+      "tightening": {
+        "Banks": {
+          "Banks": 39.86,
+          "Brokers": 6.66,
+          "Corporates": 32.52,
+          "Leasing": 3.66,
+          "Tech": 3.46
+        },
+        "Brokers": {
+          "Banks": 19.58,
+          "Brokers": 11.92,
+          "Corporates": 33.25,
+          "Leasing": 4.14,
+          "Tech": 7.31
+        },
+        "Corporates": {
+          "Banks": 21.62,
+          "Brokers": 7.17,
+          "Corporates": 45.87,
+          "Leasing": 2.87,
+          "Tech": 5.86
+        },
+        "Leasing": {
+          "Banks": 24.91,
+          "Brokers": 10.51,
+          "Corporates": 31.5,
+          "Leasing": 2.86,
+          "Tech": 7.48
+        },
+        "Tech": {
+          "Banks": 12.89,
+          "Brokers": 9.5,
+          "Corporates": 33.92,
+          "Leasing": 3.91,
+          "Tech": 8.28
+        }
+      }
+    },
+    "table_a4_post_tightening_through_2026Q4": {
+      "Brokers": {
+        "TO": 53.81,
+        "FROM": 73.0,
+        "NET": -19.2
+      },
+      "Leasing": {
+        "TO": 53.5,
+        "FROM": 75.3,
+        "NET": -21.79
+      },
+      "Tech": {
+        "TO": 44.7,
+        "FROM": 72.07,
+        "NET": -27.37
+      }
+    },
+    "volume_twoway_clustered_ci95": {
+      "ipo_cohort_9": {
+        "b": -5.12,
+        "se": 3.61,
+        "ci95": [
+          -13.4,
+          3.2
+        ],
+        "n_obs": 162
+      },
+      "core_brokerages_5": {
+        "b": 1.92,
+        "se": 1.57,
+        "ci95": [
+          -2.4,
+          6.3
+        ],
+        "n_obs": 165
+      }
+    }
+  },
+  "round3_option_b": {
+    "bilateral_405w": {
+      "max_net_diff_vs_stage1": 0.0,
+      "n_windows": 405,
+      "n_event_days": 25,
+      "from_corp_by_group_regime": {
+        "Pre": {
+          "Banks": 29.74,
+          "Brokers": 22.53,
+          "Corporates": 37.68,
+          "Leasing": 27.0,
+          "Tech": 29.01
+        },
+        "Tight": {
+          "Banks": 32.45,
+          "Brokers": 33.22,
+          "Corporates": 45.88,
+          "Leasing": 31.46,
+          "Tech": 33.91
+        },
+        "Post": {
+          "Banks": 34.1,
+          "Brokers": 30.41,
+          "Corporates": 40.68,
+          "Leasing": 33.06,
+          "Tech": 31.69
+        }
+      },
+      "from_bank_by_group_regime": {
+        "Pre": {
+          "Banks": 42.15,
+          "Brokers": 19.99,
+          "Corporates": 25.65,
+          "Leasing": 25.22,
+          "Tech": 21.64
+        },
+        "Tight": {
+          "Banks": 39.89,
+          "Brokers": 19.57,
+          "Corporates": 21.6,
+          "Leasing": 24.93,
+          "Tech": 12.89
+        },
+        "Post": {
+          "Banks": 38.53,
+          "Brokers": 22.0,
+          "Corporates": 26.23,
+          "Leasing": 24.35,
+          "Tech": 20.96
+        }
+      },
+      "per_sender_broker_inflow": {
+        "corp_15": {
+          "Post": 2.03,
+          "Pre": 1.5,
+          "Tight": 2.21
+        },
+        "bank_9": {
+          "Post": 2.44,
+          "Pre": 2.22,
+          "Tight": 2.17
+        }
+      },
+      "annual_corp_to_brokers": {
+        "2019": 14.36,
+        "2020": 24.1,
+        "2021": 23.75,
+        "2022": 26.17,
+        "2023": 33.31,
+        "2024": 32.65,
+        "2025": 30.33,
+        "2026": 30.75
+      },
+      "q2023q1_corp_to_brokers": 29.57,
+      "individual_5_brokers": {
+        "GEDIK.IS": {
+          "Pre": 18.08,
+          "Tight": 30.41,
+          "Post": 25.65,
+          "Change": 12.33
+        },
+        "GLBMD.IS": {
+          "Pre": 23.82,
+          "Tight": 28.5,
+          "Post": 24.81,
+          "Change": 4.68
+        },
+        "INFO.IS": {
+          "Pre": 22.39,
+          "Tight": 34.72,
+          "Post": 29.11,
+          "Change": 12.33
+        },
+        "INVEO.IS": {
+          "Pre": 19.78,
+          "Tight": 36.02,
+          "Post": 33.41,
+          "Change": 16.23
+        },
+        "ISMEN.IS": {
+          "Pre": 28.6,
+          "Tight": 36.43,
+          "Post": 39.06,
+          "Change": 7.83
+        }
+      },
+      "individual_mean_change": 10.68,
+      "individual_paired_p": 0.006,
+      "trend_all_days": {
+        "pre_slope_per_qtr": 0.86,
+        "tightening_dev_from_trend": -0.12,
+        "max_abs_4q_dev_pre": 3.73
+      },
+      "trend_no_event_days": {
+        "pre_slope_per_qtr": 0.82,
+        "tightening_dev_from_trend": 0.35,
+        "max_abs_4q_dev_pre": 3.75
+      },
+      "did_and_perm": {
+        "all_days": {
+          "all_others": {
+            "full": {
+              "b": 4.85,
+              "se": 2.03,
+              "p": 0.0231,
+              "ci95": [
+                0.71,
+                8.98
+              ],
+              "n_obs": 1152
+            },
+            "ref_2022Q1": {
+              "b": 4.51,
+              "se": 1.65,
+              "p": 0.0131,
+              "ci95": [
+                1.06,
+                7.95
+              ],
+              "n_obs": 720
+            },
+            "own_trend": {
+              "b": 2.64,
+              "se": 2.53,
+              "p": 0.3039,
+              "ci95": [
+                -2.51,
+                7.8
+              ],
+              "n_obs": 1152
+            },
+            "placebos": {
+              "2021Q2-2023Q1": {
+                "b": 0.35,
+                "se": 2.16,
+                "p": 0.8735,
+                "ci95": [
+                  -4.23,
+                  4.92
+                ],
+                "n_obs": 612
+              },
+              "2021Q1-2022Q4": {
+                "b": 0.1,
+                "se": 2.1,
+                "p": 0.9609,
+                "ci95": [
+                  -4.36,
+                  4.57
+                ],
+                "n_obs": 576
+              },
+              "2020Q4-2022Q3": {
+                "b": 1.49,
+                "se": 1.78,
+                "p": 0.4177,
+                "ci95": [
+                  -2.34,
+                  5.32
+                ],
+                "n_obs": 540
+              }
+            }
+          },
+          "banks": {
+            "full": {
+              "b": 7.97,
+              "se": 2.42,
+              "p": 0.0058,
+              "ci95": [
+                2.75,
+                13.19
+              ],
+              "n_obs": 448
+            },
+            "ref_2022Q1": {
+              "b": 1.47,
+              "se": 1.78,
+              "p": 0.4235,
+              "ci95": [
+                -2.37,
+                5.31
+              ],
+              "n_obs": 280
+            },
+            "own_trend": {
+              "b": -1.14,
+              "se": 3.05,
+              "p": 0.7144,
+              "ci95": [
+                -7.73,
+                5.45
+              ],
+              "n_obs": 448
+            },
+            "placebos": {
+              "2021Q2-2023Q1": {
+                "b": 7.74,
+                "se": 2.49,
+                "p": 0.0083,
+                "ci95": [
+                  2.36,
+                  13.11
+                ],
+                "n_obs": 238
+              },
+              "2021Q1-2022Q4": {
+                "b": 6.94,
+                "se": 2.55,
+                "p": 0.0174,
+                "ci95": [
+                  1.44,
+                  12.45
+                ],
+                "n_obs": 224
+              },
+              "2020Q4-2022Q3": {
+                "b": 7.35,
+                "se": 2.22,
+                "p": 0.0056,
+                "ci95": [
+                  2.56,
+                  12.14
+                ],
+                "n_obs": 210
+              }
+            }
+          },
+          "corporates": {
+            "full": {
+              "b": 2.48,
+              "se": 2.45,
+              "p": 0.3244,
+              "ci95": [
+                -2.65,
+                7.61
+              ],
+              "n_obs": 640
+            },
+            "ref_2022Q1": {
+              "b": 6.55,
+              "se": 2.22,
+              "p": 0.0081,
+              "ci95": [
+                1.91,
+                11.18
+              ],
+              "n_obs": 400
+            },
+            "own_trend": {
+              "b": 5.42,
+              "se": 3.23,
+              "p": 0.1101,
+              "ci95": [
+                -1.35,
+                12.18
+              ],
+              "n_obs": 640
+            },
+            "placebos": {
+              "2021Q2-2023Q1": {
+                "b": -4.95,
+                "se": 2.39,
+                "p": 0.0547,
+                "ci95": [
+                  -10.02,
+                  0.11
+                ],
+                "n_obs": 340
+              },
+              "2021Q1-2022Q4": {
+                "b": -4.77,
+                "se": 2.46,
+                "p": 0.0719,
+                "ci95": [
+                  -10.01,
+                  0.48
+                ],
+                "n_obs": 320
+              },
+              "2020Q4-2022Q3": {
+                "b": -2.23,
+                "se": 2.41,
+                "p": 0.3713,
+                "ci95": [
+                  -7.4,
+                  2.94
+                ],
+                "n_obs": 300
+              }
+            }
+          },
+          "tech": {
+            "full": {
+              "b": 5.78,
+              "se": 2.34,
+              "p": 0.0329,
+              "ci95": [
+                0.57,
+                10.99
+              ],
+              "n_obs": 320
+            },
+            "ref_2022Q1": {
+              "b": 3.86,
+              "se": 2.43,
+              "p": 0.1425,
+              "ci95": [
+                -1.54,
+                9.27
+              ],
+              "n_obs": 200
+            },
+            "own_trend": {
+              "b": 0.5,
+              "se": 3.38,
+              "p": 0.8842,
+              "ci95": [
+                -7.02,
+                8.03
+              ],
+              "n_obs": 320
+            },
+            "placebos": {
+              "2021Q2-2023Q1": {
+                "b": 2.78,
+                "se": 3.21,
+                "p": 0.4067,
+                "ci95": [
+                  -4.38,
+                  9.95
+                ],
+                "n_obs": 170
+              },
+              "2021Q1-2022Q4": {
+                "b": 2.69,
+                "se": 2.93,
+                "p": 0.3813,
+                "ci95": [
+                  -3.85,
+                  9.22
+                ],
+                "n_obs": 160
+              },
+              "2020Q4-2022Q3": {
+                "b": 3.22,
+                "se": 2.47,
+                "p": 0.2215,
+                "ci95": [
+                  -2.28,
+                  8.72
+                ],
+                "n_obs": 150
+              }
+            }
+          },
+          "perm_ref_2019Q1": {
+            "obs_diff": 4.85,
+            "p_perm": 0.0093,
+            "n_combos": 376992,
+            "loo_min": 3.46,
+            "loo_max": 6.35
+          },
+          "perm_ref_2022Q1": {
+            "obs_diff": 4.51,
+            "p_perm": 0.0242,
+            "n_combos": 376992,
+            "loo_min": 3.35,
+            "loo_max": 5.37
+          }
+        },
+        "no_event_days": {
+          "all_others": {
+            "full": {
+              "b": 5.08,
+              "se": 1.98,
+              "p": 0.0154,
+              "ci95": [
+                1.04,
+                9.11
+              ],
+              "n_obs": 1152
+            },
+            "ref_2022Q1": {
+              "b": 5.02,
+              "se": 1.61,
+              "p": 0.0056,
+              "ci95": [
+                1.65,
+                8.39
+              ],
+              "n_obs": 720
+            },
+            "own_trend": {
+              "b": 3.19,
+              "se": 2.36,
+              "p": 0.1865,
+              "ci95": [
+                -1.63,
+                8.01
+              ],
+              "n_obs": 1152
+            }
+          },
+          "banks": {
+            "full": {
+              "b": 8.73,
+              "se": 2.35,
+              "p": 0.0026,
+              "ci95": [
+                3.67,
+                13.8
+              ],
+              "n_obs": 448
+            },
+            "ref_2022Q1": {
+              "b": 2.41,
+              "se": 1.74,
+              "p": 0.1902,
+              "ci95": [
+                -1.35,
+                6.17
+              ],
+              "n_obs": 280
+            },
+            "own_trend": {
+              "b": 0.1,
+              "se": 2.83,
+              "p": 0.9716,
+              "ci95": [
+                -6.01,
+                6.22
+              ],
+              "n_obs": 448
+            }
+          },
+          "corporates": {
+            "full": {
+              "b": 2.61,
+              "se": 2.35,
+              "p": 0.2798,
+              "ci95": [
+                -2.3,
+                7.53
+              ],
+              "n_obs": 640
+            },
+            "ref_2022Q1": {
+              "b": 7.05,
+              "se": 1.86,
+              "p": 0.0013,
+              "ci95": [
+                3.15,
+                10.94
+              ],
+              "n_obs": 400
+            },
+            "own_trend": {
+              "b": 5.92,
+              "se": 2.86,
+              "p": 0.0524,
+              "ci95": [
+                -0.07,
+                11.91
+              ],
+              "n_obs": 640
+            }
+          },
+          "tech": {
+            "full": {
+              "b": 5.13,
+              "se": 2.47,
+              "p": 0.0646,
+              "ci95": [
+                -0.37,
+                10.64
+              ],
+              "n_obs": 320
+            },
+            "ref_2022Q1": {
+              "b": 3.48,
+              "se": 2.32,
+              "p": 0.1643,
+              "ci95": [
+                -1.69,
+                8.64
+              ],
+              "n_obs": 200
+            },
+            "own_trend": {
+              "b": -0.35,
+              "se": 3.02,
+              "p": 0.9108,
+              "ci95": [
+                -7.07,
+                6.38
+              ],
+              "n_obs": 320
+            }
+          },
+          "perm_ref_2019Q1": {
+            "obs_diff": 5.08,
+            "p_perm": 0.0084,
+            "n_combos": 376992,
+            "loo_min": 3.49,
+            "loo_max": 6.47
+          },
+          "perm_ref_2022Q1": {
+            "obs_diff": 5.02,
+            "p_perm": 0.0079,
+            "n_combos": 376992,
+            "loo_min": 3.73,
+            "loo_max": 5.79
+          }
+        }
+      }
+    },
+    "expanded_45f": {
+      "n_windows": 221,
+      "core_36_same_window_brokers": {
+        "n_treat": 5,
+        "raw_change": 6.09,
+        "rel_other_diff": 4.37,
+        "perm_p_100k": 0.0362
+      },
+      "groups_45_panel": {
+        "Core_5_Brokers": {
+          "regime_means": {
+            "Post": 25.07,
+            "Pre": 23.86,
+            "Tight": 28.29
+          },
+          "did_vs_others": {
+            "b": 2.54,
+            "se": 1.82,
+            "p": 0.1809,
+            "ci95": [
+              -1.3,
+              6.38
+            ],
+            "n_obs": 810
+          },
+          "n_treat": 5,
+          "raw_change": 4.43,
+          "rel_other_diff": 2.54,
+          "perm_p_100k": 0.1924
+        },
+        "New_2_Brokers_OYYAT_UNLU": {
+          "regime_means": {
+            "Post": 27.62,
+            "Pre": 31.6,
+            "Tight": 32.22
+          },
+          "did_vs_others": {
+            "b": -1.63,
+            "se": 1.71,
+            "p": 0.3531,
+            "ci95": [
+              -5.24,
+              1.97
+            ],
+            "n_obs": 810
+          },
+          "n_treat": 2,
+          "raw_change": 0.61,
+          "rel_other_diff": -1.63,
+          "perm_p_100k": 0.5993
+        },
+        "All_7_Brokerages": {
+          "regime_means": {
+            "Post": 25.8,
+            "Pre": 26.07,
+            "Tight": 29.41
+          },
+          "did_vs_others": {
+            "b": 1.38,
+            "se": 1.44,
+            "p": 0.35,
+            "ci95": [
+              -1.65,
+              4.42
+            ],
+            "n_obs": 810
+          },
+          "n_treat": 7,
+          "raw_change": 3.34,
+          "rel_other_diff": 1.38,
+          "perm_p_100k": 0.4143
+        },
+        "Software_FinTech_7_IPOs": {
+          "regime_means": {
+            "Post": 25.74,
+            "Pre": 22.41,
+            "Tight": 25.34
+          },
+          "did_vs_others": {
+            "b": 0.9,
+            "se": 1.78,
+            "p": 0.6194,
+            "ci95": [
+              -2.86,
+              4.66
+            ],
+            "n_obs": 810
+          },
+          "n_treat": 7,
+          "raw_change": 2.93,
+          "rel_other_diff": 0.9,
+          "perm_p_100k": 0.596
+        },
+        "All_9_IPO_Entrants": {
+          "regime_means": {
+            "Post": 26.16,
+            "Pre": 24.45,
+            "Tight": 26.87
+          },
+          "did_vs_others": {
+            "b": 0.31,
+            "se": 1.28,
+            "p": 0.8128,
+            "ci95": [
+              -2.39,
+              3.0
+            ],
+            "n_obs": 810
+          },
+          "n_treat": 9,
+          "raw_change": 2.42,
+          "rel_other_diff": 0.31,
+          "perm_p_100k": 0.8439
+        }
+      }
+    },
+    "bilateral_covar": {
+      "covar_corp_means": {
+        "Pre": {
+          "Banks": 2.605,
+          "Brokers": 1.816,
+          "Corporates": 2.459,
+          "Leasing": 2.569,
+          "Tech": 2.528
+        },
+        "Tight": {
+          "Banks": 3.02,
+          "Brokers": 2.519,
+          "Corporates": 2.95,
+          "Leasing": 2.545,
+          "Tech": 2.849
+        },
+        "Post": {
+          "Banks": 2.242,
+          "Brokers": 1.434,
+          "Corporates": 2.071,
+          "Leasing": 1.721,
+          "Tech": 1.88
+        }
+      },
+      "covar_bank_means": {
+        "Pre": {
+          "Banks": 3.289,
+          "Brokers": 1.878,
+          "Corporates": 2.02,
+          "Leasing": 2.342,
+          "Tech": 2.286
+        },
+        "Tight": {
+          "Banks": 3.697,
+          "Brokers": 2.188,
+          "Corporates": 1.965,
+          "Leasing": 2.454,
+          "Tech": 1.709
+        },
+        "Post": {
+          "Banks": 2.931,
+          "Brokers": 1.582,
+          "Corporates": 1.901,
+          "Leasing": 1.816,
+          "Tech": 1.926
+        }
+      },
+      "beta05_corp_means": {
+        "Pre": {
+          "Banks": 1.041,
+          "Brokers": 0.711,
+          "Corporates": 0.97,
+          "Leasing": 1.009,
+          "Tech": 1.007
+        },
+        "Tight": {
+          "Banks": 0.966,
+          "Brokers": 0.814,
+          "Corporates": 0.927,
+          "Leasing": 0.812,
+          "Tech": 0.899
+        },
+        "Post": {
+          "Banks": 1.056,
+          "Brokers": 0.677,
+          "Corporates": 0.973,
+          "Leasing": 0.805,
+          "Tech": 0.887
+        }
+      },
+      "beta50_corp_means": {
+        "Pre": {
+          "Banks": 0.971,
+          "Brokers": 0.557,
+          "Corporates": 0.859,
+          "Leasing": 0.717,
+          "Tech": 0.744
+        },
+        "Tight": {
+          "Banks": 0.912,
+          "Brokers": 0.77,
+          "Corporates": 0.917,
+          "Leasing": 0.884,
+          "Tech": 0.771
+        },
+        "Post": {
+          "Banks": 0.972,
+          "Brokers": 0.824,
+          "Corporates": 0.879,
+          "Leasing": 0.69,
+          "Tech": 0.759
+        }
+      },
+      "beta_asym_corp_means": {
+        "Pre": {
+          "Banks": 0.07,
+          "Brokers": 0.154,
+          "Corporates": 0.111,
+          "Leasing": 0.293,
+          "Tech": 0.263
+        },
+        "Tight": {
+          "Banks": 0.054,
+          "Brokers": 0.044,
+          "Corporates": 0.01,
+          "Leasing": -0.072,
+          "Tech": 0.128
+        },
+        "Post": {
+          "Banks": 0.083,
+          "Brokers": -0.148,
+          "Corporates": 0.094,
+          "Leasing": 0.115,
+          "Tech": 0.128
+        }
+      },
+      "beta05_bank_means": {
+        "Pre": {
+          "Banks": 0.948,
+          "Brokers": 0.555,
+          "Corporates": 0.587,
+          "Leasing": 0.673,
+          "Tech": 0.665
+        },
+        "Tight": {
+          "Banks": 0.945,
+          "Brokers": 0.573,
+          "Corporates": 0.499,
+          "Leasing": 0.644,
+          "Tech": 0.43
+        },
+        "Post": {
+          "Banks": 0.959,
+          "Brokers": 0.515,
+          "Corporates": 0.618,
+          "Leasing": 0.588,
+          "Tech": 0.627
+        }
+      },
+      "beta50_bank_means": {
+        "Pre": {
+          "Banks": 0.914,
+          "Brokers": 0.414,
+          "Corporates": 0.499,
+          "Leasing": 0.585,
+          "Tech": 0.48
+        },
+        "Tight": {
+          "Banks": 0.923,
+          "Brokers": 0.449,
+          "Corporates": 0.506,
+          "Leasing": 0.606,
+          "Tech": 0.405
+        },
+        "Post": {
+          "Banks": 0.91,
+          "Brokers": 0.541,
+          "Corporates": 0.528,
+          "Leasing": 0.461,
+          "Tech": 0.474
+        }
+      },
+      "covar_corp_battery": {
+        "all_days": {
+          "all_others": {
+            "full": {
+              "b": 0.29,
+              "se": 0.4,
+              "p": 0.4694,
+              "ci95": [
+                -0.53,
+                1.11
+              ],
+              "n_obs": 1152
+            },
+            "ref_2022Q1": {
+              "b": 0.33,
+              "se": 0.26,
+              "p": 0.2187,
+              "ci95": [
+                -0.21,
+                0.88
+              ],
+              "n_obs": 720
+            },
+            "own_trend": {
+              "b": -0.47,
+              "se": 0.44,
+              "p": 0.2948,
+              "ci95": [
+                -1.36,
+                0.42
+              ],
+              "n_obs": 1152
+            },
+            "placebos": {
+              "2021Q2-2023Q1": {
+                "b": 0.57,
+                "se": 0.38,
+                "p": 0.1605,
+                "ci95": [
+                  -0.25,
+                  1.38
+                ],
+                "n_obs": 612
+              },
+              "2021Q1-2022Q4": {
+                "b": 0.81,
+                "se": 0.42,
+                "p": 0.0708,
+                "ci95": [
+                  -0.08,
+                  1.71
+                ],
+                "n_obs": 576
+              },
+              "2020Q4-2022Q3": {
+                "b": 1.11,
+                "se": 0.38,
+                "p": 0.0112,
+                "ci95": [
+                  0.29,
+                  1.93
+                ],
+                "n_obs": 540
+              }
+            }
+          },
+          "banks": {
+            "full": {
+              "b": 0.29,
+              "se": 0.46,
+              "p": 0.5473,
+              "ci95": [
+                -0.72,
+                1.29
+              ],
+              "n_obs": 448
+            },
+            "ref_2022Q1": {
+              "b": 0.22,
+              "se": 0.37,
+              "p": 0.5671,
+              "ci95": [
+                -0.58,
+                1.02
+              ],
+              "n_obs": 280
+            },
+            "own_trend": {
+              "b": -0.82,
+              "se": 0.62,
+              "p": 0.2094,
+              "ci95": [
+                -2.16,
+                0.52
+              ],
+              "n_obs": 448
+            },
+            "placebos": {
+              "2021Q2-2023Q1": {
+                "b": 0.83,
+                "se": 0.49,
+                "p": 0.1101,
+                "ci95": [
+                  -0.22,
+                  1.88
+                ],
+                "n_obs": 238
+              },
+              "2021Q1-2022Q4": {
+                "b": 1.16,
+                "se": 0.5,
+                "p": 0.039,
+                "ci95": [
+                  0.07,
+                  2.25
+                ],
+                "n_obs": 224
+              },
+              "2020Q4-2022Q3": {
+                "b": 1.56,
+                "se": 0.44,
+                "p": 0.0036,
+                "ci95": [
+                  0.61,
+                  2.51
+                ],
+                "n_obs": 210
+              }
+            }
+          },
+          "corporates": {
+            "full": {
+              "b": 0.21,
+              "se": 0.43,
+              "p": 0.629,
+              "ci95": [
+                -0.69,
+                1.11
+              ],
+              "n_obs": 640
+            },
+            "ref_2022Q1": {
+              "b": 0.53,
+              "se": 0.28,
+              "p": 0.0741,
+              "ci95": [
+                -0.06,
+                1.11
+              ],
+              "n_obs": 400
+            },
+            "own_trend": {
+              "b": -0.16,
+              "se": 0.48,
+              "p": 0.7386,
+              "ci95": [
+                -1.16,
+                0.84
+              ],
+              "n_obs": 640
+            },
+            "placebos": {
+              "2021Q2-2023Q1": {
+                "b": 0.16,
+                "se": 0.42,
+                "p": 0.7003,
+                "ci95": [
+                  -0.72,
+                  1.05
+                ],
+                "n_obs": 340
+              },
+              "2021Q1-2022Q4": {
+                "b": 0.43,
+                "se": 0.46,
+                "p": 0.3583,
+                "ci95": [
+                  -0.54,
+                  1.41
+                ],
+                "n_obs": 320
+              },
+              "2020Q4-2022Q3": {
+                "b": 0.79,
+                "se": 0.42,
+                "p": 0.0808,
+                "ci95": [
+                  -0.11,
+                  1.69
+                ],
+                "n_obs": 300
+              }
+            }
+          },
+          "tech": {
+            "full": {
+              "b": 0.38,
+              "se": 0.44,
+              "p": 0.4104,
+              "ci95": [
+                -0.61,
+                1.37
+              ],
+              "n_obs": 320
+            },
+            "ref_2022Q1": {
+              "b": 0.01,
+              "se": 0.26,
+              "p": 0.9687,
+              "ci95": [
+                -0.58,
+                0.6
+              ],
+              "n_obs": 200
+            },
+            "own_trend": {
+              "b": -0.69,
+              "se": 0.33,
+              "p": 0.065,
+              "ci95": [
+                -1.43,
+                0.05
+              ],
+              "n_obs": 320
+            },
+            "placebos": {
+              "2021Q2-2023Q1": {
+                "b": 0.98,
+                "se": 0.37,
+                "p": 0.023,
+                "ci95": [
+                  0.17,
+                  1.79
+                ],
+                "n_obs": 170
+              },
+              "2021Q1-2022Q4": {
+                "b": 1.12,
+                "se": 0.43,
+                "p": 0.0269,
+                "ci95": [
+                  0.16,
+                  2.08
+                ],
+                "n_obs": 160
+              },
+              "2020Q4-2022Q3": {
+                "b": 1.23,
+                "se": 0.41,
+                "p": 0.0142,
+                "ci95": [
+                  0.31,
+                  2.15
+                ],
+                "n_obs": 150
+              }
+            }
+          },
+          "perm_ref_2019Q1": {
+            "obs_diff": 0.29,
+            "p_perm": 0.2062,
+            "n_combos": 376992,
+            "loo_min": -0.02,
+            "loo_max": 0.5
+          },
+          "perm_ref_2022Q1": {
+            "obs_diff": 0.33,
+            "p_perm": 0.0858,
+            "n_combos": 376992,
+            "loo_min": 0.16,
+            "loo_max": 0.44
+          }
+        },
+        "no_event_days": {
+          "all_others": {
+            "full": {
+              "b": 0.19,
+              "se": 0.4,
+              "p": 0.641,
+              "ci95": [
+                -0.62,
+                1.0
+              ],
+              "n_obs": 1152
+            },
+            "ref_2022Q1": {
+              "b": 0.23,
+              "se": 0.28,
+              "p": 0.4174,
+              "ci95": [
+                -0.35,
+                0.81
+              ],
+              "n_obs": 720
+            },
+            "own_trend": {
+              "b": -0.62,
+              "se": 0.45,
+              "p": 0.1785,
+              "ci95": [
+                -1.54,
+                0.3
+              ],
+              "n_obs": 1152
+            }
+          },
+          "banks": {
+            "full": {
+              "b": 0.14,
+              "se": 0.48,
+              "p": 0.7736,
+              "ci95": [
+                -0.9,
+                1.18
+              ],
+              "n_obs": 448
+            },
+            "ref_2022Q1": {
+              "b": 0.07,
+              "se": 0.41,
+              "p": 0.8634,
+              "ci95": [
+                -0.81,
+                0.95
+              ],
+              "n_obs": 280
+            },
+            "own_trend": {
+              "b": -1.05,
+              "se": 0.66,
+              "p": 0.1348,
+              "ci95": [
+                -2.47,
+                0.37
+              ],
+              "n_obs": 448
+            }
+          },
+          "corporates": {
+            "full": {
+              "b": 0.12,
+              "se": 0.43,
+              "p": 0.7738,
+              "ci95": [
+                -0.77,
+                1.02
+              ],
+              "n_obs": 640
+            },
+            "ref_2022Q1": {
+              "b": 0.45,
+              "se": 0.29,
+              "p": 0.1407,
+              "ci95": [
+                -0.16,
+                1.06
+              ],
+              "n_obs": 400
+            },
+            "own_trend": {
+              "b": -0.28,
+              "se": 0.48,
+              "p": 0.5672,
+              "ci95": [
+                -1.29,
+                0.73
+              ],
+              "n_obs": 640
+            }
+          },
+          "tech": {
+            "full": {
+              "b": 0.27,
+              "se": 0.43,
+              "p": 0.5516,
+              "ci95": [
+                -0.7,
+                1.23
+              ],
+              "n_obs": 320
+            },
+            "ref_2022Q1": {
+              "b": -0.11,
+              "se": 0.25,
+              "p": 0.6797,
+              "ci95": [
+                -0.68,
+                0.46
+              ],
+              "n_obs": 200
+            },
+            "own_trend": {
+              "b": -0.86,
+              "se": 0.31,
+              "p": 0.0182,
+              "ci95": [
+                -1.54,
+                -0.18
+              ],
+              "n_obs": 320
+            }
+          },
+          "perm_ref_2019Q1": {
+            "obs_diff": 0.19,
+            "p_perm": 0.4135,
+            "n_combos": 376992,
+            "loo_min": -0.11,
+            "loo_max": 0.38
+          },
+          "perm_ref_2022Q1": {
+            "obs_diff": 0.23,
+            "p_perm": 0.2313,
+            "n_combos": 376992,
+            "loo_min": 0.06,
+            "loo_max": 0.32
+          }
+        }
+      },
+      "beta05_corp_battery": {
+        "all_days": {
+          "all_others": {
+            "full": {
+              "b": 0.18,
+              "se": 0.16,
+              "p": 0.2693,
+              "ci95": [
+                -0.14,
+                0.49
+              ],
+              "n_obs": 1152
+            },
+            "ref_2022Q1": {
+              "b": 0.14,
+              "se": 0.08,
+              "p": 0.0931,
+              "ci95": [
+                -0.03,
+                0.31
+              ],
+              "n_obs": 720
+            },
+            "own_trend": {
+              "b": -0.19,
+              "se": 0.15,
+              "p": 0.2049,
+              "ci95": [
+                -0.49,
+                0.11
+              ],
+              "n_obs": 1152
+            },
+            "placebos": {
+              "2021Q2-2023Q1": {
+                "b": 0.3,
+                "se": 0.16,
+                "p": 0.0823,
+                "ci95": [
+                  -0.04,
+                  0.63
+                ],
+                "n_obs": 612
+              },
+              "2021Q1-2022Q4": {
+                "b": 0.38,
+                "se": 0.18,
+                "p": 0.0456,
+                "ci95": [
+                  0.01,
+                  0.76
+                ],
+                "n_obs": 576
+              },
+              "2020Q4-2022Q3": {
+                "b": 0.5,
+                "se": 0.17,
+                "p": 0.0095,
+                "ci95": [
+                  0.14,
+                  0.86
+                ],
+                "n_obs": 540
+              }
+            }
+          },
+          "banks": {
+            "full": {
+              "b": 0.18,
+              "se": 0.18,
+              "p": 0.3431,
+              "ci95": [
+                -0.21,
+                0.57
+              ],
+              "n_obs": 448
+            },
+            "ref_2022Q1": {
+              "b": 0.08,
+              "se": 0.11,
+              "p": 0.4751,
+              "ci95": [
+                -0.16,
+                0.33
+              ],
+              "n_obs": 280
+            },
+            "own_trend": {
+              "b": -0.35,
+              "se": 0.21,
+              "p": 0.1135,
+              "ci95": [
+                -0.81,
+                0.1
+              ],
+              "n_obs": 448
+            },
+            "placebos": {
+              "2021Q2-2023Q1": {
+                "b": 0.43,
+                "se": 0.2,
+                "p": 0.0521,
+                "ci95": [
+                  -0.0,
+                  0.87
+                ],
+                "n_obs": 238
+              },
+              "2021Q1-2022Q4": {
+                "b": 0.55,
+                "se": 0.22,
+                "p": 0.025,
+                "ci95": [
+                  0.08,
+                  1.01
+                ],
+                "n_obs": 224
+              },
+              "2020Q4-2022Q3": {
+                "b": 0.7,
+                "se": 0.2,
+                "p": 0.0032,
+                "ci95": [
+                  0.28,
+                  1.13
+                ],
+                "n_obs": 210
+              }
+            }
+          },
+          "corporates": {
+            "full": {
+              "b": 0.15,
+              "se": 0.17,
+              "p": 0.387,
+              "ci95": [
+                -0.2,
+                0.49
+              ],
+              "n_obs": 640
+            },
+            "ref_2022Q1": {
+              "b": 0.22,
+              "se": 0.08,
+              "p": 0.0177,
+              "ci95": [
+                0.04,
+                0.4
+              ],
+              "n_obs": 400
+            },
+            "own_trend": {
+              "b": -0.05,
+              "se": 0.16,
+              "p": 0.7321,
+              "ci95": [
+                -0.38,
+                0.27
+              ],
+              "n_obs": 640
+            },
+            "placebos": {
+              "2021Q2-2023Q1": {
+                "b": 0.13,
+                "se": 0.17,
+                "p": 0.4492,
+                "ci95": [
+                  -0.23,
+                  0.5
+                ],
+                "n_obs": 340
+              },
+              "2021Q1-2022Q4": {
+                "b": 0.23,
+                "se": 0.19,
+                "p": 0.2479,
+                "ci95": [
+                  -0.18,
+                  0.64
+                ],
+                "n_obs": 320
+              },
+              "2020Q4-2022Q3": {
+                "b": 0.36,
+                "se": 0.18,
+                "p": 0.064,
+                "ci95": [
+                  -0.02,
+                  0.75
+                ],
+                "n_obs": 300
+              }
+            }
+          },
+          "tech": {
+            "full": {
+              "b": 0.21,
+              "se": 0.17,
+              "p": 0.2555,
+              "ci95": [
+                -0.18,
+                0.6
+              ],
+              "n_obs": 320
+            },
+            "ref_2022Q1": {
+              "b": 0.03,
+              "se": 0.09,
+              "p": 0.7308,
+              "ci95": [
+                -0.17,
+                0.23
+              ],
+              "n_obs": 200
+            },
+            "own_trend": {
+              "b": -0.27,
+              "se": 0.12,
+              "p": 0.0444,
+              "ci95": [
+                -0.53,
+                -0.01
+              ],
+              "n_obs": 320
+            },
+            "placebos": {
+              "2021Q2-2023Q1": {
+                "b": 0.44,
+                "se": 0.15,
+                "p": 0.0163,
+                "ci95": [
+                  0.1,
+                  0.78
+                ],
+                "n_obs": 170
+              },
+              "2021Q1-2022Q4": {
+                "b": 0.49,
+                "se": 0.18,
+                "p": 0.0216,
+                "ci95": [
+                  0.09,
+                  0.89
+                ],
+                "n_obs": 160
+              },
+              "2020Q4-2022Q3": {
+                "b": 0.54,
+                "se": 0.18,
+                "p": 0.0134,
+                "ci95": [
+                  0.14,
+                  0.95
+                ],
+                "n_obs": 150
+              }
+            }
+          },
+          "perm_ref_2019Q1": {
+            "obs_diff": 0.18,
+            "p_perm": 0.0575,
+            "n_combos": 376992,
+            "loo_min": 0.05,
+            "loo_max": 0.26
+          },
+          "perm_ref_2022Q1": {
+            "obs_diff": 0.14,
+            "p_perm": 0.0465,
+            "n_combos": 376992,
+            "loo_min": 0.08,
+            "loo_max": 0.18
+          }
+        },
+        "no_event_days": {
+          "all_others": {
+            "full": {
+              "b": 0.15,
+              "se": 0.15,
+              "p": 0.3444,
+              "ci95": [
+                -0.17,
+                0.46
+              ],
+              "n_obs": 1152
+            },
+            "ref_2022Q1": {
+              "b": 0.12,
+              "se": 0.08,
+              "p": 0.1803,
+              "ci95": [
+                -0.06,
+                0.29
+              ],
+              "n_obs": 720
+            },
+            "own_trend": {
+              "b": -0.23,
+              "se": 0.15,
+              "p": 0.1339,
+              "ci95": [
+                -0.53,
+                0.07
+              ],
+              "n_obs": 1152
+            }
+          },
+          "banks": {
+            "full": {
+              "b": 0.14,
+              "se": 0.18,
+              "p": 0.446,
+              "ci95": [
+                -0.25,
+                0.53
+              ],
+              "n_obs": 448
+            },
+            "ref_2022Q1": {
+              "b": 0.05,
+              "se": 0.12,
+              "p": 0.6754,
+              "ci95": [
+                -0.21,
+                0.32
+              ],
+              "n_obs": 280
+            },
+            "own_trend": {
+              "b": -0.4,
+              "se": 0.22,
+              "p": 0.0859,
+              "ci95": [
+                -0.88,
+                0.07
+              ],
+              "n_obs": 448
+            }
+          },
+          "corporates": {
+            "full": {
+              "b": 0.12,
+              "se": 0.16,
+              "p": 0.4652,
+              "ci95": [
+                -0.22,
+                0.46
+              ],
+              "n_obs": 640
+            },
+            "ref_2022Q1": {
+              "b": 0.2,
+              "se": 0.09,
+              "p": 0.0369,
+              "ci95": [
+                0.01,
+                0.39
+              ],
+              "n_obs": 400
+            },
+            "own_trend": {
+              "b": -0.09,
+              "se": 0.16,
+              "p": 0.588,
+              "ci95": [
+                -0.42,
+                0.24
+              ],
+              "n_obs": 640
+            }
+          },
+          "tech": {
+            "full": {
+              "b": 0.18,
+              "se": 0.17,
+              "p": 0.3173,
+              "ci95": [
+                -0.2,
+                0.56
+              ],
+              "n_obs": 320
+            },
+            "ref_2022Q1": {
+              "b": 0.0,
+              "se": 0.08,
+              "p": 0.9905,
+              "ci95": [
+                -0.19,
+                0.19
+              ],
+              "n_obs": 200
+            },
+            "own_trend": {
+              "b": -0.31,
+              "se": 0.11,
+              "p": 0.0175,
+              "ci95": [
+                -0.56,
+                -0.07
+              ],
+              "n_obs": 320
+            }
+          },
+          "perm_ref_2019Q1": {
+            "obs_diff": 0.15,
+            "p_perm": 0.103,
+            "n_combos": 376992,
+            "loo_min": 0.02,
+            "loo_max": 0.23
+          },
+          "perm_ref_2022Q1": {
+            "obs_diff": 0.12,
+            "p_perm": 0.0988,
+            "n_combos": 376992,
+            "loo_min": 0.05,
+            "loo_max": 0.15
+          }
+        }
+      },
+      "asym_corp_did_all_others": {
+        "b": -0.01,
+        "se": 0.08,
+        "p": 0.889,
+        "ci95": [
+          -0.17,
+          0.15
+        ],
+        "n_obs": 1152
+      },
+      "covar_45_panel": {
+        "Core_5_Brokers": {
+          "regime_means": {
+            "Post": 1.436,
+            "Pre": 1.745,
+            "Tight": 2.486
+          },
+          "did_vs_others": {
+            "b": 0.52,
+            "se": 0.29,
+            "p": 0.0945,
+            "ci95": [
+              -0.1,
+              1.14
+            ],
+            "n_obs": 810
+          }
+        },
+        "New_2_Brokers_OYYAT_UNLU": {
+          "regime_means": {
+            "Post": 1.773,
+            "Pre": 2.324,
+            "Tight": 2.472
+          },
+          "did_vs_others": {
+            "b": -0.14,
+            "se": 0.26,
+            "p": 0.6067,
+            "ci95": [
+              -0.68,
+              0.41
+            ],
+            "n_obs": 810
+          }
+        },
+        "All_7_Brokerages": {
+          "regime_means": {
+            "Post": 1.533,
+            "Pre": 1.91,
+            "Tight": 2.482
+          },
+          "did_vs_others": {
+            "b": 0.35,
+            "se": 0.25,
+            "p": 0.1781,
+            "ci95": [
+              -0.17,
+              0.87
+            ],
+            "n_obs": 810
+          }
+        },
+        "Software_FinTech_7_IPOs": {
+          "regime_means": {
+            "Post": 2.044,
+            "Pre": 1.801,
+            "Tight": 2.726
+          },
+          "did_vs_others": {
+            "b": 0.77,
+            "se": 0.23,
+            "p": 0.0038,
+            "ci95": [
+              0.28,
+              1.25
+            ],
+            "n_obs": 810
+          }
+        }
+      },
+      "xu100_dcovar_tight_full_dev_vs_trend": -0.028,
+      "xu100_dcovar_23q3_24q2_dev_vs_trend": 0.25,
+      "last_day_abs_ret_gt_10_6": "2020-03-12",
+      "max_abs_ret_after_limit_pct": 10.54
+    },
+    "strict_publication_lag_ml": {
+      "baseline_contemp_macro": {
+        "xgb_pooled_r2_mean": 0.603,
+        "xgb_ws_r2_mean": 0.38,
+        "ridge_pooled_r2": 0.496,
+        "ridge_ws_r2": 0.22,
+        "ens_usd_log_spread_pct": 13.68,
+        "ens_usd_log_t_iid": 1.45,
+        "ens_usd_log_t_hac": 1.24,
+        "ens_usd_simp_spread_pct": 11.33,
+        "ens_usd_simp_t_iid": 1.19,
+        "seed_log_spread_min": 11.38,
+        "seed_log_spread_max": 15.53
+      },
+      "macro_lagged_1q": {
+        "xgb_pooled_r2_mean": 0.616,
+        "xgb_ws_r2_mean": 0.377,
+        "ridge_pooled_r2": 0.486,
+        "ridge_ws_r2": 0.22,
+        "ens_usd_log_spread_pct": 14.5,
+        "ens_usd_log_t_iid": 1.53,
+        "ens_usd_log_t_hac": 1.32,
+        "ens_usd_simp_spread_pct": 12.14,
+        "ens_usd_simp_t_iid": 1.27,
+        "seed_log_spread_min": 12.18,
+        "seed_log_spread_max": 17.65
+      },
+      "strict_pub_lag_macro1_acc2": {
+        "xgb_pooled_r2_mean": 0.611,
+        "xgb_ws_r2_mean": 0.382,
+        "ridge_pooled_r2": 0.488,
+        "ridge_ws_r2": 0.217,
+        "ens_usd_log_spread_pct": 10.59,
+        "ens_usd_log_t_iid": 1.12,
+        "ens_usd_log_t_hac": 0.98,
+        "ens_usd_simp_spread_pct": 8.37,
+        "ens_usd_simp_t_iid": 0.88,
+        "seed_log_spread_min": 8.79,
+        "seed_log_spread_max": 12.68
+      }
+    }
+  },
+  "round4_checks_and_tspb": {
+    "block_a_variance_and_timing": {
+      "four_sources_of_brokers_variance": {
+        "own": {
+          "brokers": {
+            "Post": 27.0,
+            "Pre": 35.9,
+            "Tight": 23.9
+          },
+          "others": {
+            "Post": 18.3,
+            "Pre": 21.1,
+            "Tight": 18.6
+          }
+        },
+        "corporates": {
+          "brokers": {
+            "Post": 30.4,
+            "Pre": 22.5,
+            "Tight": 33.2
+          },
+          "others": {
+            "Post": 36.8,
+            "Pre": 33.3,
+            "Tight": 39.1
+          }
+        },
+        "banks": {
+          "brokers": {
+            "Post": 22.0,
+            "Pre": 20.0,
+            "Tight": 19.6
+          },
+          "others": {
+            "Post": 28.8,
+            "Pre": 29.8,
+            "Tight": 25.7
+          }
+        },
+        "other_nonbank": {
+          "brokers": {
+            "Post": 20.6,
+            "Pre": 21.5,
+            "Tight": 23.4
+          },
+          "others": {
+            "Post": 16.0,
+            "Pre": 15.9,
+            "Tight": 16.5
+          }
+        }
+      },
+      "unweighted_sector_matrix_q05_vs_q50": {
+        "q05": {
+          "FROM": {
+            "Bank": 86.65,
+            "Corporate": 80.35,
+            "FinTech_Brokerage": 70.11
+          },
+          "Own": {
+            "Bank": 13.35,
+            "Corporate": 19.65,
+            "FinTech_Brokerage": 29.89
+          },
+          "TO": {
+            "Bank": 109.93,
+            "Corporate": 82.01,
+            "FinTech_Brokerage": 50.57
+          }
+        },
+        "q50": {
+          "FROM": {
+            "Bank": 86.39,
+            "Corporate": 79.86,
+            "FinTech_Brokerage": 67.79
+          },
+          "Own": {
+            "Bank": 13.61,
+            "Corporate": 20.14,
+            "FinTech_Brokerage": 32.21
+          },
+          "TO": {
+            "Bank": 109.08,
+            "Corporate": 81.12,
+            "FinTech_Brokerage": 49.19
+          }
+        }
+      },
+      "q05_vs_q50_vs_corr_corp_inflow": {
+        "q05": {
+          "five_brokers": {
+            "b": 4.85,
+            "se": 2.03,
+            "p": 0.0231,
+            "ci95": [
+              0.71,
+              8.98
+            ],
+            "n_obs": 1152,
+            "obs": 4.85,
+            "p_perm": 0.0093
+          },
+          "pair_merged": {
+            "b": 3.95,
+            "se": 2.09,
+            "p": 0.0688,
+            "ci95": [
+              -0.32,
+              8.22
+            ],
+            "n_obs": 1120,
+            "obs": 3.95,
+            "p_perm": 0.0477
+          },
+          "without_pair": {
+            "b": 2.45,
+            "se": 2.05,
+            "p": 0.2411,
+            "ci95": [
+              -1.73,
+              6.62
+            ],
+            "n_obs": 1088,
+            "obs": 2.45,
+            "p_perm": 0.2729
+          }
+        },
+        "q50": {
+          "five_brokers": {
+            "b": 5.76,
+            "se": 1.77,
+            "p": 0.0027,
+            "ci95": [
+              2.16,
+              9.36
+            ],
+            "n_obs": 1152,
+            "obs": 5.76,
+            "p_perm": 0.0022
+          },
+          "pair_merged": {
+            "b": 5.55,
+            "se": 2.11,
+            "p": 0.013,
+            "ci95": [
+              1.25,
+              9.85
+            ],
+            "n_obs": 1120,
+            "obs": 5.55,
+            "p_perm": 0.0073
+          },
+          "without_pair": {
+            "b": 5.2,
+            "se": 2.72,
+            "p": 0.0652,
+            "ci95": [
+              -0.35,
+              10.75
+            ],
+            "n_obs": 1088,
+            "obs": 5.2,
+            "p_perm": 0.0282
+          }
+        },
+        "plain_corr": {
+          "five_brokers": {
+            "b": 5.78,
+            "se": 1.93,
+            "p": 0.0054,
+            "ci95": [
+              1.84,
+              9.72
+            ],
+            "n_obs": 1152,
+            "obs": 5.78,
+            "p_perm": 0.0036
+          },
+          "pair_merged": {
+            "b": 5.68,
+            "se": 2.33,
+            "p": 0.021,
+            "ci95": [
+              0.91,
+              10.44
+            ],
+            "n_obs": 1120,
+            "obs": 5.68,
+            "p_perm": 0.0097
+          },
+          "without_pair": {
+            "b": 5.5,
+            "se": 3.05,
+            "p": 0.0809,
+            "ci95": [
+              -0.72,
+              11.72
+            ],
+            "n_obs": 1088,
+            "obs": 5.5,
+            "p_perm": 0.0277
+          }
+        }
+      },
+      "five_brokers_daily_corr": {
+        "ISMEN.IS": {
+          "ISMEN.IS": 1.0,
+          "GEDIK.IS": 0.26,
+          "INFO.IS": 0.29,
+          "GLBMD.IS": 0.22,
+          "INVEO.IS": 0.24
+        },
+        "GEDIK.IS": {
+          "ISMEN.IS": 0.26,
+          "GEDIK.IS": 1.0,
+          "INFO.IS": 0.23,
+          "GLBMD.IS": 0.18,
+          "INVEO.IS": 0.56
+        },
+        "INFO.IS": {
+          "ISMEN.IS": 0.29,
+          "GEDIK.IS": 0.23,
+          "INFO.IS": 1.0,
+          "GLBMD.IS": 0.18,
+          "INVEO.IS": 0.18
+        },
+        "GLBMD.IS": {
+          "ISMEN.IS": 0.22,
+          "GEDIK.IS": 0.18,
+          "INFO.IS": 0.18,
+          "GLBMD.IS": 1.0,
+          "INVEO.IS": 0.22
+        },
+        "INVEO.IS": {
+          "ISMEN.IS": 0.24,
+          "GEDIK.IS": 0.56,
+          "INFO.IS": 0.18,
+          "GLBMD.IS": 0.22,
+          "INVEO.IS": 1.0
+        }
+      },
+      "timing_within_tightening": {
+        "share_post_hike_by_qtr": {
+          "2023Q1": 0.0,
+          "2023Q2": 0.0,
+          "2023Q3": 0.17,
+          "2023Q4": 0.47,
+          "2024Q1": 0.75,
+          "2024Q2": 0.98,
+          "2024Q3": 1.0,
+          "2024Q4": 1.0
+        },
+        "first_pure_post_hike_window": "2024-05-13",
+        "estimates": {
+          "five_brokers": {
+            "2023Q2-2024Q1": {
+              "b": 3.06,
+              "se": 1.98,
+              "p": 0.1387,
+              "ci95": [
+                -1.08,
+                7.19
+              ],
+              "n_obs": 756,
+              "obs": 3.06,
+              "p_perm": 0.1531
+            },
+            "2024Q3-2025Q1": {
+              "b": 7.03,
+              "se": 2.47,
+              "p": 0.0105,
+              "ci95": [
+                1.85,
+                12.2
+              ],
+              "n_obs": 720,
+              "obs": 7.03,
+              "p_perm": 0.0008
+            }
+          },
+          "pair_merged": {
+            "2023Q2-2024Q1": {
+              "b": 2.53,
+              "se": 1.72,
+              "p": 0.1563,
+              "ci95": [
+                -1.05,
+                6.11
+              ],
+              "n_obs": 735,
+              "obs": 2.53,
+              "p_perm": 0.2764
+            },
+            "2024Q3-2025Q1": {
+              "b": 5.7,
+              "se": 2.6,
+              "p": 0.0413,
+              "ci95": [
+                0.25,
+                11.15
+              ],
+              "n_obs": 700,
+              "obs": 5.7,
+              "p_perm": 0.0059
+            }
+          },
+          "without_pair": {
+            "2023Q2-2024Q1": {
+              "b": 1.65,
+              "se": 1.89,
+              "p": 0.3946,
+              "ci95": [
+                -2.3,
+                5.59
+              ],
+              "n_obs": 714,
+              "obs": 1.65,
+              "p_perm": 0.5406
+            },
+            "2024Q3-2025Q1": {
+              "b": 3.49,
+              "se": 2.13,
+              "p": 0.1172,
+              "ci95": [
+                -0.96,
+                7.94
+              ],
+              "n_obs": 680,
+              "obs": 3.49,
+              "p_perm": 0.0862
+            }
+          }
+        }
+      },
+      "relative_trend": {
+        "brokers_minus_others_pre_slope": 0.14,
+        "brokers_minus_others_pre_slope_p": 0.2114,
+        "tightening_dev_above_rel_trend": 3.14,
+        "late_24q3_25q1_dev": 4.98,
+        "firm_detrended_perm": {
+          "obs": 3.14,
+          "p_perm": 0.3087
+        }
+      },
+      "xu100_dcovar_ffill": {
+        "tight_23q2_25q1_dev_vs_trend": -0.028,
+        "sub_23q3_24q2_dev_vs_trend": 0.25
+      }
+    },
+    "block_b_covar_and_45f": {
+      "mde_corp_raw_80pct": 1.12,
+      "core_36": {
+        "corp": {
+          "regime_means": {
+            "Pre": {
+              "Banks": 2.605,
+              "Brokers": 1.816,
+              "Corporates": 2.459,
+              "Leasing": 2.569,
+              "Tech": 2.528
+            },
+            "Tight": {
+              "Banks": 3.02,
+              "Brokers": 2.519,
+              "Corporates": 2.95,
+              "Leasing": 2.545,
+              "Tech": 2.849
+            },
+            "Post": {
+              "Banks": 2.242,
+              "Brokers": 1.434,
+              "Corporates": 2.071,
+              "Leasing": 1.721,
+              "Tech": 1.88
+            }
+          },
+          "full": {
+            "b": 0.29,
+            "se": 0.4,
+            "p": 0.4694,
+            "ci95": [
+              -0.53,
+              1.11
+            ],
+            "n_obs": 1152,
+            "obs": 0.29,
+            "p_perm": 0.2062
+          },
+          "ref_2022Q1": {
+            "b": 0.33,
+            "se": 0.26,
+            "p": 0.2187,
+            "ci95": [
+              -0.21,
+              0.88
+            ],
+            "n_obs": 720,
+            "obs": 0.33,
+            "p_perm": 0.0858
+          },
+          "own_trend": {
+            "b": -0.47,
+            "se": 0.44,
+            "p": 0.2948,
+            "ci95": [
+              -1.36,
+              0.42
+            ],
+            "n_obs": 1152
+          },
+          "placebos": {
+            "2021Q2-2023Q1": {
+              "b": 0.57,
+              "se": 0.38,
+              "p": 0.1605,
+              "ci95": [
+                -0.25,
+                1.38
+              ],
+              "n_obs": 612,
+              "obs": 0.57,
+              "p_perm": 0.0662
+            },
+            "2021Q1-2022Q4": {
+              "b": 0.81,
+              "se": 0.42,
+              "p": 0.0708,
+              "ci95": [
+                -0.08,
+                1.71
+              ],
+              "n_obs": 576,
+              "obs": 0.81,
+              "p_perm": 0.0103
+            },
+            "2020Q4-2022Q3": {
+              "b": 1.11,
+              "se": 0.38,
+              "p": 0.0112,
+              "ci95": [
+                0.29,
+                1.93
+              ],
+              "n_obs": 540,
+              "obs": 1.11,
+              "p_perm": 0.0009
+            }
+          },
+          "no_event_days": {
+            "full": {
+              "b": 0.19,
+              "se": 0.4,
+              "p": 0.641,
+              "ci95": [
+                -0.62,
+                1.0
+              ],
+              "n_obs": 1152
+            },
+            "ref_2022Q1": {
+              "b": 0.23,
+              "se": 0.28,
+              "p": 0.4174,
+              "ci95": [
+                -0.35,
+                0.81
+              ],
+              "n_obs": 720,
+              "obs": 0.23,
+              "p_perm": 0.2313
+            }
+          }
+        },
+        "bank": {
+          "regime_means": {
+            "Pre": {
+              "Banks": 3.289,
+              "Brokers": 1.878,
+              "Corporates": 2.02,
+              "Leasing": 2.342,
+              "Tech": 2.286
+            },
+            "Tight": {
+              "Banks": 3.697,
+              "Brokers": 2.188,
+              "Corporates": 1.965,
+              "Leasing": 2.454,
+              "Tech": 1.709
+            },
+            "Post": {
+              "Banks": 2.931,
+              "Brokers": 1.582,
+              "Corporates": 1.901,
+              "Leasing": 1.816,
+              "Tech": 1.926
+            }
+          },
+          "full": {
+            "b": 0.3,
+            "se": 0.3,
+            "p": 0.3201,
+            "ci95": [
+              -0.31,
+              0.92
+            ],
+            "n_obs": 1152,
+            "obs": 0.3,
+            "p_perm": 0.2237
+          },
+          "ref_2022Q1": {
+            "b": 0.38,
+            "se": 0.24,
+            "p": 0.125,
+            "ci95": [
+              -0.11,
+              0.87
+            ],
+            "n_obs": 720,
+            "obs": 0.38,
+            "p_perm": 0.017
+          },
+          "own_trend": {
+            "b": -0.33,
+            "se": 0.41,
+            "p": 0.4327,
+            "ci95": [
+              -1.17,
+              0.51
+            ],
+            "n_obs": 1152
+          },
+          "placebos": {
+            "2021Q2-2023Q1": {
+              "b": 0.59,
+              "se": 0.28,
+              "p": 0.0472,
+              "ci95": [
+                0.01,
+                1.18
+              ],
+              "n_obs": 612,
+              "obs": 0.59,
+              "p_perm": 0.0223
+            },
+            "2021Q1-2022Q4": {
+              "b": 0.84,
+              "se": 0.24,
+              "p": 0.003,
+              "ci95": [
+                0.34,
+                1.35
+              ],
+              "n_obs": 576,
+              "obs": 0.84,
+              "p_perm": 0.0012
+            },
+            "2020Q4-2022Q3": {
+              "b": 1.04,
+              "se": 0.2,
+              "p": 0.0001,
+              "ci95": [
+                0.62,
+                1.47
+              ],
+              "n_obs": 540,
+              "obs": 1.04,
+              "p_perm": 0.0
+            }
+          },
+          "no_event_days": {
+            "full": {
+              "b": 0.23,
+              "se": 0.34,
+              "p": 0.4955,
+              "ci95": [
+                -0.46,
+                0.93
+              ],
+              "n_obs": 1152
+            },
+            "ref_2022Q1": {
+              "b": 0.33,
+              "se": 0.28,
+              "p": 0.2631,
+              "ci95": [
+                -0.27,
+                0.92
+              ],
+              "n_obs": 720,
+              "obs": 0.33,
+              "p_perm": 0.05
+            }
+          }
+        },
+        "corp_std": {
+          "regime_means": {
+            "Pre": {
+              "Banks": 0.969,
+              "Brokers": 0.534,
+              "Corporates": 0.964,
+              "Leasing": 0.733,
+              "Tech": 0.798
+            },
+            "Tight": {
+              "Banks": 0.948,
+              "Brokers": 0.748,
+              "Corporates": 1.085,
+              "Leasing": 0.706,
+              "Tech": 0.765
+            },
+            "Post": {
+              "Banks": 0.857,
+              "Brokers": 0.49,
+              "Corporates": 0.915,
+              "Leasing": 0.66,
+              "Tech": 0.586
+            }
+          },
+          "full": {
+            "b": 0.17,
+            "se": 0.11,
+            "p": 0.1182,
+            "ci95": [
+              -0.05,
+              0.38
+            ],
+            "n_obs": 1152,
+            "obs": 0.17,
+            "p_perm": 0.0196
+          },
+          "ref_2022Q1": {
+            "b": 0.04,
+            "se": 0.08,
+            "p": 0.6507,
+            "ci95": [
+              -0.13,
+              0.2
+            ],
+            "n_obs": 720,
+            "obs": 0.04,
+            "p_perm": 0.5271
+          },
+          "own_trend": {
+            "b": -0.13,
+            "se": 0.1,
+            "p": 0.2013,
+            "ci95": [
+              -0.33,
+              0.07
+            ],
+            "n_obs": 1152
+          },
+          "placebos": {
+            "2021Q2-2023Q1": {
+              "b": 0.26,
+              "se": 0.09,
+              "p": 0.0119,
+              "ci95": [
+                0.07,
+                0.45
+              ],
+              "n_obs": 612,
+              "obs": 0.26,
+              "p_perm": 0.0056
+            },
+            "2021Q1-2022Q4": {
+              "b": 0.28,
+              "se": 0.11,
+              "p": 0.0172,
+              "ci95": [
+                0.06,
+                0.51
+              ],
+              "n_obs": 576,
+              "obs": 0.28,
+              "p_perm": 0.0041
+            },
+            "2020Q4-2022Q3": {
+              "b": 0.31,
+              "se": 0.11,
+              "p": 0.0159,
+              "ci95": [
+                0.07,
+                0.55
+              ],
+              "n_obs": 540,
+              "obs": 0.31,
+              "p_perm": 0.0037
+            }
+          },
+          "no_event_days": {
+            "full": {
+              "b": 0.12,
+              "se": 0.1,
+              "p": 0.2369,
+              "ci95": [
+                -0.09,
+                0.34
+              ],
+              "n_obs": 1152
+            },
+            "ref_2022Q1": {
+              "b": -0.0,
+              "se": 0.08,
+              "p": 0.9564,
+              "ci95": [
+                -0.17,
+                0.17
+              ],
+              "n_obs": 720,
+              "obs": -0.0,
+              "p_perm": 0.9343
+            }
+          }
+        },
+        "bank_std": {
+          "regime_means": {
+            "Pre": {
+              "Banks": 1.226,
+              "Brokers": 0.552,
+              "Corporates": 0.798,
+              "Leasing": 0.667,
+              "Tech": 0.715
+            },
+            "Tight": {
+              "Banks": 1.157,
+              "Brokers": 0.652,
+              "Corporates": 0.726,
+              "Leasing": 0.692,
+              "Tech": 0.472
+            },
+            "Post": {
+              "Banks": 1.14,
+              "Brokers": 0.545,
+              "Corporates": 0.838,
+              "Leasing": 0.71,
+              "Tech": 0.593
+            }
+          },
+          "full": {
+            "b": 0.19,
+            "se": 0.07,
+            "p": 0.0091,
+            "ci95": [
+              0.05,
+              0.33
+            ],
+            "n_obs": 1152,
+            "obs": 0.19,
+            "p_perm": 0.0118
+          },
+          "ref_2022Q1": {
+            "b": 0.05,
+            "se": 0.06,
+            "p": 0.3766,
+            "ci95": [
+              -0.07,
+              0.17
+            ],
+            "n_obs": 720,
+            "obs": 0.05,
+            "p_perm": 0.3549
+          },
+          "own_trend": {
+            "b": -0.09,
+            "se": 0.09,
+            "p": 0.3306,
+            "ci95": [
+              -0.27,
+              0.09
+            ],
+            "n_obs": 1152
+          },
+          "placebos": {
+            "2021Q2-2023Q1": {
+              "b": 0.27,
+              "se": 0.04,
+              "p": 0.0,
+              "ci95": [
+                0.19,
+                0.36
+              ],
+              "n_obs": 612,
+              "obs": 0.27,
+              "p_perm": 0.0
+            },
+            "2021Q1-2022Q4": {
+              "b": 0.3,
+              "se": 0.05,
+              "p": 0.0,
+              "ci95": [
+                0.2,
+                0.4
+              ],
+              "n_obs": 576,
+              "obs": 0.3,
+              "p_perm": 0.0001
+            },
+            "2020Q4-2022Q3": {
+              "b": 0.3,
+              "se": 0.07,
+              "p": 0.0005,
+              "ci95": [
+                0.15,
+                0.44
+              ],
+              "n_obs": 540,
+              "obs": 0.3,
+              "p_perm": 0.0011
+            }
+          },
+          "no_event_days": {
+            "full": {
+              "b": 0.17,
+              "se": 0.07,
+              "p": 0.0274,
+              "ci95": [
+                0.02,
+                0.32
+              ],
+              "n_obs": 1152
+            },
+            "ref_2022Q1": {
+              "b": 0.03,
+              "se": 0.07,
+              "p": 0.6045,
+              "ci95": [
+                -0.1,
+                0.17
+              ],
+              "n_obs": 720,
+              "obs": 0.03,
+              "p_perm": 0.5417
+            }
+          }
+        },
+        "corp_given_bank_std": {
+          "regime_means": {
+            "Pre": {
+              "Banks": 0.194,
+              "Brokers": 0.259,
+              "Corporates": 0.795,
+              "Leasing": 0.454,
+              "Tech": 0.598
+            },
+            "Tight": {
+              "Banks": 0.151,
+              "Brokers": 0.54,
+              "Corporates": 1.014,
+              "Leasing": 0.433,
+              "Tech": 0.813
+            },
+            "Post": {
+              "Banks": 0.121,
+              "Brokers": 0.413,
+              "Corporates": 0.79,
+              "Leasing": 0.479,
+              "Tech": 0.339
+            }
+          },
+          "full": {
+            "b": 0.15,
+            "se": 0.16,
+            "p": 0.3391,
+            "ci95": [
+              -0.17,
+              0.48
+            ],
+            "n_obs": 1152,
+            "obs": 0.15,
+            "p_perm": 0.2113
+          },
+          "ref_2022Q1": {
+            "b": 0.08,
+            "se": 0.14,
+            "p": 0.5546,
+            "ci95": [
+              -0.2,
+              0.36
+            ],
+            "n_obs": 720,
+            "obs": 0.08,
+            "p_perm": 0.3912
+          },
+          "own_trend": {
+            "b": 0.02,
+            "se": 0.14,
+            "p": 0.8614,
+            "ci95": [
+              -0.26,
+              0.31
+            ],
+            "n_obs": 1152
+          },
+          "placebos": {
+            "2021Q2-2023Q1": {
+              "b": 0.12,
+              "se": 0.15,
+              "p": 0.434,
+              "ci95": [
+                -0.19,
+                0.43
+              ],
+              "n_obs": 612,
+              "obs": 0.12,
+              "p_perm": 0.2916
+            },
+            "2021Q1-2022Q4": {
+              "b": 0.1,
+              "se": 0.16,
+              "p": 0.5292,
+              "ci95": [
+                -0.23,
+                0.43
+              ],
+              "n_obs": 576,
+              "obs": 0.1,
+              "p_perm": 0.323
+            },
+            "2020Q4-2022Q3": {
+              "b": 0.1,
+              "se": 0.14,
+              "p": 0.4638,
+              "ci95": [
+                -0.19,
+                0.4
+              ],
+              "n_obs": 540,
+              "obs": 0.1,
+              "p_perm": 0.24
+            }
+          },
+          "no_event_days": {
+            "full": {
+              "b": 0.09,
+              "se": 0.14,
+              "p": 0.528,
+              "ci95": [
+                -0.2,
+                0.38
+              ],
+              "n_obs": 1152
+            },
+            "ref_2022Q1": {
+              "b": 0.03,
+              "se": 0.12,
+              "p": 0.8287,
+              "ci95": [
+                -0.22,
+                0.27
+              ],
+              "n_obs": 720,
+              "obs": 0.03,
+              "p_perm": 0.7505
+            }
+          }
+        },
+        "bank_given_corp_std": {
+          "regime_means": {
+            "Pre": {
+              "Banks": 1.09,
+              "Brokers": 0.379,
+              "Corporates": 0.227,
+              "Leasing": 0.333,
+              "Tech": 0.233
+            },
+            "Tight": {
+              "Banks": 1.076,
+              "Brokers": 0.285,
+              "Corporates": 0.099,
+              "Leasing": 0.354,
+              "Tech": -0.064
+            },
+            "Post": {
+              "Banks": 1.051,
+              "Brokers": 0.158,
+              "Corporates": 0.163,
+              "Leasing": 0.206,
+              "Tech": 0.301
+            }
+          },
+          "full": {
+            "b": 0.02,
+            "se": 0.09,
+            "p": 0.8364,
+            "ci95": [
+              -0.16,
+              0.2
+            ],
+            "n_obs": 1152,
+            "obs": 0.02,
+            "p_perm": 0.8756
+          },
+          "ref_2022Q1": {
+            "b": -0.08,
+            "se": 0.1,
+            "p": 0.463,
+            "ci95": [
+              -0.3,
+              0.14
+            ],
+            "n_obs": 720,
+            "obs": -0.08,
+            "p_perm": 0.4552
+          },
+          "own_trend": {
+            "b": -0.22,
+            "se": 0.12,
+            "p": 0.0885,
+            "ci95": [
+              -0.47,
+              0.03
+            ],
+            "n_obs": 1152
+          },
+          "placebos": {
+            "2021Q2-2023Q1": {
+              "b": 0.21,
+              "se": 0.09,
+              "p": 0.0356,
+              "ci95": [
+                0.02,
+                0.4
+              ],
+              "n_obs": 612,
+              "obs": 0.21,
+              "p_perm": 0.0527
+            },
+            "2021Q1-2022Q4": {
+              "b": 0.24,
+              "se": 0.09,
+              "p": 0.019,
+              "ci95": [
+                0.05,
+                0.44
+              ],
+              "n_obs": 576,
+              "obs": 0.24,
+              "p_perm": 0.0264
+            },
+            "2020Q4-2022Q3": {
+              "b": 0.24,
+              "se": 0.09,
+              "p": 0.0142,
+              "ci95": [
+                0.06,
+                0.43
+              ],
+              "n_obs": 540,
+              "obs": 0.24,
+              "p_perm": 0.0346
+            }
+          },
+          "no_event_days": {
+            "full": {
+              "b": 0.04,
+              "se": 0.08,
+              "p": 0.6513,
+              "ci95": [
+                -0.13,
+                0.2
+              ],
+              "n_obs": 1152
+            },
+            "ref_2022Q1": {
+              "b": -0.06,
+              "se": 0.1,
+              "p": 0.5243,
+              "ci95": [
+                -0.26,
+                0.14
+              ],
+              "n_obs": 720,
+              "obs": -0.06,
+              "p_perm": 0.5281
+            }
+          }
+        },
+        "corp_mid_std": {
+          "regime_means": {
+            "Pre": {
+              "Banks": 0.908,
+              "Brokers": 0.416,
+              "Corporates": 0.852,
+              "Leasing": 0.546,
+              "Tech": 0.581
+            },
+            "Tight": {
+              "Banks": 0.897,
+              "Brokers": 0.704,
+              "Corporates": 1.076,
+              "Leasing": 0.763,
+              "Tech": 0.647
+            },
+            "Post": {
+              "Banks": 0.8,
+              "Brokers": 0.573,
+              "Corporates": 0.823,
+              "Leasing": 0.547,
+              "Tech": 0.502
+            }
+          },
+          "full": {
+            "b": 0.16,
+            "se": 0.08,
+            "p": 0.0644,
+            "ci95": [
+              -0.01,
+              0.33
+            ],
+            "n_obs": 1152,
+            "obs": 0.16,
+            "p_perm": 0.0468
+          },
+          "ref_2022Q1": {
+            "b": 0.03,
+            "se": 0.09,
+            "p": 0.7281,
+            "ci95": [
+              -0.16,
+              0.23
+            ],
+            "n_obs": 720,
+            "obs": 0.03,
+            "p_perm": 0.6081
+          },
+          "own_trend": {
+            "b": -0.14,
+            "se": 0.12,
+            "p": 0.2456,
+            "ci95": [
+              -0.38,
+              0.1
+            ],
+            "n_obs": 1152
+          },
+          "placebos": {
+            "2021Q2-2023Q1": {
+              "b": 0.24,
+              "se": 0.06,
+              "p": 0.0005,
+              "ci95": [
+                0.12,
+                0.36
+              ],
+              "n_obs": 612,
+              "obs": 0.24,
+              "p_perm": 0.0052
+            },
+            "2021Q1-2022Q4": {
+              "b": 0.25,
+              "se": 0.05,
+              "p": 0.0003,
+              "ci95": [
+                0.13,
+                0.36
+              ],
+              "n_obs": 576,
+              "obs": 0.25,
+              "p_perm": 0.0041
+            },
+            "2020Q4-2022Q3": {
+              "b": 0.26,
+              "se": 0.05,
+              "p": 0.0002,
+              "ci95": [
+                0.14,
+                0.37
+              ],
+              "n_obs": 540,
+              "obs": 0.26,
+              "p_perm": 0.0036
+            }
+          },
+          "no_event_days": {
+            "full": {
+              "b": 0.15,
+              "se": 0.08,
+              "p": 0.0579,
+              "ci95": [
+                -0.01,
+                0.31
+              ],
+              "n_obs": 1152
+            },
+            "ref_2022Q1": {
+              "b": 0.03,
+              "se": 0.09,
+              "p": 0.7226,
+              "ci95": [
+                -0.15,
+                0.21
+              ],
+              "n_obs": 720,
+              "obs": 0.03,
+              "p_perm": 0.6074
+            }
+          }
+        }
+      },
+      "expanded_45": {
+        "corp": {
+          "regime_means": {
+            "Pre": {
+              "Banks": 2.819,
+              "Brokers": 1.745,
+              "Corporates": 2.961,
+              "FinTech_IPOs": 1.801,
+              "Leasing": 2.074,
+              "New_Brokers": 2.324,
+              "Tech": 2.223
+            },
+            "Tight": {
+              "Banks": 2.858,
+              "Brokers": 2.486,
+              "Corporates": 2.829,
+              "FinTech_IPOs": 2.726,
+              "Leasing": 2.489,
+              "New_Brokers": 2.472,
+              "Tech": 2.787
+            },
+            "Post": {
+              "Banks": 2.191,
+              "Brokers": 1.436,
+              "Corporates": 2.096,
+              "FinTech_IPOs": 2.044,
+              "Leasing": 1.654,
+              "New_Brokers": 1.773,
+              "Tech": 1.803
+            }
+          },
+          "groups": {
+            "Brokers": {
+              "all_days": {
+                "b": 0.52,
+                "se": 0.29,
+                "p": 0.0945,
+                "ci95": [
+                  -0.1,
+                  1.14
+                ],
+                "n_obs": 810,
+                "obs": 0.52,
+                "p_perm": 0.0877
+              },
+              "no_event_days": {
+                "b": 0.54,
+                "se": 0.29,
+                "p": 0.0851,
+                "ci95": [
+                  -0.08,
+                  1.16
+                ],
+                "n_obs": 810,
+                "obs": 0.54,
+                "p_perm": 0.0731
+              }
+            },
+            "New_Brokers": {
+              "all_days": {
+                "b": -0.14,
+                "se": 0.26,
+                "p": 0.6067,
+                "ci95": [
+                  -0.68,
+                  0.41
+                ],
+                "n_obs": 810,
+                "obs": -0.14,
+                "p_perm": 0.7649
+              },
+              "no_event_days": {
+                "b": -0.15,
+                "se": 0.29,
+                "p": 0.6069,
+                "ci95": [
+                  -0.77,
+                  0.46
+                ],
+                "n_obs": 810,
+                "obs": -0.15,
+                "p_perm": 0.7304
+              }
+            },
+            "FinTech_IPOs": {
+              "all_days": {
+                "b": 0.77,
+                "se": 0.23,
+                "p": 0.0038,
+                "ci95": [
+                  0.28,
+                  1.25
+                ],
+                "n_obs": 810,
+                "obs": 0.77,
+                "p_perm": 0.0034
+              },
+              "no_event_days": {
+                "b": 0.77,
+                "se": 0.23,
+                "p": 0.0039,
+                "ci95": [
+                  0.28,
+                  1.25
+                ],
+                "n_obs": 810,
+                "obs": 0.77,
+                "p_perm": 0.0027
+              }
+            }
+          }
+        },
+        "corp_std": {
+          "regime_means": {
+            "Pre": {
+              "Banks": 0.774,
+              "Brokers": 0.562,
+              "Corporates": 1.026,
+              "FinTech_IPOs": 0.6,
+              "Leasing": 0.577,
+              "New_Brokers": 0.693,
+              "Tech": 0.83
+            },
+            "Tight": {
+              "Banks": 0.939,
+              "Brokers": 0.751,
+              "Corporates": 1.062,
+              "FinTech_IPOs": 0.684,
+              "Leasing": 0.719,
+              "New_Brokers": 0.886,
+              "Tech": 0.745
+            },
+            "Post": {
+              "Banks": 0.838,
+              "Brokers": 0.5,
+              "Corporates": 0.92,
+              "FinTech_IPOs": 0.647,
+              "Leasing": 0.664,
+              "New_Brokers": 0.636,
+              "Tech": 0.555
+            }
+          },
+          "groups": {
+            "Brokers": {
+              "all_days": {
+                "b": 0.12,
+                "se": 0.11,
+                "p": 0.3067,
+                "ci95": [
+                  -0.12,
+                  0.35
+                ],
+                "n_obs": 810,
+                "obs": 0.12,
+                "p_perm": 0.1684
+              },
+              "no_event_days": {
+                "b": 0.12,
+                "se": 0.11,
+                "p": 0.3278,
+                "ci95": [
+                  -0.13,
+                  0.36
+                ],
+                "n_obs": 810,
+                "obs": 0.12,
+                "p_perm": 0.1616
+              }
+            },
+            "New_Brokers": {
+              "all_days": {
+                "b": 0.11,
+                "se": 0.07,
+                "p": 0.1206,
+                "ci95": [
+                  -0.03,
+                  0.26
+                ],
+                "n_obs": 810,
+                "obs": 0.11,
+                "p_perm": 0.3849
+              },
+              "no_event_days": {
+                "b": 0.1,
+                "se": 0.07,
+                "p": 0.1818,
+                "ci95": [
+                  -0.05,
+                  0.26
+                ],
+                "n_obs": 810,
+                "obs": 0.1,
+                "p_perm": 0.4206
+              }
+            },
+            "FinTech_IPOs": {
+              "all_days": {
+                "b": -0.0,
+                "se": 0.07,
+                "p": 0.9922,
+                "ci95": [
+                  -0.16,
+                  0.16
+                ],
+                "n_obs": 810,
+                "obs": -0.0,
+                "p_perm": 0.9924
+              },
+              "no_event_days": {
+                "b": -0.01,
+                "se": 0.07,
+                "p": 0.9067,
+                "ci95": [
+                  -0.15,
+                  0.14
+                ],
+                "n_obs": 810,
+                "obs": -0.01,
+                "p_perm": 0.9114
+              }
+            }
+          }
+        },
+        "bank": {
+          "regime_means": {
+            "Pre": {
+              "Banks": 4.574,
+              "Brokers": 1.777,
+              "Corporates": 2.311,
+              "FinTech_IPOs": 1.393,
+              "Leasing": 2.102,
+              "New_Brokers": 1.953,
+              "Tech": 1.977
+            },
+            "Tight": {
+              "Banks": 3.619,
+              "Brokers": 2.172,
+              "Corporates": 1.909,
+              "FinTech_IPOs": 1.871,
+              "Leasing": 2.501,
+              "New_Brokers": 1.945,
+              "Tech": 1.682
+            },
+            "Post": {
+              "Banks": 2.82,
+              "Brokers": 1.466,
+              "Corporates": 1.893,
+              "FinTech_IPOs": 2.045,
+              "Leasing": 1.669,
+              "New_Brokers": 1.728,
+              "Tech": 1.813
+            }
+          },
+          "groups": {
+            "Brokers": {
+              "all_days": {
+                "b": 0.69,
+                "se": 0.25,
+                "p": 0.012,
+                "ci95": [
+                  0.17,
+                  1.22
+                ],
+                "n_obs": 810,
+                "obs": 0.69,
+                "p_perm": 0.0266
+              },
+              "no_event_days": {
+                "b": 0.64,
+                "se": 0.27,
+                "p": 0.0265,
+                "ci95": [
+                  0.08,
+                  1.2
+                ],
+                "n_obs": 810,
+                "obs": 0.64,
+                "p_perm": 0.0285
+              }
+            },
+            "New_Brokers": {
+              "all_days": {
+                "b": 0.22,
+                "se": 0.35,
+                "p": 0.5297,
+                "ci95": [
+                  -0.51,
+                  0.96
+                ],
+                "n_obs": 810,
+                "obs": 0.22,
+                "p_perm": 0.6063
+              },
+              "no_event_days": {
+                "b": 0.19,
+                "se": 0.34,
+                "p": 0.5848,
+                "ci95": [
+                  -0.53,
+                  0.91
+                ],
+                "n_obs": 810,
+                "obs": 0.19,
+                "p_perm": 0.6508
+              }
+            },
+            "FinTech_IPOs": {
+              "all_days": {
+                "b": 0.83,
+                "se": 0.4,
+                "p": 0.0516,
+                "ci95": [
+                  -0.01,
+                  1.66
+                ],
+                "n_obs": 810,
+                "obs": 0.83,
+                "p_perm": 0.0016
+              },
+              "no_event_days": {
+                "b": 0.79,
+                "se": 0.39,
+                "p": 0.0557,
+                "ci95": [
+                  -0.02,
+                  1.61
+                ],
+                "n_obs": 810,
+                "obs": 0.79,
+                "p_perm": 0.0014
+              }
+            }
+          }
+        },
+        "bank_std": {
+          "regime_means": {
+            "Pre": {
+              "Banks": 1.21,
+              "Brokers": 0.581,
+              "Corporates": 0.806,
+              "FinTech_IPOs": 0.47,
+              "Leasing": 0.581,
+              "New_Brokers": 0.579,
+              "Tech": 0.739
+            },
+            "Tight": {
+              "Banks": 1.182,
+              "Brokers": 0.663,
+              "Corporates": 0.723,
+              "FinTech_IPOs": 0.485,
+              "Leasing": 0.736,
+              "New_Brokers": 0.718,
+              "Tech": 0.464
+            },
+            "Post": {
+              "Banks": 1.098,
+              "Brokers": 0.52,
+              "Corporates": 0.832,
+              "FinTech_IPOs": 0.657,
+              "Leasing": 0.677,
+              "New_Brokers": 0.622,
+              "Tech": 0.555
+            }
+          },
+          "groups": {
+            "Brokers": {
+              "all_days": {
+                "b": 0.14,
+                "se": 0.07,
+                "p": 0.0772,
+                "ci95": [
+                  -0.02,
+                  0.29
+                ],
+                "n_obs": 810,
+                "obs": 0.14,
+                "p_perm": 0.102
+              },
+              "no_event_days": {
+                "b": 0.12,
+                "se": 0.08,
+                "p": 0.1405,
+                "ci95": [
+                  -0.04,
+                  0.28
+                ],
+                "n_obs": 810,
+                "obs": 0.12,
+                "p_perm": 0.1264
+              }
+            },
+            "New_Brokers": {
+              "all_days": {
+                "b": 0.19,
+                "se": 0.07,
+                "p": 0.0196,
+                "ci95": [
+                  0.03,
+                  0.34
+                ],
+                "n_obs": 810,
+                "obs": 0.19,
+                "p_perm": 0.1367
+              },
+              "no_event_days": {
+                "b": 0.17,
+                "se": 0.08,
+                "p": 0.0392,
+                "ci95": [
+                  0.01,
+                  0.34
+                ],
+                "n_obs": 810,
+                "obs": 0.17,
+                "p_perm": 0.1414
+              }
+            },
+            "FinTech_IPOs": {
+              "all_days": {
+                "b": 0.06,
+                "se": 0.1,
+                "p": 0.5448,
+                "ci95": [
+                  -0.15,
+                  0.28
+                ],
+                "n_obs": 810,
+                "obs": 0.06,
+                "p_perm": 0.382
+              },
+              "no_event_days": {
+                "b": 0.05,
+                "se": 0.1,
+                "p": 0.5885,
+                "ci95": [
+                  -0.15,
+                  0.26
+                ],
+                "n_obs": 810,
+                "obs": 0.05,
+                "p_perm": 0.4461
+              }
+            }
+          }
+        },
+        "corp_given_bank_std": {
+          "regime_means": {
+            "Pre": {
+              "Banks": 0.097,
+              "Brokers": 0.347,
+              "Corporates": 0.917,
+              "FinTech_IPOs": 0.574,
+              "Leasing": 0.443,
+              "New_Brokers": 0.662,
+              "Tech": 0.782
+            },
+            "Tight": {
+              "Banks": 0.152,
+              "Brokers": 0.558,
+              "Corporates": 0.986,
+              "FinTech_IPOs": 0.648,
+              "Leasing": 0.485,
+              "New_Brokers": 0.783,
+              "Tech": 0.796
+            },
+            "Post": {
+              "Banks": 0.121,
+              "Brokers": 0.428,
+              "Corporates": 0.791,
+              "FinTech_IPOs": 0.431,
+              "Leasing": 0.47,
+              "New_Brokers": 0.521,
+              "Tech": 0.348
+            }
+          },
+          "groups": {
+            "Brokers": {
+              "all_days": {
+                "b": 0.15,
+                "se": 0.2,
+                "p": 0.465,
+                "ci95": [
+                  -0.27,
+                  0.57
+                ],
+                "n_obs": 810,
+                "obs": 0.15,
+                "p_perm": 0.2071
+              },
+              "no_event_days": {
+                "b": 0.11,
+                "se": 0.2,
+                "p": 0.5876,
+                "ci95": [
+                  -0.3,
+                  0.52
+                ],
+                "n_obs": 810,
+                "obs": 0.11,
+                "p_perm": 0.3253
+              }
+            },
+            "New_Brokers": {
+              "all_days": {
+                "b": 0.04,
+                "se": 0.13,
+                "p": 0.7344,
+                "ci95": [
+                  -0.23,
+                  0.32
+                ],
+                "n_obs": 810,
+                "obs": 0.04,
+                "p_perm": 0.807
+              },
+              "no_event_days": {
+                "b": 0.03,
+                "se": 0.12,
+                "p": 0.7998,
+                "ci95": [
+                  -0.22,
+                  0.28
+                ],
+                "n_obs": 810,
+                "obs": 0.03,
+                "p_perm": 0.8522
+              }
+            },
+            "FinTech_IPOs": {
+              "all_days": {
+                "b": -0.0,
+                "se": 0.09,
+                "p": 0.9617,
+                "ci95": [
+                  -0.2,
+                  0.2
+                ],
+                "n_obs": 810,
+                "obs": -0.0,
+                "p_perm": 0.9648
+              },
+              "no_event_days": {
+                "b": -0.02,
+                "se": 0.09,
+                "p": 0.8357,
+                "ci95": [
+                  -0.2,
+                  0.16
+                ],
+                "n_obs": 810,
+                "obs": -0.02,
+                "p_perm": 0.852
+              }
+            }
+          }
+        },
+        "bank_given_corp_std": {
+          "regime_means": {
+            "Pre": {
+              "Banks": 1.161,
+              "Brokers": 0.391,
+              "Corporates": 0.174,
+              "FinTech_IPOs": 0.055,
+              "Leasing": 0.245,
+              "New_Brokers": 0.068,
+              "Tech": 0.064
+            },
+            "Tight": {
+              "Banks": 1.084,
+              "Brokers": 0.269,
+              "Corporates": 0.098,
+              "FinTech_IPOs": 0.053,
+              "Leasing": 0.34,
+              "New_Brokers": 0.135,
+              "Tech": -0.072
+            },
+            "Post": {
+              "Banks": 1.01,
+              "Brokers": 0.134,
+              "Corporates": 0.159,
+              "FinTech_IPOs": 0.246,
+              "Leasing": 0.179,
+              "New_Brokers": 0.128,
+              "Tech": 0.227
+            }
+          },
+          "groups": {
+            "Brokers": {
+              "all_days": {
+                "b": -0.07,
+                "se": 0.17,
+                "p": 0.6995,
+                "ci95": [
+                  -0.42,
+                  0.29
+                ],
+                "n_obs": 810,
+                "obs": -0.07,
+                "p_perm": 0.5791
+              },
+              "no_event_days": {
+                "b": -0.05,
+                "se": 0.16,
+                "p": 0.7694,
+                "ci95": [
+                  -0.39,
+                  0.3
+                ],
+                "n_obs": 810,
+                "obs": -0.05,
+                "p_perm": 0.6705
+              }
+            },
+            "New_Brokers": {
+              "all_days": {
+                "b": 0.14,
+                "se": 0.1,
+                "p": 0.1731,
+                "ci95": [
+                  -0.07,
+                  0.34
+                ],
+                "n_obs": 810,
+                "obs": 0.14,
+                "p_perm": 0.4467
+              },
+              "no_event_days": {
+                "b": 0.13,
+                "se": 0.1,
+                "p": 0.2106,
+                "ci95": [
+                  -0.08,
+                  0.33
+                ],
+                "n_obs": 810,
+                "obs": 0.13,
+                "p_perm": 0.4634
+              }
+            },
+            "FinTech_IPOs": {
+              "all_days": {
+                "b": 0.07,
+                "se": 0.17,
+                "p": 0.6697,
+                "ci95": [
+                  -0.28,
+                  0.42
+                ],
+                "n_obs": 810,
+                "obs": 0.07,
+                "p_perm": 0.4923
+              },
+              "no_event_days": {
+                "b": 0.07,
+                "se": 0.16,
+                "p": 0.663,
+                "ci95": [
+                  -0.27,
+                  0.41
+                ],
+                "n_obs": 810,
+                "obs": 0.07,
+                "p_perm": 0.4766
+              }
+            }
+          }
+        }
+      },
+      "daily_sd_comparison": {
+        "fintech_ipos_7_pre": 3.65,
+        "fintech_ipos_7_tight": 4.02,
+        "core_36_pre": 3.58,
+        "core_36_tight": 2.94
+      }
+    },
+    "block_c_pre_tightening_2019_2022": {
+      "own_share": {
+        "five_brokers": {
+          "b": -13.04,
+          "se": 5.74,
+          "p": 0.0463,
+          "ci95": [
+            -25.82,
+            -0.26
+          ],
+          "n_obs": 396,
+          "obs": -13.04,
+          "p_perm": 0.0147
+        },
+        "without_gedik_inveo": {
+          "b": -19.78,
+          "se": 7.81,
+          "p": 0.0297,
+          "ci95": [
+            -37.19,
+            -2.38
+          ],
+          "n_obs": 374,
+          "obs": -19.78,
+          "p_perm": 0.005
+        }
+      },
+      "corp_share": {
+        "five_brokers": {
+          "b": 2.56,
+          "se": 2.38,
+          "p": 0.3082,
+          "ci95": [
+            -2.75,
+            7.87
+          ],
+          "n_obs": 396,
+          "obs": 2.56,
+          "p_perm": 0.4263
+        },
+        "without_gedik_inveo": {
+          "b": 4.78,
+          "se": 3.23,
+          "p": 0.1697,
+          "ci95": [
+            -2.42,
+            11.98
+          ],
+          "n_obs": 374,
+          "obs": 4.78,
+          "p_perm": 0.251
+        }
+      },
+      "bank_share": {
+        "five_brokers": {
+          "b": 10.32,
+          "se": 3.57,
+          "p": 0.0161,
+          "ci95": [
+            2.36,
+            18.27
+          ],
+          "n_obs": 396,
+          "obs": 10.32,
+          "p_perm": 0.0129
+        },
+        "without_gedik_inveo": {
+          "b": 9.07,
+          "se": 5.59,
+          "p": 0.1358,
+          "ci95": [
+            -3.38,
+            21.52
+          ],
+          "n_obs": 374,
+          "obs": 9.07,
+          "p_perm": 0.0745
+        }
+      },
+      "corp_raw": {
+        "five_brokers": {
+          "b": 1.22,
+          "se": 0.22,
+          "p": 0.0002,
+          "ci95": [
+            0.74,
+            1.71
+          ],
+          "n_obs": 396,
+          "obs": 1.22,
+          "p_perm": 0.0002
+        },
+        "without_gedik_inveo": {
+          "b": 1.36,
+          "se": 0.29,
+          "p": 0.0008,
+          "ci95": [
+            0.72,
+            1.99
+          ],
+          "n_obs": 374,
+          "obs": 1.36,
+          "p_perm": 0.0017
+        }
+      },
+      "bank_raw": {
+        "five_brokers": {
+          "b": 1.05,
+          "se": 0.28,
+          "p": 0.0038,
+          "ci95": [
+            0.43,
+            1.68
+          ],
+          "n_obs": 396,
+          "obs": 1.05,
+          "p_perm": 0.0006
+        },
+        "without_gedik_inveo": {
+          "b": 1.25,
+          "se": 0.31,
+          "p": 0.0026,
+          "ci95": [
+            0.55,
+            1.95
+          ],
+          "n_obs": 374,
+          "obs": 1.25,
+          "p_perm": 0.0012
+        }
+      },
+      "corp_std": {
+        "five_brokers": {
+          "b": 0.35,
+          "se": 0.08,
+          "p": 0.0011,
+          "ci95": [
+            0.18,
+            0.52
+          ],
+          "n_obs": 396,
+          "obs": 0.35,
+          "p_perm": 0.0032
+        },
+        "without_gedik_inveo": {
+          "b": 0.37,
+          "se": 0.11,
+          "p": 0.0071,
+          "ci95": [
+            0.13,
+            0.62
+          ],
+          "n_obs": 374,
+          "obs": 0.37,
+          "p_perm": 0.0124
+        }
+      },
+      "bank_std": {
+        "five_brokers": {
+          "b": 0.3,
+          "se": 0.08,
+          "p": 0.0037,
+          "ci95": [
+            0.12,
+            0.48
+          ],
+          "n_obs": 396,
+          "obs": 0.3,
+          "p_perm": 0.0088
+        },
+        "without_gedik_inveo": {
+          "b": 0.37,
+          "se": 0.12,
+          "p": 0.0092,
+          "ci95": [
+            0.11,
+            0.63
+          ],
+          "n_obs": 374,
+          "obs": 0.37,
+          "p_perm": 0.0097
+        }
+      }
+    },
+    "block_d_tspb_digital_finance": {
+      "investor_millions_milestones": {
+        "2019-12": 1.2,
+        "2020-12": 1.99,
+        "2021-12": 2.36,
+        "2022-12": 3.78,
+        "2023-12": 7.64,
+        "2024-12": 6.84,
+        "2025-12": 6.5,
+        "2026-11": 6.5
+      },
+      "internet_share_annual_pct": {
+        "2019Q4": 42.4,
+        "2020Q4": 57.7,
+        "2021Q4": 55.0,
+        "2022Q4": 53.1,
+        "2023Q4": 55.9,
+        "2024Q4": 51.3,
+        "2025Q4": 46.3
+      },
+      "panel_fe_tests": {
+        "corp_std": {
+          "core4_vol": {
+            "n_obs": 112,
+            "n_firms": 4,
+            "r2": 0.538,
+            "Log_Real_Equity_Vol": {
+              "b": 0.025,
+              "se_hc3": 0.119,
+              "p_hc3": 0.8346,
+              "se_2way": 0.146,
+              "p_2way": 0.8682
+            }
+          },
+          "core4_margin": {
+            "n_obs": 112,
+            "n_firms": 4,
+            "r2": 0.541,
+            "Log_Real_Margin_Int": {
+              "b": -0.035,
+              "se_hc3": 0.049,
+              "p_hc3": 0.4801,
+              "se_2way": 0.065,
+              "p_2way": 0.6034
+            }
+          },
+          "core4_comm": {
+            "n_obs": 112,
+            "n_firms": 4,
+            "r2": 0.554,
+            "Log_Real_Stock_Comm": {
+              "b": 0.103,
+              "se_hc3": 0.082,
+              "p_hc3": 0.2136,
+              "se_2way": 0.089,
+              "p_2way": 0.2772
+            }
+          },
+          "core4_joint": {
+            "n_obs": 112,
+            "n_firms": 4,
+            "r2": 0.59,
+            "Log_Real_Equity_Vol": {
+              "b": -0.114,
+              "se_hc3": 0.432,
+              "p_hc3": 0.7926,
+              "se_2way": 0.303,
+              "p_2way": 0.7145
+            },
+            "Log_Real_Margin_Int": {
+              "b": -0.1,
+              "se_hc3": 0.074,
+              "p_hc3": 0.1797,
+              "se_2way": 0.07,
+              "p_2way": 0.1846
+            },
+            "Log_Real_Stock_Comm": {
+              "b": 0.267,
+              "se_hc3": 0.378,
+              "p_hc3": 0.4822,
+              "se_2way": 0.214,
+              "p_2way": 0.2419
+            }
+          },
+          "core4_joint_lag1": {
+            "n_obs": 108,
+            "n_firms": 4,
+            "r2": 0.648,
+            "Log_Real_Equity_Vol_lag1": {
+              "b": -0.336,
+              "se_hc3": 0.233,
+              "p_hc3": 0.1532,
+              "se_2way": 0.287,
+              "p_2way": 0.2694
+            },
+            "Log_Real_Margin_Int_lag1": {
+              "b": -0.057,
+              "se_hc3": 0.069,
+              "p_hc3": 0.4081,
+              "se_2way": 0.065,
+              "p_2way": 0.4025
+            },
+            "Log_Real_Stock_Comm_lag1": {
+              "b": 0.555,
+              "se_hc3": 0.219,
+              "p_hc3": 0.0136,
+              "se_2way": 0.245,
+              "p_2way": 0.0473
+            }
+          },
+          "all6_45f_vol": {
+            "n_obs": 84,
+            "n_firms": 6,
+            "r2": 0.576,
+            "Log_Real_Equity_Vol": {
+              "b": -0.025,
+              "se_hc3": 0.258,
+              "p_hc3": 0.9226,
+              "se_2way": 0.321,
+              "p_2way": 0.939
+            }
+          },
+          "all6_45f_margin": {
+            "n_obs": 84,
+            "n_firms": 6,
+            "r2": 0.583,
+            "Log_Real_Margin_Int": {
+              "b": -0.048,
+              "se_hc3": 0.064,
+              "p_hc3": 0.4549,
+              "se_2way": 0.061,
+              "p_2way": 0.4477
+            }
+          },
+          "all6_45f_joint": {
+            "n_obs": 84,
+            "n_firms": 6,
+            "r2": 0.584,
+            "Log_Real_Equity_Vol": {
+              "b": 0.082,
+              "se_hc3": 0.284,
+              "p_hc3": 0.7735,
+              "se_2way": 0.335,
+              "p_2way": 0.8112
+            },
+            "Log_Real_Margin_Int": {
+              "b": -0.053,
+              "se_hc3": 0.066,
+              "p_hc3": 0.4282,
+              "se_2way": 0.055,
+              "p_2way": 0.3615
+            },
+            "Log_Real_Stock_Comm": {
+              "b": -0.046,
+              "se_hc3": 0.148,
+              "p_hc3": 0.7552,
+              "se_2way": 0.118,
+              "p_2way": 0.7012
+            }
+          }
+        },
+        "bank_std": {
+          "core4_vol": {
+            "n_obs": 112,
+            "n_firms": 4,
+            "r2": 0.617,
+            "Log_Real_Equity_Vol": {
+              "b": 0.012,
+              "se_hc3": 0.102,
+              "p_hc3": 0.9026,
+              "se_2way": 0.092,
+              "p_2way": 0.8953
+            }
+          },
+          "core4_margin": {
+            "n_obs": 112,
+            "n_firms": 4,
+            "r2": 0.618,
+            "Log_Real_Margin_Int": {
+              "b": -0.016,
+              "se_hc3": 0.039,
+              "p_hc3": 0.6917,
+              "se_2way": 0.037,
+              "p_2way": 0.6831
+            }
+          },
+          "core4_comm": {
+            "n_obs": 112,
+            "n_firms": 4,
+            "r2": 0.619,
+            "Log_Real_Stock_Comm": {
+              "b": 0.036,
+              "se_hc3": 0.077,
+              "p_hc3": 0.6393,
+              "se_2way": 0.065,
+              "p_2way": 0.587
+            }
+          },
+          "core4_joint": {
+            "n_obs": 112,
+            "n_firms": 4,
+            "r2": 0.626,
+            "Log_Real_Equity_Vol": {
+              "b": -0.012,
+              "se_hc3": 0.265,
+              "p_hc3": 0.9644,
+              "se_2way": 0.233,
+              "p_2way": 0.9604
+            },
+            "Log_Real_Margin_Int": {
+              "b": -0.047,
+              "se_hc3": 0.064,
+              "p_hc3": 0.47,
+              "se_2way": 0.053,
+              "p_2way": 0.3993
+            },
+            "Log_Real_Stock_Comm": {
+              "b": 0.087,
+              "se_hc3": 0.202,
+              "p_hc3": 0.6688,
+              "se_2way": 0.138,
+              "p_2way": 0.5434
+            }
+          },
+          "core4_joint_lag1": {
+            "n_obs": 108,
+            "n_firms": 4,
+            "r2": 0.661,
+            "Log_Real_Equity_Vol_lag1": {
+              "b": -0.352,
+              "se_hc3": 0.259,
+              "p_hc3": 0.1776,
+              "se_2way": 0.245,
+              "p_2way": 0.1815
+            },
+            "Log_Real_Margin_Int_lag1": {
+              "b": 0.033,
+              "se_hc3": 0.053,
+              "p_hc3": 0.5361,
+              "se_2way": 0.05,
+              "p_2way": 0.5267
+            },
+            "Log_Real_Stock_Comm_lag1": {
+              "b": 0.353,
+              "se_hc3": 0.228,
+              "p_hc3": 0.1256,
+              "se_2way": 0.239,
+              "p_2way": 0.1701
+            }
+          },
+          "all6_45f_vol": {
+            "n_obs": 84,
+            "n_firms": 6,
+            "r2": 0.489,
+            "Log_Real_Equity_Vol": {
+              "b": 0.104,
+              "se_hc3": 0.264,
+              "p_hc3": 0.6952,
+              "se_2way": 0.32,
+              "p_2way": 0.7521
+            }
+          },
+          "all6_45f_margin": {
+            "n_obs": 84,
+            "n_firms": 6,
+            "r2": 0.487,
+            "Log_Real_Margin_Int": {
+              "b": 0.014,
+              "se_hc3": 0.052,
+              "p_hc3": 0.7899,
+              "se_2way": 0.037,
+              "p_2way": 0.7159
+            }
+          },
+          "all6_45f_joint": {
+            "n_obs": 84,
+            "n_firms": 6,
+            "r2": 0.498,
+            "Log_Real_Equity_Vol": {
+              "b": 0.162,
+              "se_hc3": 0.297,
+              "p_hc3": 0.5875,
+              "se_2way": 0.333,
+              "p_2way": 0.6364
+            },
+            "Log_Real_Margin_Int": {
+              "b": 0.005,
+              "se_hc3": 0.064,
+              "p_hc3": 0.9419,
+              "se_2way": 0.049,
+              "p_2way": 0.9265
+            },
+            "Log_Real_Stock_Comm": {
+              "b": -0.103,
+              "se_hc3": 0.164,
+              "p_hc3": 0.532,
+              "se_2way": 0.137,
+              "p_2way": 0.4705
+            }
+          }
+        },
+        "own_share": {
+          "core4_vol": {
+            "n_obs": 112,
+            "n_firms": 4,
+            "r2": 0.684,
+            "Log_Real_Equity_Vol": {
+              "b": -3.344,
+              "se_hc3": 5.229,
+              "p_hc3": 0.5243,
+              "se_2way": 5.09,
+              "p_2way": 0.5261
+            }
+          },
+          "core4_margin": {
+            "n_obs": 112,
+            "n_firms": 4,
+            "r2": 0.68,
+            "Log_Real_Margin_Int": {
+              "b": -0.368,
+              "se_hc3": 2.094,
+              "p_hc3": 0.861,
+              "se_2way": 2.177,
+              "p_2way": 0.8692
+            }
+          },
+          "core4_comm": {
+            "n_obs": 112,
+            "n_firms": 4,
+            "r2": 0.685,
+            "Log_Real_Stock_Comm": {
+              "b": -3.039,
+              "se_hc3": 2.917,
+              "p_hc3": 0.3006,
+              "se_2way": 2.556,
+              "p_2way": 0.2618
+            }
+          },
+          "core4_joint": {
+            "n_obs": 112,
+            "n_firms": 4,
+            "r2": 0.688,
+            "Log_Real_Equity_Vol": {
+              "b": -3.575,
+              "se_hc3": 9.435,
+              "p_hc3": 0.7058,
+              "se_2way": 11.985,
+              "p_2way": 0.7716
+            },
+            "Log_Real_Margin_Int": {
+              "b": 2.157,
+              "se_hc3": 2.656,
+              "p_hc3": 0.4192,
+              "se_2way": 2.426,
+              "p_2way": 0.3948
+            },
+            "Log_Real_Stock_Comm": {
+              "b": -2.741,
+              "se_hc3": 4.436,
+              "p_hc3": 0.5384,
+              "se_2way": 5.29,
+              "p_2way": 0.6156
+            }
+          },
+          "core4_joint_lag1": {
+            "n_obs": 108,
+            "n_firms": 4,
+            "r2": 0.703,
+            "Log_Real_Equity_Vol_lag1": {
+              "b": -0.979,
+              "se_hc3": 10.014,
+              "p_hc3": 0.9223,
+              "se_2way": 11.245,
+              "p_2way": 0.9323
+            },
+            "Log_Real_Margin_Int_lag1": {
+              "b": 0.715,
+              "se_hc3": 2.205,
+              "p_hc3": 0.7465,
+              "se_2way": 2.678,
+              "p_2way": 0.7948
+            },
+            "Log_Real_Stock_Comm_lag1": {
+              "b": -6.674,
+              "se_hc3": 8.438,
+              "p_hc3": 0.4315,
+              "se_2way": 10.224,
+              "p_2way": 0.5286
+            }
+          },
+          "all6_45f_vol": {
+            "n_obs": 84,
+            "n_firms": 6,
+            "r2": 0.723,
+            "Log_Real_Equity_Vol": {
+              "b": 8.422,
+              "se_hc3": 7.279,
+              "p_hc3": 0.2516,
+              "se_2way": 9.298,
+              "p_2way": 0.3864
+            }
+          },
+          "all6_45f_margin": {
+            "n_obs": 84,
+            "n_firms": 6,
+            "r2": 0.712,
+            "Log_Real_Margin_Int": {
+              "b": 0.835,
+              "se_hc3": 1.849,
+              "p_hc3": 0.6531,
+              "se_2way": 1.588,
+              "p_2way": 0.6106
+            }
+          },
+          "all6_45f_joint": {
+            "n_obs": 84,
+            "n_firms": 6,
+            "r2": 0.729,
+            "Log_Real_Equity_Vol": {
+              "b": 5.995,
+              "se_hc3": 7.337,
+              "p_hc3": 0.417,
+              "se_2way": 9.065,
+              "p_2way": 0.5233
+            },
+            "Log_Real_Margin_Int": {
+              "b": 0.067,
+              "se_hc3": 2.087,
+              "p_hc3": 0.9745,
+              "se_2way": 1.693,
+              "p_2way": 0.9693
+            },
+            "Log_Real_Stock_Comm": {
+              "b": 3.673,
+              "se_hc3": 4.652,
+              "p_hc3": 0.4329,
+              "se_2way": 4.219,
+              "p_2way": 0.4045
+            }
+          }
+        },
+        "corp_share": {
+          "core4_vol": {
+            "n_obs": 112,
+            "n_firms": 4,
+            "r2": 0.769,
+            "Log_Real_Equity_Vol": {
+              "b": 0.52,
+              "se_hc3": 1.729,
+              "p_hc3": 0.7643,
+              "se_2way": 2.564,
+              "p_2way": 0.8433
+            }
+          },
+          "core4_margin": {
+            "n_obs": 112,
+            "n_firms": 4,
+            "r2": 0.769,
+            "Log_Real_Margin_Int": {
+              "b": 0.074,
+              "se_hc3": 0.815,
+              "p_hc3": 0.9276,
+              "se_2way": 1.278,
+              "p_2way": 0.9548
+            }
+          },
+          "core4_comm": {
+            "n_obs": 112,
+            "n_firms": 4,
+            "r2": 0.772,
+            "Log_Real_Stock_Comm": {
+              "b": 1.186,
+              "se_hc3": 1.162,
+              "p_hc3": 0.3108,
+              "se_2way": 1.799,
+              "p_2way": 0.5247
+            }
+          },
+          "core4_joint": {
+            "n_obs": 112,
+            "n_firms": 4,
+            "r2": 0.774,
+            "Log_Real_Equity_Vol": {
+              "b": -1.955,
+              "se_hc3": 4.669,
+              "p_hc3": 0.6765,
+              "se_2way": 3.429,
+              "p_2way": 0.5811
+            },
+            "Log_Real_Margin_Int": {
+              "b": -0.257,
+              "se_hc3": 1.049,
+              "p_hc3": 0.8071,
+              "se_2way": 0.935,
+              "p_2way": 0.7891
+            },
+            "Log_Real_Stock_Comm": {
+              "b": 2.667,
+              "se_hc3": 3.688,
+              "p_hc3": 0.4717,
+              "se_2way": 2.165,
+              "p_2way": 0.2461
+            }
+          },
+          "core4_joint_lag1": {
+            "n_obs": 108,
+            "n_firms": 4,
+            "r2": 0.771,
+            "Log_Real_Equity_Vol_lag1": {
+              "b": -4.611,
+              "se_hc3": 3.844,
+              "p_hc3": 0.2342,
+              "se_2way": 3.944,
+              "p_2way": 0.2696
+            },
+            "Log_Real_Margin_Int_lag1": {
+              "b": -0.085,
+              "se_hc3": 1.148,
+              "p_hc3": 0.941,
+              "se_2way": 0.97,
+              "p_2way": 0.9317
+            },
+            "Log_Real_Stock_Comm_lag1": {
+              "b": 5.887,
+              "se_hc3": 3.046,
+              "p_hc3": 0.0571,
+              "se_2way": 3.42,
+              "p_2way": 0.1159
+            }
+          },
+          "all6_45f_vol": {
+            "n_obs": 84,
+            "n_firms": 6,
+            "r2": 0.726,
+            "Log_Real_Equity_Vol": {
+              "b": -5.879,
+              "se_hc3": 4.242,
+              "p_hc3": 0.1706,
+              "se_2way": 3.987,
+              "p_2way": 0.1712
+            }
+          },
+          "all6_45f_margin": {
+            "n_obs": 84,
+            "n_firms": 6,
+            "r2": 0.722,
+            "Log_Real_Margin_Int": {
+              "b": -1.275,
+              "se_hc3": 0.996,
+              "p_hc3": 0.2051,
+              "se_2way": 0.792,
+              "p_2way": 0.1387
+            }
+          },
+          "all6_45f_joint": {
+            "n_obs": 84,
+            "n_firms": 6,
+            "r2": 0.735,
+            "Log_Real_Equity_Vol": {
+              "b": -3.369,
+              "se_hc3": 4.859,
+              "p_hc3": 0.4907,
+              "se_2way": 4.515,
+              "p_2way": 0.4728
+            },
+            "Log_Real_Margin_Int": {
+              "b": -0.847,
+              "se_hc3": 0.832,
+              "p_hc3": 0.3126,
+              "se_2way": 0.61,
+              "p_2way": 0.1954
+            },
+            "Log_Real_Stock_Comm": {
+              "b": -1.992,
+              "se_hc3": 3.132,
+              "p_hc3": 0.5271,
+              "se_2way": 1.947,
+              "p_2way": 0.3303
+            }
+          }
+        }
+      },
+      "aggregate_hac_tests": {
+        "corp_std": {
+          "log_investors_only": {
+            "b": 0.12,
+            "se_hac": 0.062,
+            "p": 0.0513,
+            "n": 32,
+            "r2": 0.257
+          },
+          "internet_share_only": {
+            "b": 0.0127,
+            "se_hac": 0.0051,
+            "p": 0.012,
+            "n": 28,
+            "r2": 0.209
+          },
+          "joint": {
+            "b_log_inv": 0.149,
+            "p_log_inv": 0.0005,
+            "b_inet": 0.0106,
+            "p_inet": 0.0023,
+            "n": 28,
+            "r2": 0.58
+          }
+        },
+        "bank_std": {
+          "log_investors_only": {
+            "b": 0.097,
+            "se_hac": 0.06,
+            "p": 0.1026,
+            "n": 32,
+            "r2": 0.183
+          },
+          "internet_share_only": {
+            "b": 0.0124,
+            "se_hac": 0.0047,
+            "p": 0.0089,
+            "n": 28,
+            "r2": 0.208
+          },
+          "joint": {
+            "b_log_inv": 0.112,
+            "p_log_inv": 0.0161,
+            "b_inet": 0.0108,
+            "p_inet": 0.0001,
+            "n": 28,
+            "r2": 0.426
+          }
+        },
+        "own_share": {
+          "log_investors_only": {
+            "b": -10.662,
+            "se_hac": 2.879,
+            "p": 0.0002,
+            "n": 32,
+            "r2": 0.527
+          },
+          "internet_share_only": {
+            "b": -0.5705,
+            "se_hac": 0.4518,
+            "p": 0.2066,
+            "n": 28,
+            "r2": 0.103
+          },
+          "joint": {
+            "b_log_inv": -11.24,
+            "p_log_inv": 0.0,
+            "b_inet": -0.4075,
+            "p_inet": 0.0038,
+            "n": 28,
+            "r2": 0.621
+          }
+        },
+        "corp_share": {
+          "log_investors_only": {
+            "b": 8.082,
+            "se_hac": 1.139,
+            "p": 0.0,
+            "n": 32,
+            "r2": 0.792
+          },
+          "internet_share_only": {
+            "b": 0.4429,
+            "se_hac": 0.2881,
+            "p": 0.1242,
+            "n": 28,
+            "r2": 0.167
+          },
+          "joint": {
+            "b_log_inv": 8.033,
+            "p_log_inv": 0.0,
+            "b_inet": 0.3264,
+            "p_inet": 0.0,
+            "n": 28,
+            "r2": 0.881
+          }
+        }
+      }
+    }
+  }
+}

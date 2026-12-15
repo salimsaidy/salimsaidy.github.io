@@ -1,0 +1,375 @@
+{
+  "within_sector_ml": {
+    "n_oos": 683,
+    "xgb_rmse": 12.305157023957959,
+    "xgb_mae": 9.389899260471164,
+    "xgb_r2": 0.3834017570664011,
+    "ridge_rmse": 13.838086795624639,
+    "ridge_r2": 0.22020568749557057,
+    "pre_ias29_xgb_r2": 0.3241726060397685,
+    "post_ias29_xgb_r2": 0.40835770786015535,
+    "shap_importance": [
+      {
+        "feature": "log_assets_lag1_w",
+        "label": "Log Total Assets (t-1) [Within-Grp]",
+        "mean_abs_shap": 3.389702796936035
+      },
+      {
+        "feature": "q_turnover_lag1_w",
+        "label": "Turnover Ratio (t-1) [Within-Grp]",
+        "mean_abs_shap": 3.073101043701172
+      },
+      {
+        "feature": "leverage_lag1_w",
+        "label": "Debt / Assets (t-1) [Within-Grp]",
+        "mean_abs_shap": 1.962303638458252
+      },
+      {
+        "feature": "log_mcap_lag1_w",
+        "label": "Log Market Cap (t-1) [Within-Grp]",
+        "mean_abs_shap": 1.565949559211731
+      },
+      {
+        "feature": "q_realized_vol_lag1_w",
+        "label": "Realized Volatility (t-1) [Within-Grp]",
+        "mean_abs_shap": 1.264299988746643
+      },
+      {
+        "feature": "equity_to_assets_lag1_w",
+        "label": "Equity / Assets (t-1) [Within-Grp]",
+        "mean_abs_shap": 1.1180344820022583
+      },
+      {
+        "feature": "opex_intensity_lag1_w",
+        "label": "OpEx / Assets (t-1) [Within-Grp]",
+        "mean_abs_shap": 1.043843388557434
+      },
+      {
+        "feature": "q_return_pct_lag1_w",
+        "label": "Quarterly Return (t-1) [Within-Grp]",
+        "mean_abs_shap": 0.7335336208343506
+      },
+      {
+        "feature": "roa_lag1_w",
+        "label": "Return on Assets (t-1) [Within-Grp]",
+        "mean_abs_shap": 0.7291802763938904
+      },
+      {
+        "feature": "asset_growth_yoy_lag1_w",
+        "label": "YoY Asset Growth (t-1) [Within-Grp]",
+        "mean_abs_shap": 0.6089320182800293
+      },
+      {
+        "feature": "cbrt_policy_rate",
+        "label": "CBRT Policy Rate (%)",
+        "mean_abs_shap": 0.2922845780849457
+      },
+      {
+        "feature": "cpi_yoy",
+        "label": "Headline CPI YoY (%)",
+        "mean_abs_shap": 0.22556114196777344
+      },
+      {
+        "feature": "usdtry_vol",
+        "label": "USD/TRY Volatility",
+        "mean_abs_shap": 0.12846951186656952
+      },
+      {
+        "feature": "usdtry_q_ret",
+        "label": "USD/TRY Depreciation (%)",
+        "mean_abs_shap": 0.041199419647455215
+      },
+      {
+        "feature": "ias29_nonbank",
+        "label": "IAS-29 Non-Bank Regime",
+        "mean_abs_shap": 0.030482172966003418
+      }
+    ]
+  },
+  "ias29_controlled_ml": {
+    "n_oos": 683,
+    "xgb_rmse": 13.988361881207577,
+    "xgb_mae": 11.024195611734521,
+    "xgb_r2": 0.6035311951003524,
+    "ridge_rmse": 15.82835030464162,
+    "ridge_r2": 0.49237078320177496,
+    "pre_ias29_xgb_r2": 0.5643665149614454,
+    "post_ias29_xgb_r2": 0.6192384687843098,
+    "shap_importance": [
+      {
+        "feature": "log_assets_lag1",
+        "label": "Log Total Assets (t-1)",
+        "mean_abs_shap": 10.568949699401855
+      },
+      {
+        "feature": "q_turnover_lag1",
+        "label": "Turnover Ratio (t-1)",
+        "mean_abs_shap": 3.3705480098724365
+      },
+      {
+        "feature": "is_bank",
+        "label": "Bank Indicator",
+        "mean_abs_shap": 2.7348880767822266
+      },
+      {
+        "feature": "leverage_lag1",
+        "label": "Debt / Assets (t-1)",
+        "mean_abs_shap": 1.9148569107055664
+      },
+      {
+        "feature": "log_mcap_lag1",
+        "label": "Log Market Cap (t-1)",
+        "mean_abs_shap": 1.384894609451294
+      },
+      {
+        "feature": "opex_intensity_lag1",
+        "label": "OpEx / Assets (t-1)",
+        "mean_abs_shap": 1.359387755393982
+      },
+      {
+        "feature": "q_realized_vol_lag1",
+        "label": "Realized Volatility (t-1)",
+        "mean_abs_shap": 1.2191027402877808
+      },
+      {
+        "feature": "cpi_yoy",
+        "label": "Headline CPI YoY (%)",
+        "mean_abs_shap": 1.1277787685394287
+      },
+      {
+        "feature": "equity_to_assets_lag1",
+        "label": "Equity / Assets (t-1)",
+        "mean_abs_shap": 0.9997841119766235
+      },
+      {
+        "feature": "is_fintech",
+        "label": "FinTech / Brokerage Indicator",
+        "mean_abs_shap": 0.8383334875106812
+      },
+      {
+        "feature": "asset_growth_yoy_lag1",
+        "label": "YoY Asset Growth (t-1)",
+        "mean_abs_shap": 0.7210091948509216
+      },
+      {
+        "feature": "q_return_pct_lag1",
+        "label": "Quarterly Return (t-1)",
+        "mean_abs_shap": 0.6743282079696655
+      },
+      {
+        "feature": "cbrt_policy_rate",
+        "label": "CBRT Policy Rate (%)",
+        "mean_abs_shap": 0.6464118361473083
+      },
+      {
+        "feature": "roa_lag1",
+        "label": "Return on Assets (t-1)",
+        "mean_abs_shap": 0.5088555216789246
+      },
+      {
+        "feature": "usdtry_vol",
+        "label": "USD/TRY Volatility",
+        "mean_abs_shap": 0.36556482315063477
+      },
+      {
+        "feature": "usdtry_q_ret",
+        "label": "USD/TRY Depreciation (%)",
+        "mean_abs_shap": 0.1220490112900734
+      },
+      {
+        "feature": "ias29_nonbank",
+        "label": "IAS-29 Non-Bank Regime",
+        "mean_abs_shap": 0.046127960085868835
+      }
+    ]
+  },
+  "usd_net_ml": {
+    "n_oos": 683,
+    "xgb_rmse": 13.066277248615673,
+    "xgb_mae": 10.263624690897789,
+    "xgb_r2": 0.6270510159401615,
+    "ridge_rmse": 14.560818697415616,
+    "ridge_r2": 0.5368546810893893,
+    "pre_ias29_xgb_r2": 0.561721889392117,
+    "post_ias29_xgb_r2": 0.6482177058775089,
+    "shap_importance": [
+      {
+        "feature": "log_assets_lag1",
+        "label": "Log Total Assets (t-1)",
+        "mean_abs_shap": 9.722865104675293
+      },
+      {
+        "feature": "q_turnover_lag1",
+        "label": "Turnover Ratio (t-1)",
+        "mean_abs_shap": 2.8813984394073486
+      },
+      {
+        "feature": "q_realized_vol_lag1",
+        "label": "Realized Volatility (t-1)",
+        "mean_abs_shap": 2.6076629161834717
+      },
+      {
+        "feature": "is_bank",
+        "label": "Bank Indicator",
+        "mean_abs_shap": 1.8184623718261719
+      },
+      {
+        "feature": "is_fintech",
+        "label": "FinTech / Brokerage Indicator",
+        "mean_abs_shap": 1.5858566761016846
+      },
+      {
+        "feature": "leverage_lag1",
+        "label": "Debt / Assets (t-1)",
+        "mean_abs_shap": 1.3879021406173706
+      },
+      {
+        "feature": "log_mcap_lag1",
+        "label": "Log Market Cap (t-1)",
+        "mean_abs_shap": 1.1507103443145752
+      },
+      {
+        "feature": "opex_intensity_lag1",
+        "label": "OpEx / Assets (t-1)",
+        "mean_abs_shap": 1.0502934455871582
+      },
+      {
+        "feature": "cpi_yoy",
+        "label": "Headline CPI YoY (%)",
+        "mean_abs_shap": 0.9700896739959717
+      },
+      {
+        "feature": "equity_to_assets_lag1",
+        "label": "Equity / Assets (t-1)",
+        "mean_abs_shap": 0.9218199253082275
+      },
+      {
+        "feature": "asset_growth_yoy_lag1",
+        "label": "YoY Asset Growth (t-1)",
+        "mean_abs_shap": 0.812012255191803
+      },
+      {
+        "feature": "q_return_pct_lag1",
+        "label": "Quarterly Return (t-1)",
+        "mean_abs_shap": 0.6677801609039307
+      },
+      {
+        "feature": "roa_lag1",
+        "label": "Return on Assets (t-1)",
+        "mean_abs_shap": 0.6372296214103699
+      },
+      {
+        "feature": "usdtry_vol",
+        "label": "USD/TRY Volatility",
+        "mean_abs_shap": 0.4197327494621277
+      },
+      {
+        "feature": "cbrt_policy_rate",
+        "label": "CBRT Policy Rate (%)",
+        "mean_abs_shap": 0.32372915744781494
+      },
+      {
+        "feature": "usdtry_q_ret",
+        "label": "USD/TRY Depreciation (%)",
+        "mean_abs_shap": 0.09694148600101471
+      },
+      {
+        "feature": "ias29_nonbank",
+        "label": "IAS-29 Non-Bank Regime",
+        "mean_abs_shap": 0.052536774426698685
+      }
+    ]
+  },
+  "top_shap_interactions_q05": [
+    {
+      "f1": "log_assets_lag1",
+      "f2": "equity_to_assets_lag1",
+      "pair_label": "Log Total Assets (t-1) \u00d7 Equity / Assets (t-1)",
+      "mean_abs_interaction": 0.9739
+    },
+    {
+      "f1": "log_mcap_lag1",
+      "f2": "log_assets_lag1",
+      "pair_label": "Log Market Cap (t-1) \u00d7 Log Total Assets (t-1)",
+      "mean_abs_interaction": 0.8946
+    },
+    {
+      "f1": "log_mcap_lag1",
+      "f2": "is_fintech",
+      "pair_label": "Log Market Cap (t-1) \u00d7 FinTech / Brokerage Indicator",
+      "mean_abs_interaction": 0.875
+    },
+    {
+      "f1": "log_assets_lag1",
+      "f2": "opex_intensity_lag1",
+      "pair_label": "Log Total Assets (t-1) \u00d7 OpEx / Assets (t-1)",
+      "mean_abs_interaction": 0.8505
+    },
+    {
+      "f1": "log_assets_lag1",
+      "f2": "leverage_lag1",
+      "pair_label": "Log Total Assets (t-1) \u00d7 Debt / Assets (t-1)",
+      "mean_abs_interaction": 0.7761
+    },
+    {
+      "f1": "log_assets_lag1",
+      "f2": "q_turnover_lag1",
+      "pair_label": "Log Total Assets (t-1) \u00d7 Turnover Ratio (t-1)",
+      "mean_abs_interaction": 0.7294
+    },
+    {
+      "f1": "q_turnover_lag1",
+      "f2": "is_fintech",
+      "pair_label": "Turnover Ratio (t-1) \u00d7 FinTech / Brokerage Indicator",
+      "mean_abs_interaction": 0.6534
+    },
+    {
+      "f1": "log_assets_lag1",
+      "f2": "cpi_yoy",
+      "pair_label": "Log Total Assets (t-1) \u00d7 Headline CPI YoY (%)",
+      "mean_abs_interaction": 0.6464
+    },
+    {
+      "f1": "log_assets_lag1",
+      "f2": "q_realized_vol_lag1",
+      "pair_label": "Log Total Assets (t-1) \u00d7 Realized Volatility (t-1)",
+      "mean_abs_interaction": 0.6125
+    },
+    {
+      "f1": "opex_intensity_lag1",
+      "f2": "q_turnover_lag1",
+      "pair_label": "OpEx / Assets (t-1) \u00d7 Turnover Ratio (t-1)",
+      "mean_abs_interaction": 0.3979
+    },
+    {
+      "f1": "log_assets_lag1",
+      "f2": "asset_growth_yoy_lag1",
+      "pair_label": "Log Total Assets (t-1) \u00d7 YoY Asset Growth (t-1)",
+      "mean_abs_interaction": 0.3802
+    },
+    {
+      "f1": "opex_intensity_lag1",
+      "f2": "cpi_yoy",
+      "pair_label": "OpEx / Assets (t-1) \u00d7 Headline CPI YoY (%)",
+      "mean_abs_interaction": 0.3312
+    },
+    {
+      "f1": "leverage_lag1",
+      "f2": "opex_intensity_lag1",
+      "pair_label": "Debt / Assets (t-1) \u00d7 OpEx / Assets (t-1)",
+      "mean_abs_interaction": 0.3175
+    },
+    {
+      "f1": "log_mcap_lag1",
+      "f2": "q_turnover_lag1",
+      "pair_label": "Log Market Cap (t-1) \u00d7 Turnover Ratio (t-1)",
+      "mean_abs_interaction": 0.3034
+    },
+    {
+      "f1": "leverage_lag1",
+      "f2": "q_turnover_lag1",
+      "pair_label": "Debt / Assets (t-1) \u00d7 Turnover Ratio (t-1)",
+      "mean_abs_interaction": 0.2982
+    }
+  ]
+}

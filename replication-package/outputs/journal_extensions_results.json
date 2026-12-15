@@ -1,0 +1,250 @@
+{
+  "ext1_global_cycle": {
+    "twfe_net_with_global": {
+      "corp_x_tight": {
+        "b": 28.4991,
+        "se": 8.9175,
+        "p": 0.0033
+      },
+      "fintech_x_tight": {
+        "b": 15.5216,
+        "se": 7.6859,
+        "p": 0.0524
+      },
+      "r2": 0.6771
+    },
+    "twfe_to_with_global": {
+      "corp_x_tight": {
+        "b": 36.2878,
+        "se": 11.121,
+        "p": 0.0028
+      },
+      "r2": 0.6928
+    },
+    "lp_hac_with_global": [
+      {
+        "dep": "NET",
+        "Group": "Bank",
+        "h": 0,
+        "n_q": 30,
+        "irf": -2.973,
+        "se": 0.581,
+        "p": 0.0
+      },
+      {
+        "dep": "NET",
+        "Group": "Bank",
+        "h": 1,
+        "n_q": 29,
+        "irf": -4.999,
+        "se": 1.064,
+        "p": 0.0
+      },
+      {
+        "dep": "NET",
+        "Group": "Bank",
+        "h": 2,
+        "n_q": 28,
+        "irf": -5.279,
+        "se": 2.057,
+        "p": 0.0103
+      },
+      {
+        "dep": "TO",
+        "Group": "Bank",
+        "h": 0,
+        "n_q": 30,
+        "irf": -2.98,
+        "se": 0.695,
+        "p": 0.0
+      },
+      {
+        "dep": "TO",
+        "Group": "Bank",
+        "h": 1,
+        "n_q": 29,
+        "irf": -6.545,
+        "se": 1.088,
+        "p": 0.0
+      },
+      {
+        "dep": "TO",
+        "Group": "Bank",
+        "h": 2,
+        "n_q": 28,
+        "irf": -8.594,
+        "se": 1.324,
+        "p": 0.0
+      },
+      {
+        "dep": "NET",
+        "Group": "Corporate",
+        "h": 0,
+        "n_q": 30,
+        "irf": 1.657,
+        "se": 0.681,
+        "p": 0.015
+      },
+      {
+        "dep": "NET",
+        "Group": "Corporate",
+        "h": 1,
+        "n_q": 29,
+        "irf": 2.518,
+        "se": 0.954,
+        "p": 0.0083
+      },
+      {
+        "dep": "NET",
+        "Group": "Corporate",
+        "h": 2,
+        "n_q": 28,
+        "irf": 1.31,
+        "se": 0.844,
+        "p": 0.1204
+      }
+    ]
+  },
+  "ext2_corporate_debt_fx": {
+    "n_corp_obs": 465,
+    "st_debt_to_assets": {
+      "NET_z_x_tight": {
+        "b": 0.2559,
+        "se": 3.6479,
+        "p": 0.9451
+      },
+      "TO_z_x_tight": {
+        "b": -1.411,
+        "se": 4.7522,
+        "p": 0.7709
+      }
+    },
+    "st_debt_share_of_debt": {
+      "NET_z_x_tight": {
+        "b": 0.2073,
+        "se": 2.397,
+        "p": 0.9323
+      },
+      "TO_z_x_tight": {
+        "b": 0.8601,
+        "se": 3.0188,
+        "p": 0.7799
+      }
+    },
+    "net_debt_to_assets": {
+      "NET_z_x_tight": {
+        "b": -0.8098,
+        "se": 3.3041,
+        "p": 0.8099
+      },
+      "TO_z_x_tight": {
+        "b": -2.7137,
+        "se": 4.0421,
+        "p": 0.5129
+      }
+    },
+    "exporter_vs_domestic": {
+      "NET_z_x_tight": {
+        "b": 16.0433,
+        "se": 5.6091,
+        "p": 0.0126
+      },
+      "TO_z_x_tight": {
+        "b": 19.5725,
+        "se": 7.758,
+        "p": 0.0244
+      }
+    }
+  },
+  "ext3_covar_mes": {
+    "n_obs": 1115,
+    "spearman_dcovar_vs_qvar_to": 0.6564,
+    "spearman_dcovar_vs_qvar_net": 0.5999,
+    "spearman_mes_vs_qvar_to": 0.5062,
+    "spearman_mes_vs_qvar_net": 0.4414,
+    "twfe_dcovar": {
+      "corp_x_tight": {
+        "b": 0.352,
+        "se": 0.1343,
+        "p": 0.0136
+      },
+      "fintech_x_tight": {
+        "b": 0.2869,
+        "se": 0.1203,
+        "p": 0.0237
+      },
+      "r2": 0.743
+    },
+    "twfe_mes": {
+      "corp_x_tight": {
+        "b": -0.1108,
+        "se": 0.2926,
+        "p": 0.7077
+      },
+      "fintech_x_tight": {
+        "b": -0.0693,
+        "se": 0.487,
+        "p": 0.8878
+      },
+      "r2": 0.5195
+    }
+  },
+  "ext4_frequency_bk": {
+    "n_windows": 203,
+    "tci_sr_mean": 61.97,
+    "tci_lr_mean": 16.49,
+    "tci_total_mean": 78.46,
+    "twfe_NET_SR": {
+      "corp_x_tight": {
+        "b": 15.2359,
+        "se": 4.8211,
+        "p": 0.0036
+      },
+      "fintech_x_tight": {
+        "b": 9.6707,
+        "se": 4.274,
+        "p": 0.0311
+      },
+      "r2": 0.6485
+    },
+    "twfe_TO_SR": {
+      "corp_x_tight": {
+        "b": 22.7662,
+        "se": 6.5704,
+        "p": 0.0016
+      },
+      "fintech_x_tight": {
+        "b": 17.275,
+        "se": 6.1462,
+        "p": 0.0086
+      },
+      "r2": 0.6864
+    },
+    "twfe_NET_LR": {
+      "corp_x_tight": {
+        "b": 5.6155,
+        "se": 2.1415,
+        "p": 0.0136
+      },
+      "fintech_x_tight": {
+        "b": 1.0242,
+        "se": 2.0209,
+        "p": 0.616
+      },
+      "r2": 0.5356
+    },
+    "twfe_TO_LR": {
+      "corp_x_tight": {
+        "b": 4.1418,
+        "se": 2.0339,
+        "p": 0.0506
+      },
+      "fintech_x_tight": {
+        "b": 1.7042,
+        "se": 2.1538,
+        "p": 0.435
+      },
+      "r2": 0.6614
+    }
+  }
+}

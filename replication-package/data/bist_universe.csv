@@ -1,0 +1,37 @@
+Instrument,TR_RIC,Group,CommonName,TRBCIndustry,TRBCBusinessSector,TRBCActivity,FirstTradeDate,MarketCap_TRY
+GARAN.IS,GARAN.IS,Bank,Turkiye Garanti Bankasi A.S.,Banks,Banking & Investment Services,Banks (NEC),1991-01-02,572460000000.0
+AKBNK.IS,AKBNK.IS,Bank,Akbank T.A.S.,Banks,Banking & Investment Services,Banks (NEC),1991-01-02,292500000000.0
+ISCTR.IS,ISCTR.IS,Bank,Turkiye Is Bankasi A.S.,Banks,Banking & Investment Services,Banks (NEC),1991-01-02,295889618850.0
+YKBNK.IS,YKBNK.IS,Bank,Yapi ve Kredi Bankasi A.S.,Banks,Banking & Investment Services,Banks (NEC),1991-01-02,266926820574.4
+VAKBN.IS,VAKBN.IS,Bank,Turkiye Vakiflar Bankasi T.A.O.,Banks,Banking & Investment Services,Banks (NEC),2005-11-18,283991992418.72
+HALKB.IS,HALKB.IS,Bank,Turkiye Halk Bankasi A.S.,Banks,Banking & Investment Services,Banks (NEC),2007-05-10,253622664882.6
+TSKB.IS,TSKB.IS,Bank,Industrial Development Bank of Turkey,Banks,Banking & Investment Services,Banks (NEC),1991-01-02,24136000000.0
+ALBRK.IS,ALBRK.IS,Bank,Albaraka Turk Katilim Bankasi A.S.,Banks,Banking & Investment Services,Banks (NEC),2007-06-29,17600000000.0
+SKBNK.IS,SKBNK.IS,Bank,Sekerbank T.A.S.,Banks,Banking & Investment Services,Banks (NEC),1997-04-10,10150000000.0
+ISMEN.IS,ISMEN.IS,FinTech_Brokerage,Is Yatirim Menkul Degerler A.S.,Investment Banking & Brokerage Services,Banking & Investment Services,Brokerage Services,2007-05-18,36750000000.0
+GEDIK.IS,GEDIK.IS,FinTech_Brokerage,Gedik Yatirim Menkul Degerler AS,Investment Banking & Brokerage Services,Banking & Investment Services,Brokerage Services,2010-07-29,9020000000.0
+INFO.IS,INFO.IS,FinTech_Brokerage,Info Yatirim Menkul Degerler A.S.,Investment Banking & Brokerage Services,Banking & Investment Services,Brokerage Services,2011-10-11,1786224960.0
+GLBMD.IS,GLBMD.IS,FinTech_Brokerage,Global Menkul Degerler AS,Investment Banking & Brokerage Services,Banking & Investment Services,Brokerage Services,2011-08-24,678500000.0
+INVEO.IS,INVEO.IS,FinTech_Brokerage,Inveo Yatirim Holding A.S.,Investment Holding Companies,Investment Holding Companies,Investment Holding Companies (NEC),1999-04-16,3240000000.0
+ISFIN.IS,ISFIN.IS,FinTech_Brokerage,Is Finansal Kiralama A.S.,Corporate Financial Services,Banking & Investment Services,Corporate Financial Services (NEC),2000-03-28,9115417675.95
+GARFA.IS,GARFA.IS,FinTech_Brokerage,Garanti Faktoring A.S.,Corporate Financial Services,Banking & Investment Services,Factoring,1994-01-21,7425300000.0
+LOGO.IS,LOGO.IS,FinTech_Brokerage,Logo Yazilim Sanayi ve Ticaret A.S.,Software,Software & IT Services,Enterprise Software,2000-05-08,11390500000.0
+ARENA.IS,ARENA.IS,FinTech_Brokerage,Arena Bilgisayar Sanayi ve Ticaret AS,Integrated Hardware & Software,Technology Equipment,Integrated Hardware & Software,2000-11-02,976000000.0
+PKART.IS,PKART.IS,FinTech_Brokerage,Plastikkart Akilli Kart Iletisim Sistemleri Sanayi ve Ticaret A.S.,Commercial Printing Services,Industrial & Commercial Services,Commercial Printing Services (NEC),2004-08-19,1599000000.0
+LINK.IS,LINK.IS,FinTech_Brokerage,Link Bilgisayar Sistemleri Yazilimi ve Donanimi Sanayi ve Ticaret A.S.,Software,Software & IT Services,Enterprise Software,2000-10-26,2077789047.48
+KRONT.IS,KRONT.IS,FinTech_Brokerage,Kron Teknoloji A.S.,Software,Software & IT Services,Software (NEC),2011-05-27,2982689957.52
+THYAO.IS,THYAO.IS,Corporate,Turk Hava Yollari A.O.,Airlines,Transportation,Airlines (NEC),1991-01-03,427110000000.0
+TUPRS.IS,TUPRS.IS,Corporate,Turkiye Petrol Rafinerileri A.S.,Oil & Gas Refining and Marketing,Energy - Fossil Fuels,Petroleum Refining,1991-05-30,651738611023.5
+BIMAS.IS,BIMAS.IS,Corporate,BIM Birlesik Magazalar A.S.,Discount Stores,Retailers,Discount Stores with Grocery,2005-07-15,452700000000.0
+EREGL.IS,EREGL.IS,Corporate,Eregli Demir ve Celik Fabrikalari T.A.S.,Iron & Steel,Mineral Resources,"Iron, Steel Mills & Foundries",1991-01-02,216160000000.0
+FROTO.IS,FROTO.IS,Corporate,Ford Otomotiv Sanayi A.S.,Auto & Truck Manufacturers,Automobiles & Auto Parts,Automobiles & Multi Utility Vehicles,1991-01-02,222126030000.0
+TOASO.IS,TOASO.IS,Corporate,Tofas Turk Otomobil Fabrikasi A.S.,Auto & Truck Manufacturers,Automobiles & Auto Parts,Automobiles & Multi Utility Vehicles,1991-07-01,127625000000.0
+ASELS.IS,ASELS.IS,Corporate,Aselsan Elektronik Sanayi ve Ticaret A.S.,Aerospace & Defense,Industrial Goods,Aerospace & Defense Electronics,1991-01-02,1596000000000.0
+TCELL.IS,TCELL.IS,Corporate,Turkcell Iletisim Hizmetleri A.S.,Integrated Telecommunications Services,Telecommunications Services,Integrated Telecommunications Services (NEC),2000-07-11,167640000000.0
+TTKOM.IS,TTKOM.IS,Corporate,Turk Telekomunikasyon A.S.,Integrated Telecommunications Services,Telecommunications Services,Integrated Telecommunications Services (NEC),2008-05-15,142940000000.0
+SISE.IS,SISE.IS,Corporate,Turkiye Sise ve Cam Fabrikalari A.S.,Consumer Goods Conglomerates,Consumer Goods Conglomerates,Consumer Goods Conglomerates,1991-01-02,91712628836.64
+ENKAI.IS,ENKAI.IS,Corporate,Enka Insaat ve Sanayi A.S.,Construction & Engineering,Industrial & Commercial Services,Construction & Engineering (NEC),1991-01-02,468900000000.0
+MGROS.IS,MGROS.IS,Corporate,Migros Ticaret AS,Food Retail & Distribution,Food & Drug Retailing,Supermarkets & Convenience Stores,1991-02-28,71425894918.5
+AEFES.IS,AEFES.IS,Corporate,Anadolu Efes Biracilik ve Malt Sanayii A.S.,Brewers,Food & Beverages,Brewers (NEC),1991-01-03,87690789450.3
+TAVHL.IS,TAVHL.IS,Corporate,Tav Havalimanlari Holding A.S.,Airport Operators & Services,Transportation,Airport Operators & Services (NEC),2007-02-23,101809570312.5
+PGSUS.IS,PGSUS.IS,Corporate,Pegasus Hava Tasimaciligi A.S.,Airlines,Transportation,Airlines (NEC),2013-04-26,73100000000.0

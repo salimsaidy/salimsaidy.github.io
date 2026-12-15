@@ -1,0 +1,94 @@
+{
+  "diebold_mariano": {
+    "pooled_q05": {
+      "n_quarters": 19,
+      "mean_mse_gain": 47.75,
+      "dm_t_hac": 2.448,
+      "dm_p_twosided": 0.0248,
+      "quarters_xgb_wins": 14
+    },
+    "within_sector_q05": {
+      "n_quarters": 19,
+      "mean_mse_gain": 37.96,
+      "dm_t_hac": 3.715,
+      "dm_p_twosided": 0.0016,
+      "quarters_xgb_wins": 18
+    }
+  },
+  "quantile_twfe": {
+    "q05": {
+      "corp_x_tight": {
+        "b": 24.4149,
+        "se": 6.9003,
+        "p": 0.0013
+      },
+      "fintech_x_tight": {
+        "b": 10.685,
+        "se": 5.9591,
+        "p": 0.0831
+      },
+      "r2": 0.6656,
+      "n_obs": 1115
+    },
+    "q50": {
+      "corp_x_tight": {
+        "b": 20.4045,
+        "se": 6.338,
+        "p": 0.0031
+      },
+      "fintech_x_tight": {
+        "b": 9.5993,
+        "se": 5.2402,
+        "p": 0.0769
+      },
+      "r2": 0.6721,
+      "n_obs": 1115
+    },
+    "q95": {
+      "corp_x_tight": {
+        "b": 23.9056,
+        "se": 6.7212,
+        "p": 0.0013
+      },
+      "fintech_x_tight": {
+        "b": 14.8719,
+        "se": 6.1016,
+        "p": 0.0209
+      },
+      "r2": 0.676,
+      "n_obs": 1115
+    },
+    "spread_q05_minus_q50": {
+      "corp_x_tight": {
+        "b": 4.0104,
+        "se": 1.3965,
+        "p": 0.0074
+      },
+      "fintech_x_tight": {
+        "b": 1.0856,
+        "se": 2.186,
+        "p": 0.6231
+      },
+      "r2": 0.1359,
+      "n_obs": 1115
+    }
+  },
+  "es_block_bootstrap": {
+    "pooled_usd": {
+      "es_high": -4.84,
+      "es_low": -4.35,
+      "es_diff_high_minus_low": -0.49,
+      "boot_se": 0.22,
+      "boot_p_onesided": 0.003,
+      "boot_p_twosided": 0.006
+    },
+    "within_sector_usd": {
+      "es_high": -4.69,
+      "es_low": -4.3,
+      "es_diff_high_minus_low": -0.394,
+      "boot_se": 0.12,
+      "boot_p_onesided": 0.001,
+      "boot_p_twosided": 0.002
+    }
+  }
+}

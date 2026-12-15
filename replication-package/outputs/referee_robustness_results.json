@@ -1,0 +1,1015 @@
+{
+  "section1_twfe": {
+    "NET_base": {
+      "corp_x_tight": {
+        "b": 24.4149,
+        "se": 6.9003,
+        "p": 0.0013
+      },
+      "fintech_x_tight": {
+        "b": 10.685,
+        "se": 5.9591,
+        "p": 0.0831
+      },
+      "corp_x_post": {
+        "b": 7.6111,
+        "se": 9.8461,
+        "p": 0.4456
+      },
+      "fintech_x_post": {
+        "b": -3.6755,
+        "se": 9.1467,
+        "p": 0.6907
+      },
+      "r2": 0.6656
+    },
+    "NET_with_trends": {
+      "corp_x_tight": {
+        "b": -0.6887,
+        "se": 6.717,
+        "p": 0.919
+      },
+      "fintech_x_tight": {
+        "b": -9.0016,
+        "se": 6.811,
+        "p": 0.1963
+      },
+      "corp_x_post": {
+        "b": -31.5505,
+        "se": 12.553,
+        "p": 0.0176
+      },
+      "fintech_x_post": {
+        "b": -34.3914,
+        "se": 11.7265,
+        "p": 0.0064
+      },
+      "corp_t": {
+        "b": 2.0083,
+        "se": 0.5705,
+        "p": 0.0014
+      },
+      "fintech_t": {
+        "b": 1.5749,
+        "se": 0.5385,
+        "p": 0.0065
+      },
+      "r2": 0.6825
+    },
+    "TO_base": {
+      "corp_x_tight": {
+        "b": 29.7898,
+        "se": 8.5911,
+        "p": 0.0016
+      },
+      "fintech_x_tight": {
+        "b": 16.6119,
+        "se": 7.9158,
+        "p": 0.0444
+      },
+      "corp_x_post": {
+        "b": 10.6752,
+        "se": 12.1407,
+        "p": 0.3862
+      },
+      "fintech_x_post": {
+        "b": 0.3417,
+        "se": 11.4106,
+        "p": 0.9763
+      },
+      "r2": 0.6788
+    },
+    "TO_with_trends": {
+      "corp_x_tight": {
+        "b": -4.5557,
+        "se": 7.8553,
+        "p": 0.5663
+      },
+      "fintech_x_tight": {
+        "b": -15.0363,
+        "se": 8.2537,
+        "p": 0.0785
+      },
+      "corp_x_post": {
+        "b": -42.9038,
+        "se": 15.2703,
+        "p": 0.0086
+      },
+      "fintech_x_post": {
+        "b": -49.0415,
+        "se": 14.7595,
+        "p": 0.0024
+      },
+      "corp_t": {
+        "b": 2.7476,
+        "se": 0.7088,
+        "p": 0.0005
+      },
+      "fintech_t": {
+        "b": 2.5318,
+        "se": 0.6971,
+        "p": 0.001
+      },
+      "r2": 0.697
+    },
+    "FROM_base": {
+      "corp_x_tight": {
+        "b": 5.3749,
+        "se": 1.9694,
+        "p": 0.0105
+      },
+      "fintech_x_tight": {
+        "b": 5.9269,
+        "se": 3.0706,
+        "p": 0.0631
+      },
+      "corp_x_post": {
+        "b": 3.0641,
+        "se": 2.7747,
+        "p": 0.2782
+      },
+      "fintech_x_post": {
+        "b": 4.0172,
+        "se": 3.4661,
+        "p": 0.2556
+      },
+      "r2": 0.6181
+    },
+    "FROM_with_trends": {
+      "corp_x_tight": {
+        "b": -3.867,
+        "se": 1.7929,
+        "p": 0.0392
+      },
+      "fintech_x_tight": {
+        "b": -6.0346,
+        "se": 3.4824,
+        "p": 0.0934
+      },
+      "corp_x_post": {
+        "b": -11.3533,
+        "se": 3.4858,
+        "p": 0.0028
+      },
+      "fintech_x_post": {
+        "b": -14.6501,
+        "se": 6.2238,
+        "p": 0.0253
+      },
+      "corp_t": {
+        "b": 0.7394,
+        "se": 0.185,
+        "p": 0.0004
+      },
+      "fintech_t": {
+        "b": 0.9569,
+        "se": 0.3539,
+        "p": 0.0112
+      },
+      "r2": 0.6343
+    },
+    "regime_dating_sensitivity": {
+      "end_2024Q4": {
+        "NET_corp_tight": {
+          "b": 25.9693,
+          "se": 6.6726,
+          "p": 0.0005
+        },
+        "TO_corp_tight": {
+          "b": 31.8604,
+          "se": 8.2694,
+          "p": 0.0006
+        },
+        "NET_corp_post": {
+          "b": 8.4572,
+          "se": 9.4193,
+          "p": 0.3764
+        }
+      },
+      "end_2025Q1_base": {
+        "NET_corp_tight": {
+          "b": 24.4149,
+          "se": 6.9003,
+          "p": 0.0013
+        },
+        "TO_corp_tight": {
+          "b": 29.7898,
+          "se": 8.5911,
+          "p": 0.0016
+        },
+        "NET_corp_post": {
+          "b": 7.6111,
+          "se": 9.8461,
+          "p": 0.4456
+        }
+      },
+      "end_2025Q2_apr25hike": {
+        "NET_corp_tight": {
+          "b": 22.2399,
+          "se": 7.269,
+          "p": 0.0046
+        },
+        "TO_corp_tight": {
+          "b": 27.4463,
+          "se": 8.9212,
+          "p": 0.0044
+        },
+        "NET_corp_post": {
+          "b": 8.1652,
+          "se": 10.3864,
+          "p": 0.4379
+        }
+      }
+    },
+    "event_study_vs_2022_23Q1": {
+      "2019": {
+        "NET_corp": {
+          "b": -29.4714,
+          "se": 9.0691,
+          "p": 0.0028
+        },
+        "TO_corp": {
+          "b": -41.9068,
+          "se": 11.1942,
+          "p": 0.0008
+        }
+      },
+      "2020": {
+        "NET_corp": {
+          "b": -18.8271,
+          "se": 6.2973,
+          "p": 0.0055
+        },
+        "TO_corp": {
+          "b": -24.6859,
+          "se": 7.9737,
+          "p": 0.0042
+        }
+      },
+      "2021": {
+        "NET_corp": {
+          "b": -10.1592,
+          "se": 7.8815,
+          "p": 0.2073
+        },
+        "TO_corp": {
+          "b": -14.283,
+          "se": 9.8133,
+          "p": 0.1559
+        }
+      },
+      "2023Q2_Q4": {
+        "NET_corp": {
+          "b": 12.9701,
+          "se": 4.9268,
+          "p": 0.0133
+        },
+        "TO_corp": {
+          "b": 14.0765,
+          "se": 5.4033,
+          "p": 0.0142
+        }
+      },
+      "2024": {
+        "NET_corp": {
+          "b": 11.6478,
+          "se": 7.0359,
+          "p": 0.1083
+        },
+        "TO_corp": {
+          "b": 11.8966,
+          "se": 8.1672,
+          "p": 0.1556
+        }
+      },
+      "2025H1": {
+        "NET_corp": {
+          "b": -4.5677,
+          "se": 7.6807,
+          "p": 0.5565
+        },
+        "TO_corp": {
+          "b": -7.0326,
+          "se": 8.6795,
+          "p": 0.4242
+        }
+      },
+      "2025H2_26": {
+        "NET_corp": {
+          "b": -5.5895,
+          "se": 10.5634,
+          "p": 0.6006
+        },
+        "TO_corp": {
+          "b": -7.959,
+          "se": 12.8712,
+          "p": 0.541
+        }
+      }
+    }
+  },
+  "section2_lp": {
+    "sector_hac_net": [
+      {
+        "h": 0,
+        "Group": "Bank",
+        "n_q": 30,
+        "irf": -2.891,
+        "se_hac": 0.677,
+        "p_hac": 0.0
+      },
+      {
+        "h": 1,
+        "Group": "Bank",
+        "n_q": 29,
+        "irf": -4.802,
+        "se_hac": 0.973,
+        "p_hac": 0.0
+      },
+      {
+        "h": 2,
+        "Group": "Bank",
+        "n_q": 28,
+        "irf": -4.694,
+        "se_hac": 2.116,
+        "p_hac": 0.0266
+      },
+      {
+        "h": 3,
+        "Group": "Bank",
+        "n_q": 27,
+        "irf": -2.767,
+        "se_hac": 2.295,
+        "p_hac": 0.2279
+      },
+      {
+        "h": 4,
+        "Group": "Bank",
+        "n_q": 26,
+        "irf": -0.45,
+        "se_hac": 1.932,
+        "p_hac": 0.8159
+      },
+      {
+        "h": 0,
+        "Group": "Corporate",
+        "n_q": 30,
+        "irf": 1.633,
+        "se_hac": 0.752,
+        "p_hac": 0.0299
+      },
+      {
+        "h": 1,
+        "Group": "Corporate",
+        "n_q": 29,
+        "irf": 2.483,
+        "se_hac": 1.004,
+        "p_hac": 0.0133
+      },
+      {
+        "h": 2,
+        "Group": "Corporate",
+        "n_q": 28,
+        "irf": 1.213,
+        "se_hac": 0.975,
+        "p_hac": 0.2134
+      },
+      {
+        "h": 3,
+        "Group": "Corporate",
+        "n_q": 27,
+        "irf": -0.221,
+        "se_hac": 1.082,
+        "p_hac": 0.8381
+      },
+      {
+        "h": 4,
+        "Group": "Corporate",
+        "n_q": 26,
+        "irf": -0.907,
+        "se_hac": 0.809,
+        "p_hac": 0.2624
+      },
+      {
+        "h": 0,
+        "Group": "FinTech_Brokerage",
+        "n_q": 30,
+        "irf": -0.751,
+        "se_hac": 0.955,
+        "p_hac": 0.4316
+      },
+      {
+        "h": 1,
+        "Group": "FinTech_Brokerage",
+        "n_q": 29,
+        "irf": -0.68,
+        "se_hac": 0.965,
+        "p_hac": 0.4812
+      },
+      {
+        "h": 2,
+        "Group": "FinTech_Brokerage",
+        "n_q": 28,
+        "irf": 1.058,
+        "se_hac": 1.221,
+        "p_hac": 0.3863
+      },
+      {
+        "h": 3,
+        "Group": "FinTech_Brokerage",
+        "n_q": 27,
+        "irf": 1.683,
+        "se_hac": 1.3,
+        "p_hac": 0.1952
+      },
+      {
+        "h": 4,
+        "Group": "FinTech_Brokerage",
+        "n_q": 26,
+        "irf": 1.996,
+        "se_hac": 1.041,
+        "p_hac": 0.0553
+      }
+    ],
+    "sector_hac_to": [
+      {
+        "h": 0,
+        "Group": "Bank",
+        "n_q": 30,
+        "irf": -3.13,
+        "se_hac": 0.657,
+        "p_hac": 0.0
+      },
+      {
+        "h": 1,
+        "Group": "Bank",
+        "n_q": 29,
+        "irf": -6.824,
+        "se_hac": 1.01,
+        "p_hac": 0.0
+      },
+      {
+        "h": 2,
+        "Group": "Bank",
+        "n_q": 28,
+        "irf": -8.247,
+        "se_hac": 1.26,
+        "p_hac": 0.0
+      },
+      {
+        "h": 3,
+        "Group": "Bank",
+        "n_q": 27,
+        "irf": -6.135,
+        "se_hac": 1.502,
+        "p_hac": 0.0
+      },
+      {
+        "h": 4,
+        "Group": "Bank",
+        "n_q": 26,
+        "irf": -2.393,
+        "se_hac": 1.338,
+        "p_hac": 0.0738
+      },
+      {
+        "h": 0,
+        "Group": "Corporate",
+        "n_q": 30,
+        "irf": 0.943,
+        "se_hac": 1.468,
+        "p_hac": 0.5207
+      },
+      {
+        "h": 1,
+        "Group": "Corporate",
+        "n_q": 29,
+        "irf": -0.517,
+        "se_hac": 1.796,
+        "p_hac": 0.7734
+      },
+      {
+        "h": 2,
+        "Group": "Corporate",
+        "n_q": 28,
+        "irf": -3.096,
+        "se_hac": 1.883,
+        "p_hac": 0.1002
+      },
+      {
+        "h": 3,
+        "Group": "Corporate",
+        "n_q": 27,
+        "irf": -4.84,
+        "se_hac": 2.033,
+        "p_hac": 0.0173
+      },
+      {
+        "h": 4,
+        "Group": "Corporate",
+        "n_q": 26,
+        "irf": -4.256,
+        "se_hac": 1.825,
+        "p_hac": 0.0197
+      },
+      {
+        "h": 0,
+        "Group": "FinTech_Brokerage",
+        "n_q": 30,
+        "irf": 1.268,
+        "se_hac": 1.486,
+        "p_hac": 0.3933
+      },
+      {
+        "h": 1,
+        "Group": "FinTech_Brokerage",
+        "n_q": 29,
+        "irf": -1.021,
+        "se_hac": 1.368,
+        "p_hac": 0.4552
+      },
+      {
+        "h": 2,
+        "Group": "FinTech_Brokerage",
+        "n_q": 28,
+        "irf": -0.49,
+        "se_hac": 1.218,
+        "p_hac": 0.6878
+      },
+      {
+        "h": 3,
+        "Group": "FinTech_Brokerage",
+        "n_q": 27,
+        "irf": -0.358,
+        "se_hac": 1.095,
+        "p_hac": 0.7438
+      },
+      {
+        "h": 4,
+        "Group": "FinTech_Brokerage",
+        "n_q": 26,
+        "irf": 1.54,
+        "se_hac": 1.932,
+        "p_hac": 0.4253
+      }
+    ],
+    "sector_hac_innov_net": [
+      {
+        "h": 0,
+        "Group": "Bank",
+        "n_q": 29,
+        "irf": -2.456,
+        "se_hac": 1.173,
+        "p_hac": 0.0362
+      },
+      {
+        "h": 1,
+        "Group": "Bank",
+        "n_q": 28,
+        "irf": -5.062,
+        "se_hac": 2.192,
+        "p_hac": 0.0209
+      },
+      {
+        "h": 2,
+        "Group": "Bank",
+        "n_q": 27,
+        "irf": -8.173,
+        "se_hac": 2.415,
+        "p_hac": 0.0007
+      },
+      {
+        "h": 3,
+        "Group": "Bank",
+        "n_q": 26,
+        "irf": -8.274,
+        "se_hac": 2.773,
+        "p_hac": 0.0029
+      },
+      {
+        "h": 4,
+        "Group": "Bank",
+        "n_q": 25,
+        "irf": -6.748,
+        "se_hac": 2.731,
+        "p_hac": 0.0135
+      },
+      {
+        "h": 0,
+        "Group": "Corporate",
+        "n_q": 29,
+        "irf": 1.514,
+        "se_hac": 1.863,
+        "p_hac": 0.4164
+      },
+      {
+        "h": 1,
+        "Group": "Corporate",
+        "n_q": 28,
+        "irf": 4.496,
+        "se_hac": 2.059,
+        "p_hac": 0.029
+      },
+      {
+        "h": 2,
+        "Group": "Corporate",
+        "n_q": 27,
+        "irf": 4.862,
+        "se_hac": 1.537,
+        "p_hac": 0.0016
+      },
+      {
+        "h": 3,
+        "Group": "Corporate",
+        "n_q": 26,
+        "irf": 3.814,
+        "se_hac": 1.127,
+        "p_hac": 0.0007
+      },
+      {
+        "h": 4,
+        "Group": "Corporate",
+        "n_q": 25,
+        "irf": 2.842,
+        "se_hac": 0.886,
+        "p_hac": 0.0013
+      },
+      {
+        "h": 0,
+        "Group": "FinTech_Brokerage",
+        "n_q": 29,
+        "irf": -1.12,
+        "se_hac": 2.083,
+        "p_hac": 0.5909
+      },
+      {
+        "h": 1,
+        "Group": "FinTech_Brokerage",
+        "n_q": 28,
+        "irf": -2.721,
+        "se_hac": 1.504,
+        "p_hac": 0.0704
+      },
+      {
+        "h": 2,
+        "Group": "FinTech_Brokerage",
+        "n_q": 27,
+        "irf": -0.602,
+        "se_hac": 1.33,
+        "p_hac": 0.6511
+      },
+      {
+        "h": 3,
+        "Group": "FinTech_Brokerage",
+        "n_q": 26,
+        "irf": 0.767,
+        "se_hac": 1.633,
+        "p_hac": 0.6387
+      },
+      {
+        "h": 4,
+        "Group": "FinTech_Brokerage",
+        "n_q": 25,
+        "irf": 1.68,
+        "se_hac": 1.6,
+        "p_hac": 0.2935
+      }
+    ],
+    "panel_twoway_net": [
+      {
+        "h": 0,
+        "Group": "Bank",
+        "n_obs": 270,
+        "irf": -1.6383,
+        "se_2w": 0.9847,
+        "p_2w": 0.1271
+      },
+      {
+        "h": 0,
+        "Group": "Corporate",
+        "n_obs": 450,
+        "irf": 1.7802,
+        "se_2w": 1.0937,
+        "p_2w": 0.1259
+      },
+      {
+        "h": 0,
+        "Group": "FinTech_Brokerage",
+        "n_obs": 359,
+        "irf": -0.0456,
+        "se_2w": 1.5019,
+        "p_2w": 0.9763
+      },
+      {
+        "h": 1,
+        "Group": "Bank",
+        "n_obs": 261,
+        "irf": -3.3318,
+        "se_2w": 1.596,
+        "p_2w": 0.0634
+      },
+      {
+        "h": 1,
+        "Group": "Corporate",
+        "n_obs": 435,
+        "irf": 2.7444,
+        "se_2w": 1.9806,
+        "p_2w": 0.1875
+      },
+      {
+        "h": 1,
+        "Group": "FinTech_Brokerage",
+        "n_obs": 347,
+        "irf": 0.4109,
+        "se_2w": 2.239,
+        "p_2w": 0.8577
+      },
+      {
+        "h": 2,
+        "Group": "Bank",
+        "n_obs": 252,
+        "irf": -4.0631,
+        "se_2w": 1.6655,
+        "p_2w": 0.0349
+      },
+      {
+        "h": 2,
+        "Group": "Corporate",
+        "n_obs": 420,
+        "irf": 1.8792,
+        "se_2w": 2.3792,
+        "p_2w": 0.4428
+      },
+      {
+        "h": 2,
+        "Group": "FinTech_Brokerage",
+        "n_obs": 335,
+        "irf": 1.3649,
+        "se_2w": 2.4859,
+        "p_2w": 0.5939
+      },
+      {
+        "h": 3,
+        "Group": "Bank",
+        "n_obs": 243,
+        "irf": -2.5682,
+        "se_2w": 1.837,
+        "p_2w": 0.1923
+      },
+      {
+        "h": 3,
+        "Group": "Corporate",
+        "n_obs": 405,
+        "irf": 0.4101,
+        "se_2w": 2.2935,
+        "p_2w": 0.8607
+      },
+      {
+        "h": 3,
+        "Group": "FinTech_Brokerage",
+        "n_obs": 323,
+        "irf": 1.1814,
+        "se_2w": 2.2212,
+        "p_2w": 0.6054
+      },
+      {
+        "h": 4,
+        "Group": "Bank",
+        "n_obs": 234,
+        "irf": -0.0526,
+        "se_2w": 2.1083,
+        "p_2w": 0.9806
+      },
+      {
+        "h": 4,
+        "Group": "Corporate",
+        "n_obs": 390,
+        "irf": -0.8134,
+        "se_2w": 2.5629,
+        "p_2w": 0.7556
+      },
+      {
+        "h": 4,
+        "Group": "FinTech_Brokerage",
+        "n_obs": 311,
+        "irf": 0.8578,
+        "se_2w": 1.7593,
+        "p_2w": 0.6354
+      }
+    ]
+  },
+  "section3_fintech": {
+    "core_fintech_subgroups": [
+      {
+        "SubGroup": "Brokerage_InvHold",
+        "Regime": "Post_Tightening",
+        "TO": 53.54,
+        "FROM": 72.51,
+        "NET": -18.98
+      },
+      {
+        "SubGroup": "Brokerage_InvHold",
+        "Regime": "Pre_Tightening",
+        "TO": 45.64,
+        "FROM": 64.06,
+        "NET": -18.42
+      },
+      {
+        "SubGroup": "Brokerage_InvHold",
+        "Regime": "Tightening",
+        "TO": 59.06,
+        "FROM": 76.14,
+        "NET": -17.07
+      },
+      {
+        "SubGroup": "NonBank_Credit",
+        "Regime": "Post_Tightening",
+        "TO": 51.28,
+        "FROM": 73.84,
+        "NET": -22.56
+      },
+      {
+        "SubGroup": "NonBank_Credit",
+        "Regime": "Pre_Tightening",
+        "TO": 57.57,
+        "FROM": 69.6,
+        "NET": -12.04
+      },
+      {
+        "SubGroup": "NonBank_Credit",
+        "Regime": "Tightening",
+        "TO": 60.99,
+        "FROM": 77.24,
+        "NET": -16.25
+      },
+      {
+        "SubGroup": "Tech_Software_Cards",
+        "Regime": "Post_Tightening",
+        "TO": 43.31,
+        "FROM": 71.23,
+        "NET": -27.92
+      },
+      {
+        "SubGroup": "Tech_Software_Cards",
+        "Regime": "Pre_Tightening",
+        "TO": 51.31,
+        "FROM": 70.43,
+        "NET": -19.12
+      },
+      {
+        "SubGroup": "Tech_Software_Cards",
+        "Regime": "Tightening",
+        "TO": 42.37,
+        "FROM": 68.47,
+        "NET": -26.1
+      }
+    ],
+    "cohort_2018_2021_by_year": [
+      {
+        "Year": "2022",
+        "TO": 50.58,
+        "FROM": 67.99,
+        "NET": -17.41
+      },
+      {
+        "Year": "2023",
+        "TO": 66.15,
+        "FROM": 79.29,
+        "NET": -13.13
+      },
+      {
+        "Year": "2024",
+        "TO": 60.53,
+        "FROM": 74.45,
+        "NET": -13.92
+      },
+      {
+        "Year": "2025",
+        "TO": 78.06,
+        "FROM": 83.04,
+        "NET": -4.97
+      },
+      {
+        "Year": "2026",
+        "TO": 62.61,
+        "FROM": 78.66,
+        "NET": -16.06
+      }
+    ],
+    "cohort_tests": {
+      "n_pre_obs": 27,
+      "pre_mean": -16.13,
+      "tight_mean": -12.75,
+      "y2025_mean": -4.97,
+      "y2026_mean": -16.06,
+      "diff_2025_vs_pre_p": 0.0025,
+      "diff_2026_vs_2025_p": 0.0039
+    }
+  },
+  "section4_ml": {
+    "ar1_lagged_net_only": {
+      "n_oos": 683,
+      "r2": 0.8627,
+      "rmse": 8.231
+    },
+    "full_plus_lagged_net": {
+      "n_oos": 683,
+      "ridge_r2": 0.8655,
+      "ridge_rmse": 8.147,
+      "xgb_r2": 0.8459,
+      "xgb_rmse": 8.72
+    },
+    "accounting_only_pooled": {
+      "n_oos": 683,
+      "ridge_r2": 0.462,
+      "ridge_rmse": 16.295,
+      "xgb_r2": 0.5611,
+      "xgb_rmse": 14.718
+    },
+    "accounting_only_within_sector": {
+      "n_oos": 683,
+      "ridge_r2": 0.1598,
+      "ridge_rmse": 14.364,
+      "xgb_r2": 0.2683,
+      "xgb_rmse": 13.405
+    },
+    "embargoed_t_plus_3_pooled": {
+      "n_oos": 575,
+      "ridge_r2": 0.3286,
+      "ridge_rmse": 18.536,
+      "xgb_r2": 0.4621,
+      "xgb_rmse": 16.591
+    },
+    "embargoed_t_plus_3_within_sector": {
+      "n_oos": 575,
+      "ridge_r2": 0.192,
+      "ridge_rmse": 14.113,
+      "xgb_r2": 0.2118,
+      "xgb_rmse": 13.939
+    },
+    "embargoed_t_plus_4_pooled_zero_overlap": {
+      "n_oos": 539,
+      "ridge_r2": 0.211,
+      "ridge_rmse": 20.335,
+      "xgb_r2": 0.4345,
+      "xgb_rmse": 17.216
+    },
+    "embargoed_t_plus_4_within_sector_zero_overlap": {
+      "n_oos": 539,
+      "ridge_r2": 0.196,
+      "ridge_rmse": 14.197,
+      "xgb_r2": 0.2212,
+      "xgb_rmse": 13.973
+    }
+  },
+  "section5_downstream": {
+    "es_m1_univariate_2w": {
+      "b": 0.3739,
+      "se": 0.1747,
+      "p": 0.0463,
+      "r2": 0.0431
+    },
+    "es_m2_size_vol_2w": {
+      "b": -0.0007,
+      "se": 0.1356,
+      "p": 0.9959,
+      "r2": 0.2356
+    },
+    "es_m3_full_fe_2w": {
+      "b": 0.065,
+      "se": 0.1302,
+      "p": 0.6234,
+      "r2": 0.5
+    },
+    "pooled_high_hub_sector_pct": {
+      "Bank": 48.4,
+      "Corporate": 49.8,
+      "FinTech_Brokerage": 1.8
+    },
+    "pooled_low_hub_sector_pct": {
+      "FinTech_Brokerage": 64.6,
+      "Corporate": 33.6,
+      "Bank": 1.8
+    },
+    "within_sector_portfolios_usd": {
+      "ws_low": {
+        "ann_ret_pct": 15.55,
+        "ann_vol_pct": 29.1,
+        "sharpe": 0.534,
+        "daily_es5_pct": -4.31
+      },
+      "ws_high": {
+        "ann_ret_pct": 9.76,
+        "ann_vol_pct": 31.42,
+        "sharpe": 0.311,
+        "daily_es5_pct": -4.64
+      },
+      "ws_spread_ann_ret_pct": -5.79,
+      "ws_capm_alpha": -6.86,
+      "ws_capm_t": -1.11,
+      "ws_2f_alpha": -8.15,
+      "ws_2f_t": -1.34,
+      "ws_2f_beta_smb": -0.103
+    }
+  }
+}

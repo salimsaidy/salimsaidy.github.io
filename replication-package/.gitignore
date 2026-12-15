@@ -1,0 +1,29 @@
+# Licensed / Proprietary Raw Data (do not commit LSEG raw files)
+data/bist_daily_prices.csv
+data/bist_fintech_2021_prices.csv
+data/bist_quarterly_fundamentals.csv
+data/bist_corp_debt_fx.csv
+data/bist_corp_geo_rev.csv
+data/bist_ownership_meta.csv
+data/cbrt_macro.csv
+data/global_controls_daily.csv
+data/turkey_cds_5y.csv
+data/cbrt_evds_survey_expectations.csv
+outputs/ml_merged_panel.csv
+
+# Credentials & Environment
+lseg-data.config.json
+.env
+*.key
+
+# Python Cache & Temp Artifacts
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+
+# Word Lock & OS Metadata
+~$*.docx
+.DS_Store
+Thumbs.db
+desktop.ini

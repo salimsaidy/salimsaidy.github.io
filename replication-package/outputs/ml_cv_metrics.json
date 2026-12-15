@@ -1,0 +1,410 @@
+{
+  "q05": {
+    "n_obs": 1115,
+    "n_quarters_total": 31,
+    "n_test_quarters": 19,
+    "test_start_quarter": "2022Q1",
+    "test_end_quarter": "2026Q3",
+    "n_oos_obs": 683,
+    "regression": {
+      "xgb_rmse": 14.07063676488635,
+      "xgb_mae": 11.045542457109617,
+      "xgb_r2": 0.59885368484187,
+      "ridge_rmse": 15.767828089220387,
+      "ridge_mae": 12.638762132975867,
+      "ridge_r2": 0.4962453636072717
+    },
+    "classification": {
+      "xgb_roc_auc": 0.8953145365987514,
+      "xgb_pr_auc": 0.8849349250669631,
+      "xgb_accuracy": 0.7964860907759883,
+      "xgb_f1": 0.810368349249659,
+      "xgb_brier": 0.13532550632953644,
+      "logit_roc_auc": 0.8850157782808535,
+      "logit_pr_auc": 0.8712923956902399,
+      "logit_accuracy": 0.787701317715959,
+      "logit_f1": 0.80946123521682,
+      "logit_brier": 0.14051587404971455
+    },
+    "folds": [
+      {
+        "Quarter": "2022Q1",
+        "n_train": 432,
+        "n_test": 36,
+        "xgb_rmse": 15.175800944806362,
+        "ridge_rmse": 16.10230398879922
+      },
+      {
+        "Quarter": "2022Q2",
+        "n_train": 468,
+        "n_test": 36,
+        "xgb_rmse": 12.712211876928551,
+        "ridge_rmse": 15.312394531880264
+      },
+      {
+        "Quarter": "2022Q3",
+        "n_train": 504,
+        "n_test": 36,
+        "xgb_rmse": 13.33002283587891,
+        "ridge_rmse": 15.564692767369051
+      },
+      {
+        "Quarter": "2022Q4",
+        "n_train": 540,
+        "n_test": 36,
+        "xgb_rmse": 10.906786556426209,
+        "ridge_rmse": 13.225388970601028
+      },
+      {
+        "Quarter": "2023Q1",
+        "n_train": 576,
+        "n_test": 36,
+        "xgb_rmse": 13.152919110102784,
+        "ridge_rmse": 13.162907039631394
+      },
+      {
+        "Quarter": "2023Q2",
+        "n_train": 612,
+        "n_test": 36,
+        "xgb_rmse": 10.978119649832708,
+        "ridge_rmse": 13.295465132478762
+      },
+      {
+        "Quarter": "2023Q3",
+        "n_train": 648,
+        "n_test": 36,
+        "xgb_rmse": 14.143453235059706,
+        "ridge_rmse": 16.157414523137614
+      },
+      {
+        "Quarter": "2023Q4",
+        "n_train": 684,
+        "n_test": 36,
+        "xgb_rmse": 11.63224765385825,
+        "ridge_rmse": 16.597702073991027
+      },
+      {
+        "Quarter": "2024Q1",
+        "n_train": 720,
+        "n_test": 36,
+        "xgb_rmse": 13.121606318201687,
+        "ridge_rmse": 15.812369429554893
+      },
+      {
+        "Quarter": "2024Q2",
+        "n_train": 756,
+        "n_test": 36,
+        "xgb_rmse": 10.591319557820569,
+        "ridge_rmse": 14.769501599706798
+      },
+      {
+        "Quarter": "2024Q3",
+        "n_train": 792,
+        "n_test": 36,
+        "xgb_rmse": 11.29541648385478,
+        "ridge_rmse": 14.795922315436384
+      },
+      {
+        "Quarter": "2024Q4",
+        "n_train": 828,
+        "n_test": 36,
+        "xgb_rmse": 12.940575995359175,
+        "ridge_rmse": 13.852771091776502
+      },
+      {
+        "Quarter": "2025Q1",
+        "n_train": 864,
+        "n_test": 36,
+        "xgb_rmse": 14.943459713254912,
+        "ridge_rmse": 14.859929440846727
+      },
+      {
+        "Quarter": "2025Q2",
+        "n_train": 900,
+        "n_test": 36,
+        "xgb_rmse": 17.899900550780963,
+        "ridge_rmse": 15.49074895433078
+      },
+      {
+        "Quarter": "2025Q3",
+        "n_train": 936,
+        "n_test": 35,
+        "xgb_rmse": 17.915968188065168,
+        "ridge_rmse": 16.434961317369655
+      },
+      {
+        "Quarter": "2025Q4",
+        "n_train": 971,
+        "n_test": 36,
+        "xgb_rmse": 17.167399285666836,
+        "ridge_rmse": 17.398479697355047
+      },
+      {
+        "Quarter": "2026Q1",
+        "n_train": 1007,
+        "n_test": 36,
+        "xgb_rmse": 16.142771917282897,
+        "ridge_rmse": 16.967890740849786
+      },
+      {
+        "Quarter": "2026Q2",
+        "n_train": 1043,
+        "n_test": 36,
+        "xgb_rmse": 16.14672398541168,
+        "ridge_rmse": 18.446081999143832
+      },
+      {
+        "Quarter": "2026Q3",
+        "n_train": 1079,
+        "n_test": 36,
+        "xgb_rmse": 13.695047358160595,
+        "ridge_rmse": 19.65217664569726
+      }
+    ]
+  },
+  "q50": {
+    "n_obs": 1115,
+    "n_quarters_total": 31,
+    "n_test_quarters": 19,
+    "test_start_quarter": "2022Q1",
+    "test_end_quarter": "2026Q3",
+    "n_oos_obs": 683,
+    "regression": {
+      "xgb_rmse": 13.026526930631547,
+      "xgb_mae": 10.156907682064062,
+      "xgb_r2": 0.6250406551344906,
+      "ridge_rmse": 14.746223756213377,
+      "ridge_mae": 11.637751148195917,
+      "ridge_r2": 0.5195053710485262
+    },
+    "classification": {
+      "xgb_roc_auc": 0.8875683833239012,
+      "xgb_pr_auc": 0.8777988201260285,
+      "xgb_accuracy": 0.780380673499268,
+      "xgb_f1": 0.7956403269754768,
+      "xgb_brier": 0.1401546746492386,
+      "logit_roc_auc": 0.8763869595788102,
+      "logit_pr_auc": 0.8746008650317836,
+      "logit_accuracy": 0.7745241581259151,
+      "logit_f1": 0.7913279132791328,
+      "logit_brier": 0.14444081602149364
+    },
+    "folds": [
+      {
+        "Quarter": "2022Q1",
+        "n_train": 432,
+        "n_test": 36,
+        "xgb_rmse": 16.60900980194534,
+        "ridge_rmse": 17.26789943763277
+      },
+      {
+        "Quarter": "2022Q2",
+        "n_train": 468,
+        "n_test": 36,
+        "xgb_rmse": 11.526655722892897,
+        "ridge_rmse": 14.863162405988634
+      },
+      {
+        "Quarter": "2022Q3",
+        "n_train": 504,
+        "n_test": 36,
+        "xgb_rmse": 12.846905483969607,
+        "ridge_rmse": 15.281248106943117
+      },
+      {
+        "Quarter": "2022Q4",
+        "n_train": 540,
+        "n_test": 36,
+        "xgb_rmse": 12.732716246167783,
+        "ridge_rmse": 14.336644729548585
+      },
+      {
+        "Quarter": "2023Q1",
+        "n_train": 576,
+        "n_test": 36,
+        "xgb_rmse": 13.576728292742473,
+        "ridge_rmse": 13.911380095520881
+      },
+      {
+        "Quarter": "2023Q2",
+        "n_train": 612,
+        "n_test": 36,
+        "xgb_rmse": 10.410279078322318,
+        "ridge_rmse": 13.404342700282927
+      },
+      {
+        "Quarter": "2023Q3",
+        "n_train": 648,
+        "n_test": 36,
+        "xgb_rmse": 12.514727069203671,
+        "ridge_rmse": 13.88377812015097
+      },
+      {
+        "Quarter": "2023Q4",
+        "n_train": 684,
+        "n_test": 36,
+        "xgb_rmse": 10.805401685444231,
+        "ridge_rmse": 13.817995581983533
+      },
+      {
+        "Quarter": "2024Q1",
+        "n_train": 720,
+        "n_test": 36,
+        "xgb_rmse": 11.25428325716784,
+        "ridge_rmse": 14.109813770126236
+      },
+      {
+        "Quarter": "2024Q2",
+        "n_train": 756,
+        "n_test": 36,
+        "xgb_rmse": 10.377877232424163,
+        "ridge_rmse": 12.940992048588717
+      },
+      {
+        "Quarter": "2024Q3",
+        "n_train": 792,
+        "n_test": 36,
+        "xgb_rmse": 10.238429896904986,
+        "ridge_rmse": 12.912012540946307
+      },
+      {
+        "Quarter": "2024Q4",
+        "n_train": 828,
+        "n_test": 36,
+        "xgb_rmse": 11.413086783492645,
+        "ridge_rmse": 13.193162064129105
+      },
+      {
+        "Quarter": "2025Q1",
+        "n_train": 864,
+        "n_test": 36,
+        "xgb_rmse": 12.758167496225772,
+        "ridge_rmse": 13.355016321596315
+      },
+      {
+        "Quarter": "2025Q2",
+        "n_train": 900,
+        "n_test": 36,
+        "xgb_rmse": 15.457071003016049,
+        "ridge_rmse": 15.534954885811743
+      },
+      {
+        "Quarter": "2025Q3",
+        "n_train": 936,
+        "n_test": 35,
+        "xgb_rmse": 14.372464615715113,
+        "ridge_rmse": 14.621486502490637
+      },
+      {
+        "Quarter": "2025Q4",
+        "n_train": 971,
+        "n_test": 36,
+        "xgb_rmse": 14.78922432314455,
+        "ridge_rmse": 16.28707146795926
+      },
+      {
+        "Quarter": "2026Q1",
+        "n_train": 1007,
+        "n_test": 36,
+        "xgb_rmse": 14.282233847680706,
+        "ridge_rmse": 15.131870788925875
+      },
+      {
+        "Quarter": "2026Q2",
+        "n_train": 1043,
+        "n_test": 36,
+        "xgb_rmse": 15.82261793614548,
+        "ridge_rmse": 16.64566635944624
+      },
+      {
+        "Quarter": "2026Q3",
+        "n_train": 1079,
+        "n_test": 36,
+        "xgb_rmse": 13.130727233380235,
+        "ridge_rmse": 17.443768970001543
+      }
+    ]
+  },
+  "top_shap_q05": [
+    {
+      "feature": "log_assets_lag1",
+      "mean_abs_shap": 10.823434829711914,
+      "label": "Log Total Assets (t-1)"
+    },
+    {
+      "feature": "q_turnover_lag1",
+      "mean_abs_shap": 3.3782620429992676,
+      "label": "Turnover Ratio (t-1)"
+    },
+    {
+      "feature": "is_bank",
+      "mean_abs_shap": 2.34273099899292,
+      "label": "Bank Indicator"
+    },
+    {
+      "feature": "leverage_lag1",
+      "mean_abs_shap": 1.7651190757751465,
+      "label": "Debt / Assets (t-1)"
+    },
+    {
+      "feature": "opex_intensity_lag1",
+      "mean_abs_shap": 1.573919415473938,
+      "label": "OpEx / Assets (t-1)"
+    },
+    {
+      "feature": "q_realized_vol_lag1",
+      "mean_abs_shap": 1.2834930419921875,
+      "label": "Realized Volatility (t-1)"
+    },
+    {
+      "feature": "cpi_yoy",
+      "mean_abs_shap": 1.169448971748352,
+      "label": "Headline CPI YoY (%)"
+    },
+    {
+      "feature": "log_mcap_lag1",
+      "mean_abs_shap": 1.142896056175232,
+      "label": "Log Market Cap (t-1)"
+    },
+    {
+      "feature": "equity_to_assets_lag1",
+      "mean_abs_shap": 0.9560171365737915,
+      "label": "Equity / Assets (t-1)"
+    },
+    {
+      "feature": "is_fintech",
+      "mean_abs_shap": 0.9468395113945007,
+      "label": "FinTech / Brokerage Indicator"
+    },
+    {
+      "feature": "q_return_pct_lag1",
+      "mean_abs_shap": 0.7250859141349792,
+      "label": "Quarterly Return (t-1)"
+    },
+    {
+      "feature": "cbrt_policy_rate",
+      "mean_abs_shap": 0.6583712697029114,
+      "label": "CBRT Policy Rate (%)"
+    },
+    {
+      "feature": "asset_growth_yoy_lag1",
+      "mean_abs_shap": 0.6135333776473999,
+      "label": "YoY Asset Growth (t-1)"
+    },
+    {
+      "feature": "roa_lag1",
+      "mean_abs_shap": 0.4996466636657715,
+      "label": "Return on Assets (t-1)"
+    },
+    {
+      "feature": "usdtry_vol",
+      "mean_abs_shap": 0.33154597878456116,
+      "label": "USD/TRY Volatility"
+    },
+    {
+      "feature": "usdtry_q_ret",
+      "mean_abs_shap": 0.1469532996416092,
+      "label": "USD/TRY Depreciation (%)"
+    }
+  ]
+}
